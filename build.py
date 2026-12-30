@@ -1,0 +1,109 @@
+"""Gera o site do observatório (observatorio.henriquelonga.pt) em _site/.
+
+A página vive em prumo/index.html. Este script:
+- acrescenta as metas (fora dos motores de pesquisa, partilha, ícones);
+- aplica por cima os números atualizados (prumo/dados-auto.json) e o histórico;
+- cria as páginas de partilha de cada gráfico (/grafico/<chave>) e o feed RSS (/dados.xml);
+- escreve uma cópia da página por tema (/habitacao, /saude, ...), para o servidor responder com o título certo;
+- passa as letras embutidas para ficheiros em /fonts/.
+
+Correr: python3 build.py
+"""
+import base64
+import datetime
+import hashlib
+import html
+import json
+import os
+import re
+import shutil
+import sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+os.chdir(AQUI)
+SITE = 'https://observatorio.henriquelonga.pt'
+SRC = 'prumo'
+OUT = '_site'
+
+shutil.rmtree(OUT, ignore_errors=True)
+os.makedirs(OUT)
+
+p = open(os.path.join(SRC, 'index.html'), encoding='utf-8').read()
+p = re.sub(r'<meta name="(?:robots|googlebot)"[^>]*>\n?', '', p)
+p = re.sub(r'<link rel="canonical"[^>]*>\n?', '', p)
+p = re.sub(r'<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\n?', '', p)
+p = re.sub(r'<meta name="theme-color"[^>]*>\n?', '', p)
+
+# ícones, manifesto e ficheiros para descarregar
+for f in ('prumo-apple-touch.png', 'prumo-icon-48.png', 'prumo-icon-192.png', 'prumo-icon-512.png', 'prumo.webmanifest', 'prumo-imprensa.zip'):
+    if os.path.isfile(os.path.join(SRC, f)):
+        shutil.copy(os.path.join(SRC, f), os.path.join(OUT, f))
+shutil.copy(os.path.join(SRC, 'prumo-icon-48.png'), os.path.join(OUT, 'favicon.png'))
+ic = ('<link rel="icon" type="image/png" sizes="48x48" href="/prumo-icon-48.png"><link rel="icon" type="image/png" sizes="192x192" href="/prumo-icon-192.png">'
+      '<link rel="apple-touch-icon" href="/prumo-apple-touch.png"><link rel="manifest" href="/prumo.webmanifest">'
+      '<meta name="apple-mobile-web-app-title" content="Observatório"><meta name="application-name" content="Observatório">')
+og = ''
+if os.path.isfile(os.path.join(SRC, 'partilha.jpg')):
+    shutil.copy(os.path.join(SRC, 'partilha.jpg'), os.path.join(OUT, 'partilha.jpg'))
+    og = ('<meta property="og:type" content="website"><meta property="og:url" content="' + SITE + '/">'
+          '<meta property="og:title" content="Prumo · Observatório de políticas públicas de Sesimbra">'
+          '<meta property="og:description" content="Os números do concelho de Sesimbra num só sítio: habitação, saúde, emprego, contas da câmara e investimentos previstos, sempre com a fonte oficial.">'
+          '<meta property="og:image" content="' + SITE + '/partilha.jpg?v=' + str(os.path.getsize(os.path.join(SRC, 'partilha.jpg'))) + '"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+          '<meta property="og:image:alt" content="Prumo, observatório de políticas públicas de Sesimbra"><meta property="og:locale" content="pt_PT">'
+          '<meta name="twitter:card" content="summary_large_image">')
+hd = '<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">\n<meta name="referrer" content="no-referrer">' + og + ic
+if '<meta charset="utf-8">' in p:
+    p = p.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + hd, 1)
+else:
+    p = p.replace('<head>', '<head>\n<meta charset="utf-8">\n' + hd, 1)
+
+# números atualizados todos os meses (prumo/atualizar.py): ficam por cima dos do index.html
+pa = os.path.join(SRC, 'dados-auto.json')
+if os.path.isfile(pa):
+    try:
+        auto = json.load(open(pa, encoding='utf-8'))
+        marca = '/* ---------- FIM DOS DADOS ---------- */'
+        if auto.get('figs') and marca in p:
+            js = 'for(const [k,v] of Object.entries(' + json.dumps(auto['figs'], ensure_ascii=False).replace('</', '<\\/') + '))if(F[k])Object.assign(F[k],v);\n'
+            p = p.replace(marca, marca + '\n' + js, 1)
+        if auto.get('mes'):
+            p = re.sub(r'Dados atualizados: [a-zçãé]+ de \d{4}\.', 'Dados atualizados: ' + auto['mes'] + '.', p)
+    except Exception as e:
+        print('Aviso: dados-auto.json ignorado:', e)
+
+# histórico, contratos dos projetos, páginas de partilha e feed RSS
+sys.path.insert(0, os.path.join(AQUI, SRC))
+import publicar  # noqa: E402
+p = publicar.gerar(p, OUT, SITE)
+p = re.sub(r'(<span class="ano-atual">)\d{4}(</span>)', lambda m: m.group(1) + str(datetime.date.today().year) + m.group(2), p)
+
+# letras embutidas passam a ficheiros em /fonts/ (o navegador guarda-as em cache)
+os.makedirs(os.path.join(OUT, 'fonts'), exist_ok=True)
+def _letra(m):
+    b = base64.b64decode(m.group(1))
+    n = 'letra-' + hashlib.sha1(b).hexdigest()[:10] + '.woff2'
+    f = os.path.join(OUT, 'fonts', n)
+    if not os.path.isfile(f):
+        open(f, 'wb').write(b)
+    return 'url(/fonts/' + n + ')'
+p = re.sub(r'url\(data:font/woff2;base64,([A-Za-z0-9+/=]+)\)', _letra, p)
+
+open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(p)
+# endereços desconhecidos abrem a página inicial (o próprio script mostra a página certa)
+open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(p)
+
+# uma cópia por página temática, com título próprio
+n = 0
+for m in re.finditer(r'<section class="pagina" id="p-([a-z-]+)" data-t="([^"]+)"', p):
+    pid, nome = m.group(1), m.group(2)
+    if pid == 'inicio':
+        continue
+    q = re.sub(r'<title>[^<]*</title>', '<title>' + html.escape(nome) + ' · Observatório de políticas públicas de Sesimbra</title>', p, count=1)
+    q = q.replace('<meta property="og:url" content="' + SITE + '/">', '<meta property="og:url" content="' + SITE + '/' + pid + '">', 1)
+    q = q.replace('<meta property="og:title" content="Prumo · Observatório de políticas públicas de Sesimbra">', '<meta property="og:title" content="' + html.escape(nome) + ' · Prumo, observatório de políticas públicas de Sesimbra">', 1)
+    open(os.path.join(OUT, pid + '.html'), 'w', encoding='utf-8').write(q)
+    n += 1
+
+open(os.path.join(OUT, 'CNAME'), 'w').write('observatorio.henriquelonga.pt\n')
+open(os.path.join(OUT, '.nojekyll'), 'w').close()
+print(f'Observatório gerado em {OUT}/ com {n} páginas temáticas')
