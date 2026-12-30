@@ -23,6 +23,10 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 os.chdir(AQUI)
 SITE = 'https://observatorio.henriquelonga.pt'
 SRC = 'prumo'
+# Lançamento: mudar para True. Até lá o site fica fora dos motores de pesquisa (noindex),
+# mas o robots.txt, o sitemap.xml, os endereços canónicos e o nome do site já são gerados.
+INDEXAR = False
+NOME = 'Prumo, observatório de políticas públicas de Sesimbra'
 OUT = '_site'
 
 shutil.rmtree(OUT, ignore_errors=True)
@@ -51,7 +55,14 @@ if os.path.isfile(os.path.join(SRC, 'partilha.jpg')):
           '<meta property="og:image" content="' + SITE + '/partilha.jpg?v=' + str(os.path.getsize(os.path.join(SRC, 'partilha.jpg'))) + '"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
           '<meta property="og:image:alt" content="Prumo, observatório de políticas públicas de Sesimbra"><meta property="og:locale" content="pt_PT">'
           '<meta name="twitter:card" content="summary_large_image">')
-hd = '<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">\n<meta name="referrer" content="no-referrer">' + og + ic
+# nome do site e logótipo para os resultados do Google (dados estruturados)
+ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+    {'@type': 'WebSite', '@id': SITE + '/#site', 'url': SITE + '/', 'name': NOME, 'alternateName': ['Prumo', 'Observatório de Sesimbra'], 'inLanguage': 'pt-PT'},
+    {'@type': 'Organization', '@id': SITE + '/#prumo', 'name': NOME, 'url': SITE + '/', 'logo': SITE + '/prumo-icon-512.png'}]}, ensure_ascii=False)
+hd = (('' if INDEXAR else '<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">\n')
+      + '<meta name="referrer" content="no-referrer">' + og + ic
+      + '<link rel="canonical" href="' + SITE + '/">'
+      + '<script type="application/ld+json">' + ld.replace('</', '<\\/') + '</script>')
 if '<meta charset="utf-8">' in p:
     p = p.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + hd, 1)
 else:
@@ -94,16 +105,28 @@ open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(p)
 
 # uma cópia por página temática, com título próprio
 n = 0
+paginas = []
 for m in re.finditer(r'<section class="pagina" id="p-([a-z-]+)" data-t="([^"]+)"', p):
     pid, nome = m.group(1), m.group(2)
     if pid == 'inicio':
         continue
     q = re.sub(r'<title>[^<]*</title>', '<title>' + html.escape(nome) + ' · Observatório de políticas públicas de Sesimbra</title>', p, count=1)
+    q = q.replace('<link rel="canonical" href="' + SITE + '/">', '<link rel="canonical" href="' + SITE + '/' + pid + '">', 1)
+    paginas.append(pid)
     q = q.replace('<meta property="og:url" content="' + SITE + '/">', '<meta property="og:url" content="' + SITE + '/' + pid + '">', 1)
     q = q.replace('<meta property="og:title" content="Prumo · Observatório de políticas públicas de Sesimbra">', '<meta property="og:title" content="' + html.escape(nome) + ' · Prumo, observatório de políticas públicas de Sesimbra">', 1)
     open(os.path.join(OUT, pid + '.html'), 'w', encoding='utf-8').write(q)
     n += 1
 
+# 404.html não deve dizer que é a página inicial
+open(os.path.join(OUT, '404.html'), 'w', encoding='utf-8').write(p.replace('<link rel="canonical" href="' + SITE + '/">', '', 1))
+hoje = datetime.date.today().isoformat()
+fora = {'falta', 'sugerir'}  # páginas fora do menu ou sem dados
+urls = [SITE + '/'] + [SITE + '/' + x for x in paginas if x not in fora]
+open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + ''.join('  <url><loc>' + u + '</loc><lastmod>' + hoje + '</lastmod></url>\n' for u in urls) + '</urlset>\n')
+open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: ' + SITE + '/sitemap.xml\n')
 open(os.path.join(OUT, 'CNAME'), 'w').write('observatorio.henriquelonga.pt\n')
 open(os.path.join(OUT, '.nojekyll'), 'w').close()
 print(f'Observatório gerado em {OUT}/ com {n} páginas temáticas')
