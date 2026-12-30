@@ -1558,6 +1558,15 @@
    "t": "A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal",
    "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
    "pag": "Ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Habitação",
+   "u": "No 3.º trimestre de 2026, a ANACOM estimava que as redes de fibra ótica cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, dados abertos).",
+   "pag": "Habitação",
+   "pid": "habitacao"
   }
  ],
  "assin": {
@@ -1787,7 +1796,8 @@
    "Em 2025 foram licenciados 143 edifícios no concelho, todos de construção nova. Foram concluídos 50 edifícios, com 69 fogos novos, dos quais 45 T3 (INE: licenciados, edifícios concluídos e fogos).",
    "Havia 51 acessos à internet de banda larga fixa por cada 100 habitantes em 2025, acima do país (42) e da Península (44) (INE).",
    "Em 2021, 7 % das casas do concelho estavam vagas, contra 9,6 % na Península de Setúbal e 12,1 % no país. Na Quinta do Conde eram 5,1 % (INE, Censos 2021).",
-   "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área)."
+   "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área).",
+   "No 3.º trimestre de 2026, a ANACOM estimava que as redes de fibra ótica cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, dados abertos)."
   ],
   "saude": [
    "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal).",
