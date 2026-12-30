@@ -494,6 +494,27 @@
     "p": "2025",
     "v": 64.9
    }
+  ],
+  "cultdom": [
+   {
+    "em": "2026-12-30",
+    "p": "2025",
+    "v": 2288
+   }
+  ],
+  "farm": [
+   {
+    "em": "2026-12-30",
+    "p": "2025",
+    "v": 0.77
+   }
+  ],
+  "natura": [
+   {
+    "em": "2026-12-30",
+    "p": "2025",
+    "v": 50.6
+   }
   ]
  },
  "eventos": [
@@ -940,6 +961,355 @@
    "u": "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei só deixa usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027).",
    "pag": "Contas do município",
    "pid": "contas"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "cultser",
+   "tipo": "novo",
+   "t": "A despesa da câmara em cultura por habitante subiu todos os anos desde 2021 e passou a do país em 2024",
+   "u": "Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025",
+   "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "despser",
+   "tipo": "novo",
+   "t": "A despesa da câmara em desporto por habitante subiu até 2023 e desceu nos dois anos seguintes, abaixo da Península de Setúbal e do país",
+   "u": "Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025",
+   "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "cultdom",
+   "tipo": "novo",
+   "t": "Património e bibliotecas somam dois terços da despesa da câmara em cultura",
+   "u": "Despesa da câmara em cultura por domínio, em milhares de euros, 2025",
+   "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "presser",
+   "tipo": "novo",
+   "t": "A pré-escolarização no concelho subiu 12 pontos desde 2021/2022 e passou a da Península de Setúbal, mas continua abaixo do país",
+   "u": "Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "escser",
+   "tipo": "novo",
+   "t": "A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país",
+   "u": "Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "transser",
+   "tipo": "novo",
+   "t": "A taxa de transição e conclusão no secundário ficou entre 86 % e 89 % desde 2020/2021, abaixo do país",
+   "u": "Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "natser",
+   "tipo": "novo",
+   "t": "A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos",
+   "u": "Nados-vivos por mil residentes, de 2021 a 2025",
+   "pag": "População"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "dep",
+   "tipo": "novo",
+   "t": "Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país",
+   "u": "Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025",
+   "pag": "População"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "farm",
+   "tipo": "novo",
+   "t": "Há metade dos farmacêuticos por mil habitantes do que no país",
+   "u": "Farmacêuticos por mil habitantes, 2025",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "imob",
+   "tipo": "novo",
+   "t": "Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa",
+   "u": "Deslocações por dia dos residentes, por modo principal, em percentagem, 2017",
+   "pag": "Mobilidade"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "natura",
+   "tipo": "novo",
+   "t": "Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país",
+   "u": "Superfície na Rede Natura 2000, em percentagem do território, 2025",
+   "pag": "Ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Em 2025 nasceram 38,3 crianças por mil mulheres dos 15 aos 49 anos, mais do que no país (36,3) e menos do que na Península de Setúbal (41,0) (INE).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Em 2025 houve 5,8 casamentos e 1,7 divórcios por mil residentes. No país foram 3,3 e 1,3 (INE: casamentos e divórcios).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Dos residentes com 65 ou mais anos, 48,6 % tinham 75 ou mais em 2025, contra 50,5 % no país (INE).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Há 96,2 homens por cada 100 mulheres no concelho. No país são 95,7 (INE, 2025).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "Não há hospitais no concelho. Na Península de Setúbal há 8, 5 públicos e 3 privados (INE, 2025).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "De 2021 a 2025 morreram 2,1 bebés com menos de um ano por mil nascidos vivos de mães residentes no concelho. Na Península de Setúbal foram 3,6 e no país 2,7 (INE).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "Em 2024 morreram 2,7 residentes por mil com tumores malignos e 2,8 por mil com doenças do aparelho circulatório. No país os valores foram 2,6 e 2,8 (INE: tumores e aparelho circulatório).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Em 2024/2025, 27,3 % dos alunos do secundário estavam em cursos de dupla certificação, que dão o diploma do secundário e uma qualificação profissional. Na Península de Setúbal eram 35,3 % e no país 39,4 % (DGEEC, através do INE).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Em 2025, a cultura e o desporto pesaram 8,4 % da despesa da câmara, contra 5,4 % em 2021. No país foram 9,5 % (INE).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Da despesa em cultura de 2025, 2,1 milhões de euros foram investimento e 3,6 milhões despesa corrente (INE).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "O museu do concelho recebeu 184 752 visitantes em 2025, 3,1 por residente, contra 1,6 no país e 0,4 na Península de Setúbal (INE: visitantes e por residente).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Em 2025 houve 174 sessões de espetáculos ao vivo, com 45 031 espetadores, 0,8 por residente, contra 1,7 no país. O bilhete custou em média 7,1 euros, contra 25,9 no país (INE: sessões, espetadores e bilhetes).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "O concelho tem 2 recintos de espetáculos, com 457 lugares sentados (INE, 2025).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "As 3 galerias e espaços de exposições temporárias do concelho acolheram 104 exposições em 2025 (INE).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Segurança",
+   "u": "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
+   "pag": "Segurança",
+   "pid": "seguranca"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2026 o concelho tinha 5 praias vigiadas, 2 delas acessíveis a pessoas com mobilidade condicionada (APA, através do INE: vigiadas e acessíveis).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2025 o INE contava 21 estabelecimentos de alojamento turístico no concelho: 5 de hotelaria, 15 de alojamento local e 1 de turismo no espaço rural. Este inquérito só inclui o alojamento local com 10 ou mais camas (INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92 % na hotelaria (INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97 % desse valor (INE).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2024, 26 % dos resíduos urbanos do concelho foram preparados para reutilização e reciclagem, contra 37 % no país (INE).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
+   "pag": "Educação",
+   "pid": "educacao"
   }
  ],
  "assin": {
@@ -1028,7 +1398,18 @@
   "despesa": "[[[\"Pessoal\", 42.1], [\"Aquisição de bens e serviços\", 32.1], [\"Investimento\", 14.7], [\"Transferências e subsídios\", 7], [\"Juros e outras despesas\", 0.9], [\"Amortização de empréstimos\", 0.3]], null, null]",
   "envser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [131.1, 130.7, 134.6, 138.3, 144.2]], [\"Península de Setúbal\", \"#B0126F\", [151, 148.3, 148.2, 148.7, 153.7]], [\"Portugal\", \"#7F929B\", [178.3, 176.9, 179.5, 182.4, 188.8]]], [\"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]",
   "rendser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [10327, 10787, 10844, 11290, 11870, 12676, 13730]], [\"Península de Setúbal\", \"#B0126F\", [10452, 10838, 10903, 11302, 11741, 12401, 13284]], [\"Portugal\", \"#7F929B\", [9129, 9539, 9665, 10128, 10679, 11446, 12316]]], [\"2018\", \"2019\", \"2020\", \"2021\", \"2022\", \"2023\", \"2024\"]]",
-  "ganhoser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [1061.53, 1100.57, 1166.46, 1302.97]], [\"Península de Setúbal\", \"#B0126F\", [1296.72, 1361.01, 1433.11, 1545.45]], [\"Portugal\", \"#7F929B\", [1289.5, 1362.37, 1460.81, 1576.03]]], [\"2021\", \"2022\", \"2023\", \"2024\"]]"
+  "ganhoser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [1061.53, 1100.57, 1166.46, 1302.97]], [\"Península de Setúbal\", \"#B0126F\", [1296.72, 1361.01, 1433.11, 1545.45]], [\"Portugal\", \"#7F929B\", [1289.5, 1362.37, 1460.81, 1576.03]]], [\"2021\", \"2022\", \"2023\", \"2024\"]]",
+  "cultser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [36.6, 49, 61.1, 71.9, 96.2]], [\"Península de Setúbal\", \"#B0126F\", [38.3, 47, 45.1, 43.5, 46.9]], [\"Portugal\", \"#7F929B\", [46.5, 54.1, 61.9, 68.4, 73.8]]], [\"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]",
+  "despser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [16.8, 19.7, 28.7, 24.9, 20.5]], [\"Península de Setúbal\", \"#B0126F\", [25.8, 26.8, 29.4, 30.6, 34.2]], [\"Portugal\", \"#7F929B\", [30.6, 34.2, 38.5, 40.6, 46.7]]], [\"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]",
+  "cultdom": "[[[\"Património cultural\", 2288], [\"Bibliotecas e arquivos\", 1542], [\"Apoio a entidades, administração e outras\", 790], [\"Artes do espetáculo\", 549], [\"Livros e publicações\", 321], [\"Audiovisual e multimédia\", 155], [\"Publicidade\", 38], [\"Artes visuais\", 14]], null, null]",
+  "presser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [85.6, 82.1, 85.9, 93.9, 94.2]], [\"Península de Setúbal\", \"#B0126F\", [86.8, 89.5, 88.8, 89.2, 90.4]], [\"Portugal\", \"#7F929B\", [96.2, 97.1, 96.4, 97.7, 98.3]]], [\"2020/21\", \"2021/22\", \"2022/23\", \"2023/24\", \"2024/25\"]]",
+  "escser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [86.3, 84.4, 82.3, 83.1, 83.3]], [\"Península de Setúbal\", \"#B0126F\", [118.4, 115.8, 109.8, 108.5, 107.9]], [\"Portugal\", \"#7F929B\", [124.3, 124.7, 121.2, 118.1, 116.9]]], [\"2020/21\", \"2021/22\", \"2022/23\", \"2023/24\", \"2024/25\"]]",
+  "transser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [88.4, 86.8, 85.9, 87.4, 86.9]], [\"Península de Setúbal\", \"#B0126F\", [89.4, 88.7, 86.9, 86.5, 87.5]], [\"Portugal\", \"#7F929B\", [91.7, 91.4, 90.2, 90.4, 91.2]]], [\"2020/21\", \"2021/22\", \"2022/23\", \"2023/24\", \"2024/25\"]]",
+  "natser": "[null, [[\"Sesimbra\", \"#0B6A9C\", [7.9, 9, 8.3, 7.4, 8.6]], [\"Península de Setúbal\", \"#B0126F\", [8.6, 9, 9.2, 9, 9.2]], [\"Portugal\", \"#7F929B\", [7.5, 7.8, 7.7, 7.5, 7.7]]], [\"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]",
+  "dep": "[[[\"Jovens, Sesimbra\", 21.5], [\"Jovens, país\", 19.2], [\"Idosos, Sesimbra\", 31.1], [\"Idosos, país\", 36.3]], null, null]",
+  "farm": "[[[\"Sesimbra\", 0.77], [\"Península de Setúbal\", 1.15], [\"Portugal\", 1.51]], null, null]",
+  "imob": "[[[\"Automóvel, Sesimbra\", 70.4], [\"Automóvel, AML\", 58.9], [\"A pé, Sesimbra\", 19.7], [\"A pé, AML\", 23], [\"Autocarro, Sesimbra\", 3.3], [\"Autocarro, AML\", 8.8], [\"Comboio, metro e barco, Sesimbra\", 2.7], [\"Comboio, metro e barco, AML\", 6.3]], null, null]",
+  "natura": "[[[\"Sesimbra\", 50.6], [\"Península de Setúbal\", 23.2], [\"Portugal\", 21.6]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1116,17 +1497,30 @@
   "despesa": "[\"Pessoal e aquisição de bens e serviços representam três quartos da despesa\", \"Despesa prevista no orçamento de 2027, em milhões de euros\", \"Em 2026, o investimento previsto era de 35,2 milhões. Em dezembro de 2026, a câmara tinha 1 387 postos de trabalho ocupados.\"]",
   "envser": "[\"O índice de envelhecimento do concelho sobe todos os anos desde 2022\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025\", \"Com a divisão territorial de 2024, o INE publica esta série a partir de 2021.\"]",
   "rendser": "[\"O rendimento mediano declarado no concelho subiu todos os anos desde 2018 e passou o da Península de Setúbal em 2022\", \"Mediana do rendimento anual por contribuinte, depois do IRS, em euros, de 2018 a 2024\", \"Valores nominais, sem descontar a inflação.\"]",
-  "ganhoser": "[\"O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país\", \"Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024\", \"Valores nominais, sem descontar a inflação. Com a divisão territorial de 2024, o INE publica esta série a partir de 2021.\"]"
+  "ganhoser": "[\"O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país\", \"Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024\", \"Valores nominais, sem descontar a inflação. Com a divisão territorial de 2024, o INE publica esta série a partir de 2021.\"]",
+  "cultser": "[\"A despesa da câmara em cultura por habitante subiu todos os anos desde 2021 e passou a do país em 2024\", \"Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. A cultura inclui património, bibliotecas, espetáculos e festas.\"]",
+  "despser": "[\"A despesa da câmara em desporto por habitante subiu até 2023 e desceu nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. O desporto inclui equipamentos e atividades.\"]",
+  "cultdom": "[\"Património e bibliotecas somam dois terços da despesa da câmara em cultura\", \"Despesa da câmara em cultura por domínio, em milhares de euros, 2025\", \"Inclui despesas correntes e de investimento. O património inclui 817 mil euros para o museu. Não houve despesa em arquitetura nem em artesanato.\"]",
+  "presser": "[\"A pré-escolarização no concelho subiu 12 pontos desde 2021/2022 e passou a da Península de Setúbal, mas continua abaixo do país\", \"Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025\", \"Crianças inscritas no pré-escolar em relação às crianças dos 3 aos 5 anos residentes.\"]",
+  "escser": "[\"A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025\", \"Alunos matriculados no secundário nas escolas do concelho em relação aos residentes dos 15 aos 17 anos. Parte dos jovens estuda noutros concelhos, por isso a taxa fica abaixo do que seria de esperar.\"]",
+  "transser": "[\"A taxa de transição e conclusão no secundário ficou entre 86 % e 89 % desde 2020/2021, abaixo do país\", \"Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025\", null]",
+  "natser": "[\"A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos\", \"Nados-vivos por mil residentes, de 2021 a 2025\", \"Com a divisão territorial de 2024, o INE publica esta série a partir de 2021.\"]",
+  "dep": "[\"Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país\", \"Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025\", \"Somados, são 52,6 no concelho e 55,5 no país.\"]",
+  "farm": "[\"Há metade dos farmacêuticos por mil habitantes do que no país\", \"Farmacêuticos por mil habitantes, 2025\", \"O concelho tem 8 farmácias.\"]",
+  "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa.\"]",
+  "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]"
  },
  "outros": {
   "populacao": [
    "Santiago perdeu 15,7 % da população entre 2011 e 2021. A Quinta do Conde ganhou 9,7 % (Câmara Municipal).",
-   "Em 2025 nasceram 8,6 crianças por mil residentes, acima do país (7,7) e abaixo da Península de Setúbal (9,2) (INE).",
-   "Há 31 pessoas com 65 ou mais anos por cada 100 em idade ativa. No país são 36 (INE, 2025).",
    "Em 2021, 5,0 % dos residentes tinham nacionalidade estrangeira, contra 5,2 % no país (INE, Censos 2021). No fim de 2024, a AIMA contava 6 559 estrangeiros com autorização de residência no concelho (AIMA). As duas fontes contam pessoas de forma diferente e em datas diferentes.",
    "Nas autárquicas de 2025, a abstenção na eleição para a câmara foi de 47,8 %, acima do país (40,7 %) e perto da Península de Setúbal (48,2 %). Nas legislativas de 2025 foi de 34,0 %, abaixo do país (41,8 %) (SGMAI, através do INE: autárquicas e legislativas).",
    "Em 2021, 52,5 % dos residentes de Santiago com 5 ou mais anos tinham pelo menos uma dificuldade (ver, ouvir, andar, memória, cuidados pessoais ou comunicar). No concelho eram 41,7 % (INE, Censos 2021).",
-   "Em 2025 nasceram 508 crianças e morreram 555 pessoas residentes no concelho. A taxa de mortalidade (9,4 por mil) é inferior à do país (10,7) (INE). É uma taxa bruta: o concelho tem uma população mais jovem do que o país, o que explica parte da diferença."
+   "Em 2025 nasceram 508 crianças e morreram 555 pessoas residentes no concelho. A taxa de mortalidade (9,4 por mil) é inferior à do país (10,7) (INE). É uma taxa bruta: o concelho tem uma população mais jovem do que o país, o que explica parte da diferença.",
+   "Em 2025 nasceram 38,3 crianças por mil mulheres dos 15 aos 49 anos, mais do que no país (36,3) e menos do que na Península de Setúbal (41,0) (INE).",
+   "Em 2025 houve 5,8 casamentos e 1,7 divórcios por mil residentes. No país foram 3,3 e 1,3 (INE: casamentos e divórcios).",
+   "Dos residentes com 65 ou mais anos, 48,6 % tinham 75 ou mais em 2025, contra 50,5 % no país (INE).",
+   "Há 96,2 homens por cada 100 mulheres no concelho. No país são 95,7 (INE, 2025)."
   ],
   "habitacao": [
    "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, 2021).",
@@ -1151,17 +1545,20 @@
    "Em 2025, 38 % dos partos na ULS da Arrábida foram por cesariana. Nos hospitais do SNS foram 33 % (SNS).",
    "Em 2025, 32 % dos atendimentos nas urgências da ULS da Arrábida tiveram pulseira verde ou azul, que indica situações pouco ou nada urgentes. De janeiro a setembro de 2026 foram 31 %, como no conjunto do SNS (SNS).",
    "Dos utentes com diabetes seguidos nos centros de saúde da ULS da Arrábida, 62 % fizeram o exame aos pés no último ano e 57 % tinham a diabetes controlada (hemoglobina glicada igual ou inferior a 8 %), em novembro de 2026 (SNS).",
-   "Em junho de 2025, a comissão de utentes da Quinta do Conde falava em 12 500 pessoas sem médico de família na freguesia, número citado pela Lusa (Observador). Não é um dado oficial nem foi verificado."
+   "Em junho de 2025, a comissão de utentes da Quinta do Conde falava em 12 500 pessoas sem médico de família na freguesia, número citado pela Lusa (Observador). Não é um dado oficial nem foi verificado.",
+   "Não há hospitais no concelho. Na Península de Setúbal há 8, 5 públicos e 3 privados (INE, 2025).",
+   "De 2021 a 2025 morreram 2,1 bebés com menos de um ano por mil nascidos vivos de mães residentes no concelho. Na Península de Setúbal foram 3,6 e no país 2,7 (INE).",
+   "Em 2024 morreram 2,7 residentes por mil com tumores malignos e 2,8 por mil com doenças do aparelho circulatório. No país os valores foram 2,6 e 2,8 (INE: tumores e aparelho circulatório)."
   ],
   "educacao": [
    "O concelho tem 8 717 alunos do pré-escolar ao secundário, 91 % no ensino público: 1 409 no pré-escolar, 2 484 no 1.º ciclo, 1 172 no 2.º ciclo, 2 056 no 3.º ciclo e 1 596 no secundário (2024/2025, DGEEC, através do INE).",
    "Em 2024, as creches e amas licenciadas tinham lugar para 43 % das crianças com menos de 3 anos residentes no concelho. Na mediana dos municípios do país eram 64 % (GEP/MTSSS, Carta Social, através do ODSlocal).",
-   "A taxa de pré-escolarização foi de 94,2 % em 2024/2025. No país foi de 98,3 % (DGEEC, através do INE).",
-   "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país (DGEEC, através do INE).",
-   "A taxa bruta de escolarização no secundário é de 83,3 %, contra 116,9 % no país. Parte dos jovens estuda noutros concelhos, por isso a taxa fica abaixo do que seria de esperar (DGEEC, através do INE, 2024/2025).",
    "A taxa de analfabetismo era de 2,6 % em 2021, abaixo do país (3,1 %) (INE, Censos 2021).",
    "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027).",
-   "O plano de investimentos prevê obras em sete escolas, no valor de 49 milhões de euros até 2031, e 1 milhão, sem financiamento definido, para a nova Escola Básica de Sampaio. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031)."
+   "O plano de investimentos prevê obras em sete escolas, no valor de 49 milhões de euros até 2031, e 1 milhão, sem financiamento definido, para a nova Escola Básica de Sampaio. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
+   "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
+   "Em 2024/2025, 27,3 % dos alunos do secundário estavam em cursos de dupla certificação, que dão o diploma do secundário e uma qualificação profissional. Na Península de Setúbal eram 35,3 % e no país 39,4 % (DGEEC, através do INE).",
+   "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE)."
   ],
   "mobilidade": [
    "A maioria das deslocações diárias dos residentes da Quinta do Conde tem destino fora do concelho.",
@@ -1173,7 +1570,11 @@
    "Desde abril de 2025 há autocarros noturnos entre o Fogueteiro, a Quinta do Conde e Sesimbra (Carris Metropolitana).",
    "Em 2025 registaram-se 12,5 veículos novos por mil residentes, contra 20,6 no país (INE).",
    "O concelho tinha 35 pontos de carregamento de carros elétricos em dezembro de 2025 (INE).",
-   "A Carris Metropolitana tem 50 linhas que passam no concelho, 22 delas só dentro do concelho, e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026)."
+   "A Carris Metropolitana tem 50 linhas que passam no concelho, 22 delas só dentro do concelho, e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
+   "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE)."
   ],
   "rendimento": [
    "Em Santiago, o rendimento mediano por contribuinte é o mais baixo das três freguesias e o preço das casas é o mais alto (INE, 2024, e INE, 2026).",
@@ -1193,7 +1594,7 @@
   ],
   "seguranca": [
    "Os crimes registados no concelho em 2025 foram 7 % dos da Península de Setúbal (INE).",
-   "O concelho tinha 79 bombeiros em 2025 (INE).",
+   "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
    "Em 2022, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal)."
@@ -1206,7 +1607,9 @@
    "Em outubro de 2026 os alojamentos turísticos receberam 12 388 hóspedes, que somaram 23 924 dormidas (INE).",
    "Em 2025 houve 462 dormidas em alojamentos turísticos por cada 100 residentes, contra 719 no país. Há 26 camas turísticas por mil habitantes, contra 44 no país (INE).",
    "Em 2025 estavam registadas no porto de Sesimbra 466 embarcações de pesca com motor, 8 % da frota nacional, e 104 sem motor (DGRM, através do INE).",
-   "Em 2025 houve 3,1 visitas a museus do concelho por residente, contra 1,6 no país e 0,4 na Península de Setúbal. Houve 174 sessões de espetáculos ao vivo, com 0,8 espetadores por residente, contra 1,7 no país (INE: museus, sessões e espetadores)."
+   "Em 2026 o concelho tinha 5 praias vigiadas, 2 delas acessíveis a pessoas com mobilidade condicionada (APA, através do INE: vigiadas e acessíveis).",
+   "Em 2025 o INE contava 21 estabelecimentos de alojamento turístico no concelho: 5 de hotelaria, 15 de alojamento local e 1 de turismo no espaço rural. Este inquérito só inclui o alojamento local com 10 ou mais camas (INE).",
+   "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92 % na hotelaria (INE)."
   ],
   "ambiente": [
    "A água da rede de Sesimbra recebeu pelo quinto ano consecutivo o selo de qualidade exemplar da entidade reguladora, relativo a 2024.",
@@ -1217,7 +1620,11 @@
    "Em 2024, 100 % da água da torneira do concelho era segura, acima do país (98,9 %) (ERSAR, através do INE).",
    "Foram distribuídos 77,2 m³ de água por residente em 2023, mais do que no país (64,9 m³). As segundas residências e os visitantes contam no consumo, mas não nos residentes (INE).",
    "Em 2025 arderam 1,8 hectares no concelho, sobretudo terreno agrícola (ICNF, através do INE).",
-   "Em 2024, 55 % dos edifícios do concelho com certificado energético tinham classificação entre A+ e C. Na mediana dos municípios eram 43 % (SCE e DGT, através do ODSlocal)."
+   "Em 2024, 55 % dos edifícios do concelho com certificado energético tinham classificação entre A+ e C. Na mediana dos municípios eram 43 % (SCE e DGT, através do ODSlocal).",
+   "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97 % desse valor (INE).",
+   "Em 2024, 26 % dos resíduos urbanos do concelho foram preparados para reutilização e reciclagem, contra 37 % no país (INE).",
+   "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
+   "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025)."
   ],
   "contas": [
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
@@ -1235,6 +1642,15 @@
    "A Casa do Povo, a demolição das instalações do antigo Ciclo e os arranjos exteriores do novo Tribunal têm cerca de 1 milhão cada, na mesma situação (PPI 2027–2031).",
    "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031).",
    "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 23 de dezembro de 2026 tinha recebido 24,5 milhões, 83 % do total (Recuperar Portugal, através do portal Mais Transparência)."
+  ],
+  "cultura": [
+   "Em 2025, a cultura e o desporto pesaram 8,4 % da despesa da câmara, contra 5,4 % em 2021. No país foram 9,5 % (INE).",
+   "Da despesa em cultura de 2025, 2,1 milhões de euros foram investimento e 3,6 milhões despesa corrente (INE).",
+   "O museu do concelho recebeu 184 752 visitantes em 2025, 3,1 por residente, contra 1,6 no país e 0,4 na Península de Setúbal (INE: visitantes e por residente).",
+   "Em 2025 houve 174 sessões de espetáculos ao vivo, com 45 031 espetadores, 0,8 por residente, contra 1,7 no país. O bilhete custou em média 7,1 euros, contra 25,9 no país (INE: sessões, espetadores e bilhetes).",
+   "O concelho tem 2 recintos de espetáculos, com 457 lugares sentados (INE, 2025).",
+   "As 3 galerias e espaços de exposições temporárias do concelho acolheram 104 exposições em 2025 (INE).",
+   "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025)."
   ]
  },
  "snap": {
@@ -4805,6 +5221,902 @@
      "2023",
      "2024"
     ]
+   }
+  ],
+  "cultser": [
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       36.6,
+       49,
+       61.1,
+       71.9,
+       96.2
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       38.3,
+       47,
+       45.1,
+       43.5,
+       46.9
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       46.5,
+       54.1,
+       61.9,
+       68.4,
+       73.8
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       36.6,
+       49,
+       61.1,
+       71.9,
+       96.2
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       38.3,
+       47,
+       45.1,
+       43.5,
+       46.9
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       46.5,
+       54.1,
+       61.9,
+       68.4,
+       73.8
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   }
+  ],
+  "despser": [
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       16.8,
+       19.7,
+       28.7,
+       24.9,
+       20.5
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       25.8,
+       26.8,
+       29.4,
+       30.6,
+       34.2
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       30.6,
+       34.2,
+       38.5,
+       40.6,
+       46.7
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       16.8,
+       19.7,
+       28.7,
+       24.9,
+       20.5
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       25.8,
+       26.8,
+       29.4,
+       30.6,
+       34.2
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       30.6,
+       34.2,
+       38.5,
+       40.6,
+       46.7
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   }
+  ],
+  "cultdom": [
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa da câmara em cultura por domínio, em milhares de euros, 2025",
+    "d": [
+     [
+      "Património cultural",
+      2288
+     ],
+     [
+      "Bibliotecas e arquivos",
+      1542
+     ],
+     [
+      "Apoio a entidades, administração e outras",
+      790
+     ],
+     [
+      "Artes do espetáculo",
+      549
+     ],
+     [
+      "Livros e publicações",
+      321
+     ],
+     [
+      "Audiovisual e multimédia",
+      155
+     ],
+     [
+      "Publicidade",
+      38
+     ],
+     [
+      "Artes visuais",
+      14
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/10/2026",
+    "u": "Despesa da câmara em cultura por domínio, em milhares de euros, 2025",
+    "d": [
+     [
+      "Património cultural",
+      2288
+     ],
+     [
+      "Bibliotecas e arquivos",
+      1542
+     ],
+     [
+      "Apoio a entidades, administração e outras",
+      790
+     ],
+     [
+      "Artes do espetáculo",
+      549
+     ],
+     [
+      "Livros e publicações",
+      321
+     ],
+     [
+      "Audiovisual e multimédia",
+      155
+     ],
+     [
+      "Publicidade",
+      38
+     ],
+     [
+      "Artes visuais",
+      14
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "presser": [
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       85.6,
+       82.1,
+       85.9,
+       93.9,
+       94.2
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       86.8,
+       89.5,
+       88.8,
+       89.2,
+       90.4
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       96.2,
+       97.1,
+       96.4,
+       97.7,
+       98.3
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       85.6,
+       82.1,
+       85.9,
+       93.9,
+       94.2
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       86.8,
+       89.5,
+       88.8,
+       89.2,
+       90.4
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       96.2,
+       97.1,
+       96.4,
+       97.7,
+       98.3
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   }
+  ],
+  "escser": [
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       86.3,
+       84.4,
+       82.3,
+       83.1,
+       83.3
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       118.4,
+       115.8,
+       109.8,
+       108.5,
+       107.9
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       124.3,
+       124.7,
+       121.2,
+       118.1,
+       116.9
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       86.3,
+       84.4,
+       82.3,
+       83.1,
+       83.3
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       118.4,
+       115.8,
+       109.8,
+       108.5,
+       107.9
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       124.3,
+       124.7,
+       121.2,
+       118.1,
+       116.9
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   }
+  ],
+  "transser": [
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       88.4,
+       86.8,
+       85.9,
+       87.4,
+       86.9
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       89.4,
+       88.7,
+       86.9,
+       86.5,
+       87.5
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       91.7,
+       91.4,
+       90.2,
+       90.4,
+       91.2
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       88.4,
+       86.8,
+       85.9,
+       87.4,
+       86.9
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       89.4,
+       88.7,
+       86.9,
+       86.5,
+       87.5
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       91.7,
+       91.4,
+       90.2,
+       90.4,
+       91.2
+      ]
+     ]
+    ],
+    "x": [
+     "2020/21",
+     "2021/22",
+     "2022/23",
+     "2023/24",
+     "2024/25"
+    ]
+   }
+  ],
+  "natser": [
+   {
+    "em": "2026-12-30",
+    "a": "15/06/2026",
+    "u": "Nados-vivos por mil residentes, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       7.9,
+       9,
+       8.3,
+       7.4,
+       8.6
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       8.6,
+       9,
+       9.2,
+       9,
+       9.2
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       7.5,
+       7.8,
+       7.7,
+       7.5,
+       7.7
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   },
+   {
+    "em": "2026-12-30",
+    "a": "15/06/2026",
+    "u": "Nados-vivos por mil residentes, de 2021 a 2025",
+    "d": null,
+    "ser": [
+     [
+      "Sesimbra",
+      "#0B6A9C",
+      [
+       7.9,
+       9,
+       8.3,
+       7.4,
+       8.6
+      ]
+     ],
+     [
+      "Península de Setúbal",
+      "#B0126F",
+      [
+       8.6,
+       9,
+       9.2,
+       9,
+       9.2
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       7.5,
+       7.8,
+       7.7,
+       7.5,
+       7.7
+      ]
+     ]
+    ],
+    "x": [
+     "2021",
+     "2022",
+     "2023",
+     "2024",
+     "2025"
+    ]
+   }
+  ],
+  "dep": [
+   {
+    "em": "2026-12-30",
+    "a": "22/06/2026",
+    "u": "Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025",
+    "d": [
+     [
+      "Jovens, Sesimbra",
+      21.5
+     ],
+     [
+      "Jovens, país",
+      19.2
+     ],
+     [
+      "Idosos, Sesimbra",
+      31.1
+     ],
+     [
+      "Idosos, país",
+      36.3
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "22/06/2026",
+    "u": "Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025",
+    "d": [
+     [
+      "Jovens, Sesimbra",
+      21.5
+     ],
+     [
+      "Jovens, país",
+      19.2
+     ],
+     [
+      "Idosos, Sesimbra",
+      31.1
+     ],
+     [
+      "Idosos, país",
+      36.3
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "farm": [
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Farmacêuticos por mil habitantes, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      0.77
+     ],
+     [
+      "Península de Setúbal",
+      1.15
+     ],
+     [
+      "Portugal",
+      1.51
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Farmacêuticos por mil habitantes, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      0.77
+     ],
+     [
+      "Península de Setúbal",
+      1.15
+     ],
+     [
+      "Portugal",
+      1.51
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "imob": [
+   {
+    "em": "2026-12-30",
+    "a": "",
+    "u": "Deslocações por dia dos residentes, por modo principal, em percentagem, 2017",
+    "d": [
+     [
+      "Automóvel, Sesimbra",
+      70.4
+     ],
+     [
+      "Automóvel, AML",
+      58.9
+     ],
+     [
+      "A pé, Sesimbra",
+      19.7
+     ],
+     [
+      "A pé, AML",
+      23
+     ],
+     [
+      "Autocarro, Sesimbra",
+      3.3
+     ],
+     [
+      "Autocarro, AML",
+      8.8
+     ],
+     [
+      "Comboio, metro e barco, Sesimbra",
+      2.7
+     ],
+     [
+      "Comboio, metro e barco, AML",
+      6.3
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "",
+    "u": "Deslocações por dia dos residentes, por modo principal, em percentagem, 2017",
+    "d": [
+     [
+      "Automóvel, Sesimbra",
+      70.4
+     ],
+     [
+      "Automóvel, AML",
+      58.9
+     ],
+     [
+      "A pé, Sesimbra",
+      19.7
+     ],
+     [
+      "A pé, AML",
+      23
+     ],
+     [
+      "Autocarro, Sesimbra",
+      3.3
+     ],
+     [
+      "Autocarro, AML",
+      8.8
+     ],
+     [
+      "Comboio, metro e barco, Sesimbra",
+      2.7
+     ],
+     [
+      "Comboio, metro e barco, AML",
+      6.3
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "natura": [
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Superfície na Rede Natura 2000, em percentagem do território, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      50.6
+     ],
+     [
+      "Península de Setúbal",
+      23.2
+     ],
+     [
+      "Portugal",
+      21.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "30/06/2026",
+    "u": "Superfície na Rede Natura 2000, em percentagem do território, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      50.6
+     ],
+     [
+      "Península de Setúbal",
+      23.2
+     ],
+     [
+      "Portugal",
+      21.6
+     ]
+    ],
+    "ser": null,
+    "x": null
    }
   ]
  }
