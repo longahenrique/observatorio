@@ -1534,6 +1534,15 @@
    "u": "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
    "pag": "Ambiente",
    "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos. A média do continente é 34,65 euros (ERSAR, encargos tarifários, valores provisórios).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -1871,7 +1880,8 @@
    "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
    "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
    "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
-   "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE)."
+   "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
+   "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos. A média do continente é 34,65 euros (ERSAR, encargos tarifários, valores provisórios)."
   ],
   "contas": [
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
