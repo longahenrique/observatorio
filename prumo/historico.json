@@ -1310,6 +1310,230 @@
    "u": "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
    "pag": "Educação",
    "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "hosp",
+   "tipo": "novo",
+   "t": "Metade dos residentes vive a mais de 18 minutos de carro de um hospital com urgência, contra 13 minutos no país",
+   "u": "Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Vivem no concelho 303,7 pessoas por km², contra 576,9 na Península de Setúbal e 123,9 no país (INE, 2025).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "A população cresceu 0,82 % em 2025, mais do que no país (0,32 %) e menos do que na Península de Setúbal (1,07 %) (INE).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Por cada 100 pessoas dos 55 aos 64 anos há 89 dos 20 aos 29, como no país (90). Na Península de Setúbal são 108 (INE, 2025).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Em 21,5 % dos casamentos celebrados em 2025, um dos cônjuges tinha nacionalidade estrangeira, contra 14,5 % no país (INE).",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Habitação",
+   "u": "O crédito à habitação por residente era de 6 966 euros em 2025, cerca de três quartos da média nacional (9 417) (Banco de Portugal, através do INE).",
+   "pag": "Habitação",
+   "pid": "habitacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Habitação",
+   "u": "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área).",
+   "pag": "Habitação",
+   "pid": "habitacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Em 2024/2025, os 35 estabelecimentos de ensino do concelho tinham 733 docentes e 447 trabalhadores não docentes (DGEEC, através do INE: docentes e não docentes).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Em 2022/2023, as creches do concelho estavam 86 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Metade dos residentes com 18 ou mais anos está a mais de 18 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2024/2025).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 42 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "A câmara gastou 1,2 milhões de euros em atividades e equipamentos desportivos em 2025 (INE).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2024 o IRS liquidado foi de 1 439 euros por habitante, 11,4 % do rendimento bruto declarado. No país foram 1 424 euros e 11,7 % (INE: por habitante e percentagem).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Entre 2022 e 2024, 12,9 % dos contribuintes do concelho subiram dois ou mais décimos na distribuição do rendimento e 11,6 % desceram. No país foram 11,7 % e 10,2 % (INE: subiram e desceram).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2024, 11,1 % dos trabalhadores por conta de outrem do concelho tinham mudado de empresa no último ano, contra 13 % no país (Quadros de Pessoal, através do INE).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "As quatro maiores empresas com sede no concelho fazem 10,4 % do volume de negócios do conjunto das empresas, contra 4,6 % no país (INE, 2024).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2025 o subsídio de desemprego durou em média 173 dias e pagou em média 4 088 euros por beneficiário, contra 170 dias e 3 779 euros no país. O subsídio de doença durou em média 53 dias, contra 49 (Segurança Social, através do INE: duração, valor e doença).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2025 havia 743 beneficiários da prestação social para a inclusão, destinada a pessoas com deficiência, e 4 695 beneficiários do abono de família (Segurança Social, através do INE: prestação e abono).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Os pais gozaram 36 dias de licença parental inicial por cada 100 dias gozados pelas mães, como no país (Segurança Social, através do INE, 2025).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Há 270 pensionistas da Segurança Social por mil pessoas em idade ativa, contra 310 no país (Segurança Social, através do INE, 2024).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Segurança",
+   "u": "Metade dos residentes está a mais de 14,3 minutos de carro do quartel de bombeiros mais próximo, contra 6,7 no país (INE, Carta de equipamentos, 2023).",
+   "pag": "Segurança",
+   "pid": "seguranca"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -1409,7 +1633,8 @@
   "dep": "[[[\"Jovens, Sesimbra\", 21.5], [\"Jovens, país\", 19.2], [\"Idosos, Sesimbra\", 31.1], [\"Idosos, país\", 36.3]], null, null]",
   "farm": "[[[\"Sesimbra\", 0.77], [\"Península de Setúbal\", 1.15], [\"Portugal\", 1.51]], null, null]",
   "imob": "[[[\"Automóvel, Sesimbra\", 70.4], [\"Automóvel, AML\", 58.9], [\"A pé, Sesimbra\", 19.7], [\"A pé, AML\", 23], [\"Autocarro, Sesimbra\", 3.3], [\"Autocarro, AML\", 8.8], [\"Comboio, metro e barco, Sesimbra\", 2.7], [\"Comboio, metro e barco, AML\", 6.3]], null, null]",
-  "natura": "[[[\"Sesimbra\", 50.6], [\"Península de Setúbal\", 23.2], [\"Portugal\", 21.6]], null, null]"
+  "natura": "[[[\"Sesimbra\", 50.6], [\"Península de Setúbal\", 23.2], [\"Portugal\", 21.6]], null, null]",
+  "hosp": "[[[\"Urgência, Sesimbra\", 17.9], [\"Urgência, Península\", 12.4], [\"Urgência, país\", 12.7], [\"Maternidade, Sesimbra\", 17.9], [\"Maternidade, Península\", 12.5], [\"Maternidade, país\", 14.4]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1508,7 +1733,8 @@
   "dep": "[\"Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país\", \"Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025\", \"Somados, são 52,6 no concelho e 55,5 no país.\"]",
   "farm": "[\"Há metade dos farmacêuticos por mil habitantes do que no país\", \"Farmacêuticos por mil habitantes, 2025\", \"O concelho tem 8 farmácias.\"]",
   "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa.\"]",
-  "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]"
+  "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]",
+  "hosp": "[\"Metade dos residentes vive a mais de 18 minutos de carro de um hospital com urgência, contra 13 minutos no país\", \"Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. Um quarto dos residentes do concelho demora mais de 29,5 minutos até uma urgência.\"]"
  },
  "outros": {
   "populacao": [
@@ -1520,17 +1746,22 @@
    "Em 2025 nasceram 38,3 crianças por mil mulheres dos 15 aos 49 anos, mais do que no país (36,3) e menos do que na Península de Setúbal (41,0) (INE).",
    "Em 2025 houve 5,8 casamentos e 1,7 divórcios por mil residentes. No país foram 3,3 e 1,3 (INE: casamentos e divórcios).",
    "Dos residentes com 65 ou mais anos, 48,6 % tinham 75 ou mais em 2025, contra 50,5 % no país (INE).",
-   "Há 96,2 homens por cada 100 mulheres no concelho. No país são 95,7 (INE, 2025)."
+   "Há 96,2 homens por cada 100 mulheres no concelho. No país são 95,7 (INE, 2025).",
+   "Vivem no concelho 303,7 pessoas por km², contra 576,9 na Península de Setúbal e 123,9 no país (INE, 2025).",
+   "A população cresceu 0,82 % em 2025, mais do que no país (0,32 %) e menos do que na Península de Setúbal (1,07 %) (INE).",
+   "Por cada 100 pessoas dos 55 aos 64 anos há 89 dos 20 aos 29, como no país (90). Na Península de Setúbal são 108 (INE, 2025).",
+   "Em 21,5 % dos casamentos celebrados em 2025, um dos cônjuges tinha nacionalidade estrangeira, contra 14,5 % no país (INE)."
   ],
   "habitacao": [
    "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, 2021).",
    "A compra de 86 casas na Cotovia, para renda apoiada, estava inscrita no orçamento de 2026 com 15,2 milhões de euros (Relatório do Orçamento 2027).",
    "O município iniciou em maio de 2025 um regulamento do alojamento local.",
-   "O crédito à habitação por residente era de 4 883 euros em 2024, pouco mais de metade da média nacional (8 685) (Banco de Portugal, através do INE).",
+   "O crédito à habitação por residente era de 6 966 euros em 2025, cerca de três quartos da média nacional (9 417) (Banco de Portugal, através do INE).",
    "Nos 12 meses até junho de 2026 foram assinados 501 novos contratos de arrendamento no concelho: 201 na Quinta do Conde, 195 no Castelo e 105 em Santiago (INE).",
    "Em 2025 foram licenciados 143 edifícios no concelho, todos de construção nova. Foram concluídos 50 edifícios, com 69 fogos novos, dos quais 45 T3 (INE: licenciados, edifícios concluídos e fogos).",
    "Havia 51 acessos à internet de banda larga fixa por cada 100 habitantes em 2025, acima do país (42) e da Península (44) (INE).",
-   "Em 2021, 7 % das casas do concelho estavam vagas, contra 9,6 % na Península de Setúbal e 12,1 % no país. Na Quinta do Conde eram 5,1 % (INE, Censos 2021)."
+   "Em 2021, 7 % das casas do concelho estavam vagas, contra 9,6 % na Península de Setúbal e 12,1 % no país. Na Quinta do Conde eram 5,1 % (INE, Censos 2021).",
+   "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área)."
   ],
   "saude": [
    "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal).",
@@ -1558,7 +1789,10 @@
    "O plano de investimentos prevê obras em sete escolas, no valor de 49 milhões de euros até 2031, e 1 milhão, sem financiamento definido, para a nova Escola Básica de Sampaio. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
    "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
    "Em 2024/2025, 27,3 % dos alunos do secundário estavam em cursos de dupla certificação, que dão o diploma do secundário e uma qualificação profissional. Na Península de Setúbal eram 35,3 % e no país 39,4 % (DGEEC, através do INE).",
-   "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE)."
+   "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE).",
+   "Em 2024/2025, os 35 estabelecimentos de ensino do concelho tinham 733 docentes e 447 trabalhadores não docentes (DGEEC, através do INE: docentes e não docentes).",
+   "Em 2022/2023, as creches do concelho estavam 86 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035).",
+   "Metade dos residentes com 18 ou mais anos está a mais de 18 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2024/2025)."
   ],
   "mobilidade": [
    "A maioria das deslocações diárias dos residentes da Quinta do Conde tem destino fora do concelho.",
@@ -1590,14 +1824,24 @@
    "Das 7 382 empresas com sede no concelho em 2024, 7 196 eram microempresas e nenhuma era grande. Nesse ano nasceram 1 202 empresas e fecharam 964. Das empresas nascidas em 2022, 52 % continuavam ativas dois anos depois, contra 56 % no país (INE: empresas, nascimentos, encerramentos e sobrevivência).",
    "A câmara é o maior empregador com sede no concelho: tinha 1 387 postos de trabalho ocupados em dezembro de 2026, incluindo o pessoal não docente das escolas. Nenhuma empresa com sede no concelho tem 250 ou mais pessoas ao serviço. As maiores são 12 empresas médias, com 50 a 249 (Mapa de Pessoal 2027, INE).",
    "Em 2023, 20,1 % dos residentes estavam em risco de pobreza, isto é, viviam em famílias com rendimento inferior a 60 % do rendimento mediano do concelho. Na mediana dos municípios do país eram 18,6 % (GPEARI, Ministério das Finanças, através do ODSlocal).",
-   "Em 2024, 38 empresas do concelho tinham o estatuto PME Líder, atribuído pelo IAPMEI a pequenas e médias empresas com bom desempenho financeiro. Eram 20 em 2022 (IAPMEI, através do ODSlocal)."
+   "Em 2024, 38 empresas do concelho tinham o estatuto PME Líder, atribuído pelo IAPMEI a pequenas e médias empresas com bom desempenho financeiro. Eram 20 em 2022 (IAPMEI, através do ODSlocal).",
+   "Em 2024 o IRS liquidado foi de 1 439 euros por habitante, 11,4 % do rendimento bruto declarado. No país foram 1 424 euros e 11,7 % (INE: por habitante e percentagem).",
+   "Entre 2022 e 2024, 12,9 % dos contribuintes do concelho subiram dois ou mais décimos na distribuição do rendimento e 11,6 % desceram. No país foram 11,7 % e 10,2 % (INE: subiram e desceram).",
+   "Em 2024, 11,1 % dos trabalhadores por conta de outrem do concelho tinham mudado de empresa no último ano, contra 13 % no país (Quadros de Pessoal, através do INE).",
+   "As quatro maiores empresas com sede no concelho fazem 10,4 % do volume de negócios do conjunto das empresas, contra 4,6 % no país (INE, 2024).",
+   "Em 2025 o subsídio de desemprego durou em média 173 dias e pagou em média 4 088 euros por beneficiário, contra 170 dias e 3 779 euros no país. O subsídio de doença durou em média 53 dias, contra 49 (Segurança Social, através do INE: duração, valor e doença).",
+   "Em 2025 havia 743 beneficiários da prestação social para a inclusão, destinada a pessoas com deficiência, e 4 695 beneficiários do abono de família (Segurança Social, através do INE: prestação e abono).",
+   "Os pais gozaram 36 dias de licença parental inicial por cada 100 dias gozados pelas mães, como no país (Segurança Social, através do INE, 2025).",
+   "Há 270 pensionistas da Segurança Social por mil pessoas em idade ativa, contra 310 no país (Segurança Social, através do INE, 2024).",
+   "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025)."
   ],
   "seguranca": [
    "Os crimes registados no concelho em 2025 foram 7 % dos da Península de Setúbal (INE).",
    "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
-   "Em 2022, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal)."
+   "Em 2022, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal).",
+   "Metade dos residentes está a mais de 14,3 minutos de carro do quartel de bombeiros mais próximo, contra 6,7 no país (INE, Carta de equipamentos, 2023)."
   ],
   "mar": [
    "Em 2024 a lota de Sesimbra foi a primeira do continente em quantidade e a segunda em valor, com 33,2 milhões de euros.",
@@ -1609,7 +1853,8 @@
    "Em 2025 estavam registadas no porto de Sesimbra 466 embarcações de pesca com motor, 8 % da frota nacional, e 104 sem motor (DGRM, através do INE).",
    "Em 2026 o concelho tinha 5 praias vigiadas, 2 delas acessíveis a pessoas com mobilidade condicionada (APA, através do INE: vigiadas e acessíveis).",
    "Em 2025 o INE contava 21 estabelecimentos de alojamento turístico no concelho: 5 de hotelaria, 15 de alojamento local e 1 de turismo no espaço rural. Este inquérito só inclui o alojamento local com 10 ou mais camas (INE).",
-   "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92 % na hotelaria (INE)."
+   "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92 % na hotelaria (INE).",
+   "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos)."
   ],
   "ambiente": [
    "A água da rede de Sesimbra recebeu pelo quinto ano consecutivo o selo de qualidade exemplar da entidade reguladora, relativo a 2024.",
@@ -1624,7 +1869,9 @@
    "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97 % desse valor (INE).",
    "Em 2024, 26 % dos resíduos urbanos do concelho foram preparados para reutilização e reciclagem, contra 37 % no país (INE).",
    "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
-   "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025)."
+   "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
+   "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
+   "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE)."
   ],
   "contas": [
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
@@ -1650,7 +1897,9 @@
    "Em 2025 houve 174 sessões de espetáculos ao vivo, com 45 031 espetadores, 0,8 por residente, contra 1,7 no país. O bilhete custou em média 7,1 euros, contra 25,9 no país (INE: sessões, espetadores e bilhetes).",
    "O concelho tem 2 recintos de espetáculos, com 457 lugares sentados (INE, 2025).",
    "As 3 galerias e espaços de exposições temporárias do concelho acolheram 104 exposições em 2025 (INE).",
-   "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025)."
+   "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025).",
+   "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 42 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
+   "A câmara gastou 1,2 milhões de euros em atividades e equipamentos desportivos em 2025 (INE)."
   ]
  },
  "snap": {
@@ -6113,6 +6362,74 @@
      [
       "Portugal",
       21.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "hosp": [
+   {
+    "em": "2026-12-30",
+    "a": "20/06/2025",
+    "u": "Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022",
+    "d": [
+     [
+      "Urgência, Sesimbra",
+      17.9
+     ],
+     [
+      "Urgência, Península",
+      12.4
+     ],
+     [
+      "Urgência, país",
+      12.7
+     ],
+     [
+      "Maternidade, Sesimbra",
+      17.9
+     ],
+     [
+      "Maternidade, Península",
+      12.5
+     ],
+     [
+      "Maternidade, país",
+      14.4
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "20/06/2025",
+    "u": "Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022",
+    "d": [
+     [
+      "Urgência, Sesimbra",
+      17.9
+     ],
+     [
+      "Urgência, Península",
+      12.4
+     ],
+     [
+      "Urgência, país",
+      12.7
+     ],
+     [
+      "Maternidade, Sesimbra",
+      17.9
+     ],
+     [
+      "Maternidade, Península",
+      12.5
+     ],
+     [
+      "Maternidade, país",
+      14.4
      ]
     ],
     "ser": null,
