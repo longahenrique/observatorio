@@ -686,14 +686,6 @@
  "eventos": [
   {
    "em": "2026-12-31",
-   "k": "precof",
-   "tipo": "revisto",
-   "t": "Santiago está num mercado à parte",
-   "u": "Valor mediano das vendas, euros por m², 2.º trimestre de 2026",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
    "k": "renda",
    "tipo": "revisto",
    "t": "As rendas novas estão acima da mediana nacional",
@@ -2422,6 +2414,15 @@
    "t": "Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro",
    "u": "Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos",
    "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Segurança",
+   "u": "Em 2021, o INEM registou 6 692 ocorrências pré-hospitalares no concelho, 711 delas de prioridade emergente (INEM, através do INE, os dados mais recentes por concelho).",
+   "pag": "Segurança",
+   "pid": "seguranca"
   }
  ],
  "assin": {
@@ -2777,7 +2778,8 @@
    "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
-   "Em abril de 2020, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal)."
+   "Em abril de 2020, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal).",
+   "Em 2021, o INEM registou 6 692 ocorrências pré-hospitalares no concelho, 711 delas de prioridade emergente (INEM, através do INE, os dados mais recentes por concelho)."
   ],
   "mar": [
    "Em 2024 a lota de Sesimbra foi a primeira do continente em quantidade e a segunda em valor, com 33,2 milhões de euros.",
