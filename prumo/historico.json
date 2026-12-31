@@ -2025,6 +2025,14 @@
    "t": "Sesimbra e Montijo têm o 3.º valor mais baixo da Península em rendas novas",
    "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
    "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "consser",
+   "tipo": "novo",
+   "t": "Na ULS da Arrábida, as primeiras consultas de especialidade feitas a tempo subiram de 42 % em 2024 para 59 % em 2026, acima do país",
+   "u": "Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026",
+   "pag": "Saúde"
   }
  ],
  "assin": {
@@ -2144,7 +2152,8 @@
   "mfamc": "[[[\"Quinta do Conde\", 16.1], [\"Castelo\", 3.4], [\"Santiago\", 4.8], [\"Sesimbra (concelho)\", 10.3], [\"Península de Setúbal\", 27.4], [\"Portugal\", 12.8]], null, null]",
   "vz_mfam": "[[[\"Palmela\", 47.1], [\"Setúbal\", 46.4], [\"Montijo\", 42], [\"Moita\", 41.5], [\"Barreiro\", 27.7], [\"Seixal\", 16.6], [\"Almada\", 13.1], [\"Sesimbra\", 10.3], [\"Alcochete\", 9.2], [\"Península de Setúbal\", 27.4], [\"Portugal\", 12.8]], null, null]",
   "vz_divida": "[[[\"Setúbal\", 81], [\"Barreiro\", 44], [\"Seixal\", 41], [\"Moita\", 27], [\"Sesimbra\", 24], [\"Alcochete\", 24], [\"Palmela\", 24], [\"Montijo\", 8], [\"Almada\", 7]], null, null]",
-  "vz_ciclo": "[[[\"Almada\", 41], [\"Montijo\", 22.5], [\"Setúbal\", 22.2], [\"Palmela\", 20.5], [\"Seixal\", 15.4], [\"Moita\", 13.6], [\"Barreiro\", 13.4], [\"Alcochete\", 4.7], [\"Sesimbra\", 3]], null, null]"
+  "vz_ciclo": "[[[\"Almada\", 41], [\"Montijo\", 22.5], [\"Setúbal\", 22.2], [\"Palmela\", 20.5], [\"Seixal\", 15.4], [\"Moita\", 13.6], [\"Barreiro\", 13.4], [\"Alcochete\", 4.7], [\"Sesimbra\", 3]], null, null]",
+  "consser": "[null, [[\"ULS da Arrábida\", \"#0B6A9C\", [41.9, 55.7, 58.6]], [\"Portugal\", \"#7F929B\", [49.2, 49.4, 49.3]]], [\"2024\", \"2025\", \"2026\"]]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2263,7 +2272,8 @@
   "mfamc": "[\"Na Quinta do Conde, 16 % dos utentes não têm médico de família, contra 3 % no Castelo e 5 % em Santiago\", \"Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026\", \"São 6 056 utentes sem médico de família no concelho, 5 054 deles na Quinta do Conde. Conta a freguesia onde o utente mora, e não o centro de saúde onde está inscrito. Por isso o valor do país é diferente do gráfico da ULS da Arrábida, que usa outra série do SNS.\"]",
   "vz_mfam": "[\"Sesimbra é o 2.º concelho da Península com menos utentes sem médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, por concelho de residência, em percentagem, novembro de 2026\", null]",
   "vz_divida": "[\"Sesimbra, Alcochete e Palmela têm o 3.º valor mais baixo da Península em rácio da dívida da câmara\", \"Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025\", \"É o rácio que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras.\"]",
-  "vz_ciclo": "[\"Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados\", \"Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026\", \"Não é uma fonte oficial e pode estar incompleto. O valor de Sesimbra é aproximado.\"]"
+  "vz_ciclo": "[\"Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados\", \"Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026\", \"Não é uma fonte oficial e pode estar incompleto. O valor de Sesimbra é aproximado.\"]",
+  "consser": "[\"Na ULS da Arrábida, as primeiras consultas de especialidade feitas a tempo subiram de 42 % em 2024 para 59 % em 2026, acima do país\", \"Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026\", \"O valor de 2026 conta as consultas de janeiro a outubro. O tempo máximo depende da prioridade com que o centro de saúde pediu a consulta. O SNS não publica este indicador por concelho.\"]"
  },
  "outros": {
   "populacao": [
@@ -8418,6 +8428,70 @@
     ],
     "ser": null,
     "x": null
+   }
+  ],
+  "consser": [
+   {
+    "em": "2026-12-31",
+    "a": "outubro de 2026",
+    "u": "Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026",
+    "d": null,
+    "ser": [
+     [
+      "ULS da Arrábida",
+      "#0B6A9C",
+      [
+       41.9,
+       55.7,
+       58.6
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       49.2,
+       49.4,
+       49.3
+      ]
+     ]
+    ],
+    "x": [
+     "2024",
+     "2025",
+     "2026"
+    ]
+   },
+   {
+    "em": "2026-12-31",
+    "a": "outubro de 2026",
+    "u": "Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026",
+    "d": null,
+    "ser": [
+     [
+      "ULS da Arrábida",
+      "#0B6A9C",
+      [
+       41.9,
+       55.7,
+       58.6
+      ]
+     ],
+     [
+      "Portugal",
+      "#7F929B",
+      [
+       49.2,
+       49.4,
+       49.3
+      ]
+     ]
+    ],
+    "x": [
+     "2024",
+     "2025",
+     "2026"
+    ]
    }
   ]
  }
