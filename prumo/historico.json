@@ -674,41 +674,16 @@
     "p": null,
     "v": 204
    }
+  ],
+  "ocup1": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 163
+   }
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "receita",
-   "tipo": "valor",
-   "t": "O orçamento de 2026 soma 112 milhões",
-   "u": "Receita prevista, em milhões de euros",
-   "pag": "Contas do município"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "despesa",
-   "tipo": "valor",
-   "t": "Mais de um terço da despesa prevista é com pessoal",
-   "u": "Despesa prevista para 2026, em milhões de euros",
-   "pag": "Contas do município"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "env",
-   "tipo": "revisto",
-   "t": "O envelhecimento acelera, mas o concelho continua mais jovem do que o país",
-   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, 2025",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "precos",
-   "tipo": "revisto",
-   "t": "O preço das casas duplicou em cinco anos",
-   "u": "Valor mediano das vendas nos 12 meses anteriores, euros por m²",
-   "pag": "Habitação"
-  },
   {
    "em": "2026-12-31",
    "k": "precof",
@@ -2415,6 +2390,38 @@
    "u": "Em 2026, uma família que gaste 10 m³ de água por mês pagava em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
    "pag": "Ambiente",
    "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ocup1",
+   "tipo": "novo",
+   "t": "Nove das 15 escolas públicas do 1.º ciclo tinham mais alunos do que os lugares previstos em 2022/2023, até 163,0 %",
+   "u": "Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "educdesc",
+   "tipo": "revisto",
+   "t": "A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025",
+   "u": "Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ocup",
+   "tipo": "revisto",
+   "t": "Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191,1 %",
+   "u": "Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "nasa",
+   "tipo": "revisto",
+   "t": "Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro",
+   "u": "Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos",
+   "pag": "Educação"
   }
  ],
  "assin": {
@@ -2538,7 +2545,8 @@
   "consser": "[null, [[\"ULS da Arrábida\", \"#0B6A9C\", [41.9, 55.7, 58.6]], [\"Portugal\", \"#7F929B\", [49.2, 49.4, 49.3]]], [\"2024\", \"2025\", \"2026\"]]",
   "modos": "[[[\"Automóvel\", 60], [\"Transporte público\", 24], [\"A pé\", 15]], null, null]",
   "ppi": "[[[\"Habitação e urbanização\", 18.829], [\"Saneamento e salubridade\", 10.018], [\"Educação\", 8.245], [\"Rede viária\", 4.834], [\"Abastecimento de água\", 3.106]], null, null]",
-  "nasa": "[[[\"Até setembro\", 204], [\"Até outubro\", 26], [\"Até novembro\", 26]], null, null]"
+  "nasa": "[[[\"Até setembro\", 204], [\"Até outubro\", 26], [\"Até novembro\", 26]], null, null]",
+  "ocup1": "[[[\"EB Aiana de Cima\", 163], [\"EB Alfarim\", 163], [\"EB 3 da Quinta do Conde\", 161.2], [\"EB Aldeia do Meco\", 147.8], [\"EB Sesimbra\", 130.4], [\"EB Maria do Carmo Serrote\", 105.8], [\"EB Boa Água\", 105.1], [\"Pólo do Conde 2\", 102.9], [\"EB 2 da Quinta do Conde\", 101.1], [\"EB Pinhal General\", 98.2], [\"EB Casal do Sapo\", 97.8], [\"EB Sampaio\", 91], [\"EB Zambujal\", 89.1], [\"EB Cotovia\", 86], [\"EB Azoia\", 39.1]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2648,8 +2656,8 @@
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
   "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros e a câmara fechou o ano com um saldo negativo de 1,0 milhões, depois de um saldo positivo de 0,8 milhões em 2024.\"]",
   "ffd": "[\"O Estado previu 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83,0 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
-  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebeu o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros. A DGAL não publicou a despesa reportada por município.\"]",
-  "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191,1 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
+  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros. A DGAL não publicou a despesa reportada por município.\"]",
+  "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191,1 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. As escolas do 1.º ciclo estão no gráfico seguinte.\"]",
   "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]",
   "vz_perdasr": "[\"Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede\", \"Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024\", \"A ERSAR classifica o valor de Sesimbra como insatisfatório. A água que entra na rede e não é faturada, que junta as perdas e os consumos que não se cobram, foi de 37,3 %. A água distribuída cumpriu todos os controlos de qualidade: o indicador «água segura» foi de 100 %.\"]",
   "vz_biorres": "[\"Sesimbra e Alcochete são os concelhos da Península com menos casas com recolha de biorresíduos por perto\", \"Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024\", \"A distância é de 100 metros nas freguesias urbanas e de 200 nas restantes. Em Sesimbra, as tarifas de resíduos pagaram 46 % dos gastos do serviço, e a ERSAR classifica esta cobertura como insatisfatória.\"]",
@@ -2661,7 +2669,8 @@
   "consser": "[\"Na ULS da Arrábida, as primeiras consultas de especialidade feitas a tempo subiram de 41,9 % em 2024 para 58,6 % em 2026, acima do país\", \"Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026\", \"O valor de 2026 conta as consultas de janeiro a outubro. O tempo máximo depende da prioridade com que o centro de saúde pediu a consulta. O SNS não publica este indicador por concelho.\"]",
   "modos": "[\"Seis em cada dez deslocações na Quinta do Conde são de carro\", \"Percentagem das deslocações por modo, 2021\", \"A fonte arredonda os valores, por isso a soma não chega a 100.\"]",
   "ppi": "[\"Em 2026 a habitação foi a maior das áreas analisadas\", \"Grandes Opções do Plano 2026, áreas selecionadas, em milhões de euros\", \"O total do plano é de 65,7 milhões. A compra de 86 casas na Cotovia, com 15,2 milhões de comparticipação do IHRU, explica boa parte da primeira linha. São valores previstos, não executados.\"]",
-  "nasa": "[\"Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro\", \"Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos\", \"Conta os alunos do 1.º ao 12.º ano que, desde o início do ano letivo, não tiveram nenhuma aula a pelo menos uma disciplina. Em novembro eram 0,4 % dos alunos do concelho, a mesma percentagem do país. Os dados vêm dos registos das escolas e são atualizados no dia 15 de cada mês.\"]"
+  "nasa": "[\"Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro\", \"Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos\", \"Conta os alunos do 1.º ao 12.º ano que, desde o início do ano letivo, não tiveram nenhuma aula a pelo menos uma disciplina. Em novembro eram 0,4 % dos alunos do concelho, a mesma percentagem do país. Em outubro e em novembro, os 26 alunos eram do 8.º ano, 4,1 % dos alunos desse ano no concelho, contra 1,2 % no país. Em setembro, o 5.º, o 6.º e o 7.º anos tinham 79, 56 e 49 alunos nesta situação.\"]",
+  "ocup1": "[\"Nove das 15 escolas públicas do 1.º ciclo tinham mais alunos do que os lugares previstos em 2022/2023, até 163,0 %\", \"Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No conjunto do concelho, a taxa era de 110,8 %, com 2 217 alunos em 87 salas. Na EB 3 da Quinta do Conde predomina o regime duplo.\"]"
  },
  "outros": {
   "populacao": [
@@ -9284,6 +9293,146 @@
      [
       "Até novembro",
       26
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "ocup1": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023, os mais recentes da Carta Educativa",
+    "u": "Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023",
+    "d": [
+     [
+      "EB Aiana de Cima",
+      163
+     ],
+     [
+      "EB Alfarim",
+      163
+     ],
+     [
+      "EB 3 da Quinta do Conde",
+      161.2
+     ],
+     [
+      "EB Aldeia do Meco",
+      147.8
+     ],
+     [
+      "EB Sesimbra",
+      130.4
+     ],
+     [
+      "EB Maria do Carmo Serrote",
+      105.8
+     ],
+     [
+      "EB Boa Água",
+      105.1
+     ],
+     [
+      "Pólo do Conde 2",
+      102.9
+     ],
+     [
+      "EB 2 da Quinta do Conde",
+      101.1
+     ],
+     [
+      "EB Pinhal General",
+      98.2
+     ],
+     [
+      "EB Casal do Sapo",
+      97.8
+     ],
+     [
+      "EB Sampaio",
+      91
+     ],
+     [
+      "EB Zambujal",
+      89.1
+     ],
+     [
+      "EB Cotovia",
+      86
+     ],
+     [
+      "EB Azoia",
+      39.1
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023, os mais recentes da Carta Educativa",
+    "u": "Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023",
+    "d": [
+     [
+      "EB Aiana de Cima",
+      163
+     ],
+     [
+      "EB Alfarim",
+      163
+     ],
+     [
+      "EB 3 da Quinta do Conde",
+      161.2
+     ],
+     [
+      "EB Aldeia do Meco",
+      147.8
+     ],
+     [
+      "EB Sesimbra",
+      130.4
+     ],
+     [
+      "EB Maria do Carmo Serrote",
+      105.8
+     ],
+     [
+      "EB Boa Água",
+      105.1
+     ],
+     [
+      "Pólo do Conde 2",
+      102.9
+     ],
+     [
+      "EB 2 da Quinta do Conde",
+      101.1
+     ],
+     [
+      "EB Pinhal General",
+      98.2
+     ],
+     [
+      "EB Casal do Sapo",
+      97.8
+     ],
+     [
+      "EB Sampaio",
+      91
+     ],
+     [
+      "EB Zambujal",
+      89.1
+     ],
+     [
+      "EB Cotovia",
+      86
+     ],
+     [
+      "EB Azoia",
+      39.1
      ]
     ],
     "ser": null,
