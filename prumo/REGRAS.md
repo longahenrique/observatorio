@@ -40,7 +40,7 @@ O Prumo (observatorio.henriquelonga.pt) é uma plataforma que reúne, organiza e
 - Não repetir o mesmo número nem a mesma informação em dois sítios da mesma página (introdução, títulos e notas das figuras, «Outros dados»). Antes de acrescentar um item, ler a página inteira e juntar ao que já existe sobre o mesmo assunto.
 - Exceção decidida: nos Investimentos, o gráfico dos maiores projetos e a tabela «Acompanhamento dos projetos» mostram os mesmos custos. Fica assim de propósito: o gráfico compara tamanhos, a tabela acompanha verbas e contratos.
 - Não deixar notas internas no texto («falta ler», «por confirmar»).
-- Títulos curtos que dizem o que o número mostra. Se o título tiver um valor, confirmar que bate certo com os dados.
+- Títulos curtos que dizem o que o número mostra. Se o título tiver um valor, confirmar que bate certo com os dados e usar as mesmas casas decimais do gráfico (16,1 % e não 16 %). Só se arredonda quando o título o diz, com «perto de», «cerca de» ou frações como «um terço».
 - Títulos neutros, sem tom de opinião. Dizem o facto, de preferência com o número e a comparação («Vivem no concelho 2 médicos por mil habitantes, contra 5,7 no país»), e nunca adjetivos como «poucos», «só», «à parte».
 - O título descreve o mesmo que o gráfico mostra: se o gráfico é em valor, o título fala de valor, e não de número de contratos.
 - Uma variação no tempo diz a forma da série («subiram até 2023 e mantêm-se perto desse nível») e não só a diferença entre o primeiro e o último ano. Se a população também mudou, a nota diz a variação por habitante.
