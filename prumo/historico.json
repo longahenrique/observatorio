@@ -721,135 +721,16 @@
     "p": null,
     "v": 87.6
    }
+  ],
+  "escfreg": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 10
+   }
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em novembro de 2026, 43 % das mulheres dos 50 aos 70 anos inscritas na ULS da Arrábida tinham mamografia nos últimos dois anos. No rastreio do cancro do colo do útero eram 57 % e no do cólon e reto 52 % (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "As urgências da ULS da Arrábida registaram 120 799 atendimentos em 2025, dos quais 32 879 na urgência pediátrica (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em novembro de 2026, 64 % dos utentes inscritos nos centros de saúde da ULS da Arrábida tinham tido pelo menos uma consulta médica no último ano, e 80 % nos últimos três anos (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em 2025, 38 % dos partos na ULS da Arrábida foram por cesariana. Nos hospitais do SNS foram 33 % (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em 2025, 32 % dos atendimentos nas urgências da ULS da Arrábida tiveram pulseira verde ou azul, que indica situações pouco ou nada urgentes. De janeiro a setembro de 2026 foram 31 %, como no conjunto do SNS (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Dos utentes com diabetes seguidos nos centros de saúde da ULS da Arrábida, 62 % fizeram o exame aos pés no último ano e 57 % tinham a diabetes controlada (hemoglobina glicada igual ou inferior a 8 %), em novembro de 2026 (SNS).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em junho de 2025, a comissão de utentes da Quinta do Conde falava em 12 500 pessoas sem médico de família na freguesia, número citado pela Lusa (Observador). Não é um dado oficial nem foi verificado.",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Não há hospitais no concelho. Na Península de Setúbal há 8, 5 públicos e 3 privados (INE, 2025).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "De 2021 a 2025 morreram 2,1 bebés com menos de um ano por mil nascidos vivos de mães residentes no concelho. Na Península de Setúbal foram 3,6 e no país 2,7 (INE).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em 2024 morreram 2,7 residentes por mil com tumores malignos e 2,8 por mil com doenças do aparelho circulatório. No país os valores foram 2,6 e 2,8 (INE: tumores e aparelho circulatório).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "O plano de mobilidade da Quinta do Conde propõe uma vila em que os serviços fiquem a 15 minutos a pé ou de bicicleta (Câmara Municipal).",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "O plano estratégico da região (PEDEPES 2035) conclui que, em Almada, Seixal e Sesimbra, a rede de transportes públicos é insuficiente e tem horários desajustados das necessidades das pessoas e das empresas.",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "O mesmo plano propõe uma alternativa à EN378, a ligar Sesimbra ao nó do Fogueteiro (A2 e A33), e uma ligação de Sesimbra aos comboios do Fogueteiro, de Coina e de Corroios (PEDEPES 2035).",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "A Carris Metropolitana transportou 41,7 milhões de passageiros em 2025 na área de Almada, Seixal e Sesimbra, mais 11,6 % do que em 2024. Não publica o valor só de Sesimbra (Carris Metropolitana).",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
   {
    "em": "2026-12-31",
    "k": "",
@@ -2468,6 +2349,131 @@
    "t": "Na Quinta do Conde, 16,1% dos utentes não têm médico de família, contra 3,4% no Castelo e 4,8% em Santiago",
    "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia do centro de saúde de inscrição, em percentagem, novembro de 2026",
    "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "escfreg",
+   "tipo": "novo",
+   "t": "A Quinta do Conde e o Castelo tinham 10 estabelecimentos de ensino públicos cada um em 2022/2023",
+   "u": "Estabelecimentos de educação e ensino da rede pública, por freguesia, número, ano letivo 2022/2023",
+   "pag": "Infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "A rede pública de ensino tinha 22 estabelecimentos em 2022/2023: 3 jardins de infância, 17 escolas básicas e duas escolas com ensino secundário, a Escola Básica e Secundária Michel Giacometti, na Quinta do Conde, e a Escola Secundária de Sampaio, no Castelo (Carta Educativa 2025–2035, p. 102).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "A rede privada tinha 14 estabelecimentos, 6 de instituições sem fins lucrativos e 8 com fins lucrativos. A maior parte tem creche e pré-escolar. A Escola Profissional Agostinho Roseta tem cursos profissionais do secundário (Carta Educativa 2025–2035, p. 100 e 101).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "O concelho não tinha hospitais em 2025 (INE). Tinha 8 farmácias (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Havia um corpo de bombeiros no concelho em 2025 (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Em 2025 havia 2 recintos de espetáculos, com 457 lugares sentados, 3 galerias de arte e outros espaços de exposições temporárias e um museu (INE: recintos, lugares, galerias e museus).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Havia 4 postos de correio em 2025 (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "A Carris Metropolitana tinha 529 paragens no concelho e 50 linhas a passar por ele em dezembro de 2026 (Carris Metropolitana, dados abertos).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Em dezembro de 2025 havia 35 pontos de carregamento de carros elétricos, 14 de acesso público e 21 privados (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Em 2023 havia 3 estações de tratamento de águas residuais no concelho, uma com tratamento terciário e as outras com tratamento secundário (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "O concelho não tinha hospitais em 2025 (INE). Tinha oito farmácias (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Em 2025 havia dois recintos de espetáculos, com 457 lugares sentados, três galerias de arte e outros espaços de exposições temporárias e um museu (INE: recintos, lugares, galerias e museus).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Havia quatro postos de correio em 2025 (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Infraestruturas",
+   "u": "Em 2023 havia três estações de tratamento de águas residuais no concelho, uma com tratamento terciário e as outras com tratamento secundário (INE).",
+   "pag": "Infraestruturas",
+   "pid": "infraestruturas"
   }
  ],
  "assin": {
@@ -2599,7 +2605,8 @@
   "destinos": "[[[\"Lisboa\", 5242], [\"Seixal\", 1886], [\"Setúbal\", 1446], [\"Almada\", 1398], [\"Palmela\", 1196], [\"Barreiro\", 829], [\"Outros municípios\", 2074]], null, null]",
   "assocarea": "[[[\"Bombeiros e proteção civil\", 555.7], [\"Ação social e saúde\", 406.6], [\"Cultura, festas e recreio\", 362.6], [\"Desporto\", 273.4], [\"Ambiente, animais e espaços verdes\", 211.3], [\"Serviços sociais dos trabalhadores da câmara\", 201.3], [\"Educação\", 90.2], [\"Outros\", 0.6]], null, null]",
   "clubes": "[[[\"Grupo Desportivo de Sesimbra\", 87.6], [\"Grupo Desportivo de Alfarim\", 62], [\"Associação de Desenvolvimento da Quinta do Conde\", 34.1], [\"Núcleo de Espeleologia da Costa Azul\", 30], [\"Associação do Yoga, Ashrama de Sesimbra\", 16.1], [\"Clube Naval de Sesimbra\", 15.3], [\"União Trabalhadora Zambujalense\", 12.7]], null, null]",
-  "pcser": "[null, [[\"Constituídas\", \"#0B6A9C\", [133, 113, 158, 184, 239, 178, 184, 219, 236, 252, 209]], [\"Dissolvidas\", \"#B0126F\", [94, 206, 63, 103, 78, 70, 96, 94, 52, 88, 63]]], [\"2015\", \"2016\", \"2017\", \"2018\", \"2019\", \"2020\", \"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]"
+  "pcser": "[null, [[\"Constituídas\", \"#0B6A9C\", [133, 113, 158, 184, 239, 178, 184, 219, 236, 252, 209]], [\"Dissolvidas\", \"#B0126F\", [94, 206, 63, 103, 78, 70, 96, 94, 52, 88, 63]]], [\"2015\", \"2016\", \"2017\", \"2018\", \"2019\", \"2020\", \"2021\", \"2022\", \"2023\", \"2024\", \"2025\"]]",
+  "escfreg": "[[[\"Quinta do Conde\", 10], [\"Castelo\", 10], [\"Santiago\", 2]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2730,7 +2737,8 @@
   "destinos": "[\"Dos residentes que trabalhavam ou estudavam noutro concelho, 5 242 iam para Lisboa\", \"Residentes empregados ou estudantes que trabalhavam ou estudavam noutro município, por município de destino, número de pessoas, 2021\", \"São 14 071 pessoas, mais 98 que trabalhavam ou estudavam no estrangeiro. Conta quem vive no alojamento a maior parte do ano.\"]",
   "assocarea": "[\"Os bombeiros receberam 26,4 % das subvenções que a câmara comunicou em 2025, a cultura, festas e recreio 17,3 % e o desporto 13,0 %\", \"Subvenções comunicadas pela câmara municipal em 2025, por área do apoio, em milhares de euros\", \"A área de cada apoio foi atribuída pela finalidade indicada na lista. Os montantes são os transferidos que a câmara comunicou, incluindo os de protocolos aprovados em anos anteriores. As escolas de samba e as comissões de festas estão na cultura, festas e recreio.\"]",
   "clubes": "[\"O Grupo Desportivo de Sesimbra e o Grupo Desportivo de Alfarim receberam 54,7 % dos apoios da câmara ao desporto em 2025\", \"Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros\", \"Inclui o apoio ao associativismo desportivo aprovado em reunião de câmara a 5 de fevereiro de 2025, 102,4 mil euros repartidos por seis entidades, e apoios a obras, torneios, transportes e provas. A Federação Portuguesa de Ciclismo recebeu 15,0 mil euros para uma etapa da Clássica da Arrábida.\"]",
-  "pcser": "[\"Em 10 dos 11 anos desde 2015, constituíram-se mais pessoas coletivas do que se dissolveram\", \"Pessoas coletivas com sede no concelho constituídas e dissolvidas por ano, de 2015 a 2025\", \"Contam empresas, associações e outras entidades. De janeiro a novembro de 2026 foram constituídas 218 e dissolvidas 68. Dissoluções: <a href=\\\"https://www.ine.pt/xurl/indx/0012243/PT\\\">INE</a>.\"]"
+  "pcser": "[\"Em 10 dos 11 anos desde 2015, constituíram-se mais pessoas coletivas do que se dissolveram\", \"Pessoas coletivas com sede no concelho constituídas e dissolvidas por ano, de 2015 a 2025\", \"Contam empresas, associações e outras entidades. De janeiro a novembro de 2026 foram constituídas 218 e dissolvidas 68. Dissoluções: <a href=\\\"https://www.ine.pt/xurl/indx/0012243/PT\\\">INE</a>.\"]",
+  "escfreg": "[\"A Quinta do Conde e o Castelo tinham 10 estabelecimentos de ensino públicos cada um em 2022/2023\", \"Estabelecimentos de educação e ensino da rede pública, por freguesia, número, ano letivo 2022/2023\", \"Contam os jardins de infância e as escolas básicas e secundárias dos cinco agrupamentos de escolas, incluindo as instalações do Pólo do Conde 2. Em Santiago ficam a Escola Básica Navegador Rodrigues Soromenho e a Escola Básica de Sesimbra. A freguesia de cada escola foi atribuída pela localidade indicada na Carta Educativa.\"]"
  },
  "outros": {
   "populacao": [
@@ -2905,6 +2913,17 @@
    "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025).",
    "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 41,6 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
    "A câmara gastou 1,2 milhões de euros em atividades e equipamentos desportivos em 2025 (INE)."
+  ],
+  "infraestruturas": [
+   "A rede pública de ensino tinha 22 estabelecimentos em 2022/2023: 3 jardins de infância, 17 escolas básicas e duas escolas com ensino secundário, a Escola Básica e Secundária Michel Giacometti, na Quinta do Conde, e a Escola Secundária de Sampaio, no Castelo (Carta Educativa 2025–2035, p. 102).",
+   "A rede privada tinha 14 estabelecimentos, 6 de instituições sem fins lucrativos e 8 com fins lucrativos. A maior parte tem creche e pré-escolar. A Escola Profissional Agostinho Roseta tem cursos profissionais do secundário (Carta Educativa 2025–2035, p. 100 e 101).",
+   "O concelho não tinha hospitais em 2025 (INE). Tinha oito farmácias (INE).",
+   "Havia um corpo de bombeiros no concelho em 2025 (INE).",
+   "Em 2025 havia dois recintos de espetáculos, com 457 lugares sentados, três galerias de arte e outros espaços de exposições temporárias e um museu (INE: recintos, lugares, galerias e museus).",
+   "Havia quatro postos de correio em 2025 (INE).",
+   "A Carris Metropolitana tinha 529 paragens no concelho e 50 linhas a passar por ele em dezembro de 2026 (Carris Metropolitana, dados abertos).",
+   "Em dezembro de 2025 havia 35 pontos de carregamento de carros elétricos, 14 de acesso público e 21 privados (INE).",
+   "Em 2023 havia três estações de tratamento de águas residuais no concelho, uma com tratamento terciário e as outras com tratamento secundário (INE)."
   ]
  },
  "snap": {
@@ -10192,6 +10211,50 @@
      "2024",
      "2025"
     ]
+   }
+  ],
+  "escfreg": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023",
+    "u": "Estabelecimentos de educação e ensino da rede pública, por freguesia, número, ano letivo 2022/2023",
+    "d": [
+     [
+      "Quinta do Conde",
+      10
+     ],
+     [
+      "Castelo",
+      10
+     ],
+     [
+      "Santiago",
+      2
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023",
+    "u": "Estabelecimentos de educação e ensino da rede pública, por freguesia, número, ano letivo 2022/2023",
+    "d": [
+     [
+      "Quinta do Conde",
+      10
+     ],
+     [
+      "Castelo",
+      10
+     ],
+     [
+      "Santiago",
+      2
+     ]
+    ],
+    "ser": null,
+    "x": null
    }
   ]
  }
