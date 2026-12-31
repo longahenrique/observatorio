@@ -33,6 +33,11 @@ shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(OUT)
 
 p = open(os.path.join(SRC, 'index.html'), encoding='utf-8').read()
+# Se o programa principal da página falhar ao arrancar, mostra-se a página «Em manutenção» por cima.
+_FIM = "irGrafico();rota();mostraGrafico();document.fonts&&document.fonts.ready.then(fio);"
+assert p.count(_FIM) == 1, 'fim do programa principal não encontrado'
+p = p.replace(_FIM, _FIM + "window.__prumoOK=1;")
+p = p.replace('</head>', '<script>addEventListener("load",function(){setTimeout(function(){if(window.__prumoOK)return;var f=document.createElement("iframe");f.src="/manutencao";f.title="Em manutenção";f.style.cssText="position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483647;background:#F6D55C";document.body.appendChild(f);document.documentElement.style.overflow="hidden"},300)})</script>\n</head>', 1)
 p = re.sub(r'<meta name="(?:robots|googlebot)"[^>]*>\n?', '', p)
 p = re.sub(r'<link rel="canonical"[^>]*>\n?', '', p)
 p = re.sub(r'<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\n?', '', p)
@@ -129,4 +134,15 @@ open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
 open(os.path.join(OUT, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\n\nSitemap: ' + SITE + '/sitemap.xml\n')
 open(os.path.join(OUT, 'CNAME'), 'w').write('observatorio.henriquelonga.pt\n')
 open(os.path.join(OUT, '.nojekyll'), 'w').close()
+# Página «Em manutenção»: sempre em /manutencao. Com o ficheiro MANUTENCAO na raiz do repositório,
+# passa a ocupar todas as páginas do site. Apagar o ficheiro volta a pôr tudo como estava.
+_man = open(os.path.join(SRC, 'manutencao.html'), encoding='utf-8').read()
+open(os.path.join(OUT, 'manutencao.html'), 'w', encoding='utf-8').write(_man)
+if os.path.isfile('MANUTENCAO'):
+    _sem = re.sub(r'<meta name="robots"[^>]*>', '', _man)
+    for _r, _ds, _fs in os.walk(OUT):
+        for _f in _fs:
+            if _f.endswith('.html') and not (_r == OUT and _f == 'manutencao.html'):
+                open(os.path.join(_r, _f), 'w', encoding='utf-8').write(_sem)
+    print('MANUTENÇÃO: o site mostra a página «Em manutenção»')
 print(f'Observatório gerado em {OUT}/ com {n} páginas temáticas')
