@@ -583,7 +583,95 @@
    ],
    "u": "Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026",
    "a": "junho de 2026",
+   "n": "A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São 102 542 utentes sem médico de família.",
    "t": "Quatro em cada dez utentes da ULS da Arrábida não têm médico de família"
+  },
+  "mfamc": {
+   "d": [
+    [
+     "Quinta do Conde",
+     16.1
+    ],
+    [
+     "Castelo",
+     3.4
+    ],
+    [
+     "Santiago",
+     4.8
+    ],
+    [
+     "Sesimbra (concelho)",
+     10.3
+    ],
+    [
+     "Península de Setúbal",
+     27.4
+    ],
+    [
+     "Portugal",
+     12.8
+    ]
+   ],
+   "t": "Na Quinta do Conde, 16,1% dos utentes não têm médico de família, contra 3,4% no Castelo e 4,8% em Santiago",
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia do centro de saúde de inscrição, em percentagem, novembro de 2026",
+   "a": "novembro de 2026",
+   "n": "São 6 056 utentes sem médico de família no concelho, 5 054 deles na Quinta do Conde. Conta a freguesia do centro de saúde onde o utente está inscrito, e não a freguesia onde mora."
+  },
+  "pcser": {
+   "x": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "ser": [
+    [
+     "Constituídas",
+     "#0B6A9C",
+     [
+      133,
+      113,
+      158,
+      184,
+      239,
+      178,
+      184,
+      219,
+      236,
+      252,
+      209
+     ]
+    ],
+    [
+     "Dissolvidas",
+     "#B0126F",
+     [
+      94,
+      206,
+      63,
+      103,
+      78,
+      70,
+      96,
+      94,
+      52,
+      88,
+      63
+     ]
+    ]
+   ],
+   "t": "Em 10 dos 11 anos desde 2015, constituíram-se mais pessoas coletivas do que se dissolveram",
+   "u": "Pessoas coletivas com sede no concelho constituídas e dissolvidas por ano, de 2015 a 2025",
+   "a": "29/01/2026",
+   "n": "Contam empresas, associações e outras entidades. De janeiro a novembro de 2026 foram constituídas 218 e dissolvidas 68. Dissoluções: <a href=\"https://www.ine.pt/xurl/indx/0012243/PT\">INE</a>."
   }
  },
  "mes": "dezembro de 2026",
