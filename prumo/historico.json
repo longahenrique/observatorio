@@ -535,6 +535,11 @@
     "em": "2026-12-31",
     "p": "janeiro de 2027",
     "v": 849
+   },
+   {
+    "em": "2026-12-31",
+    "p": "dezembro de 2026",
+    "v": 784
    }
   ],
   "duplacert": [
@@ -1676,6 +1681,14 @@
    "u": "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho, o valor mais baixo da Península de Setúbal. Almada tem 41 km, Montijo 22,5 km, Setúbal 22,2 km e Palmela 20,5 km. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026).",
    "pag": "Mobilidade",
    "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "bus",
+   "tipo": "valor",
+   "t": "Ao fim de semana passam no concelho cerca de um terço dos autocarros de um dia útil",
+   "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, dezembro de 2026",
+   "pag": "Mobilidade"
   }
  ],
  "assin": {
@@ -1780,7 +1793,7 @@
   "agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Média do continente\", 34.65], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5]], null, null]",
   "vz_agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5], [\"Média do continente\", 34.65]], null, null]",
   "idosos": "[[[\"Lares, Sesimbra\", 7.5], [\"Lares, país\", 8.4], [\"Centros de dia, Sesimbra\", 3], [\"Centros de dia, país\", 4.8], [\"Apoio domiciliário, Sesimbra\", 1.8], [\"Apoio domiciliário, país\", 4.7]], null, null]",
-  "bus": "[[[\"Dia útil\", 849], [\"Sábado\", 308], [\"Domingo\", 291]], null, null]",
+  "bus": "[[[\"Dia útil\", 784], [\"Sábado\", 271], [\"Domingo\", 247]], null, null]",
   "duplacert": "[[[\"Sesimbra\", 27.3], [\"Península de Setúbal\", 35.3], [\"Portugal\", 39.4]], null, null]",
   "museus": "[[[\"Sesimbra\", 3.1], [\"Península de Setúbal\", 0.4], [\"Portugal\", 1.6]], null, null]",
   "bombeiros": "[[[\"Sesimbra\", 14.3], [\"Península de Setúbal\", 7.2], [\"Portugal\", 6.7]], null, null]"
@@ -1887,7 +1900,7 @@
   "agua": "[\"A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
   "vz_agua": "[\"Sesimbra é o 3.º concelho da Península com a fatura da água mais alta\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
   "idosos": "[\"Há menos lugares em lares, centros de dia e apoio domiciliário por cada 100 idosos do que no país\", \"Lugares por cada 100 pessoas com 65 ou mais anos, 2025\", \"Os lares são as estruturas residenciais para pessoas idosas. Em 2024, os lares do concelho estavam 89,7 % ocupados, contra 92,9 % no país. Em 2025 a Carta Social não recolheu a ocupação.\"]",
-  "bus": "[\"Ao fim de semana passam no concelho pouco mais de um terço dos autocarros de um dia útil\", \"Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027\", \"Contas feitas a partir dos horários publicados. Num dia útil, 613 viagens param na Quinta do Conde e 440 em Castelo e Santiago. Uma viagem que pare nas duas zonas conta nas duas. A primeira viagem do dia passa às 5h05 e a última por volta das 2h45 da manhã seguinte.\"]",
+  "bus": "[\"Ao fim de semana passam no concelho cerca de um terço dos autocarros de um dia útil\", \"Viagens de autocarro com pelo menos uma paragem no concelho, por dia, dezembro de 2026\", \"Contas feitas a partir dos horários publicados. Num dia útil, 548 viagens param na Quinta do Conde e 440 em Castelo e Santiago. Uma viagem que pare nas duas zonas conta nas duas. A primeira viagem do dia passa às 5h05 e a última por volta das 2h45 da manhã seguinte.\"]",
   "duplacert": "[\"Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país\", \"Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025\", \"Os cursos de dupla certificação dão o diploma do secundário e uma qualificação profissional. Desde 2020/2021, o valor do concelho ficou entre 24,7 % e 27,3 %.\"]",
   "museus": "[\"Há quase o dobro das visitas a museus por residente do que no país\", \"Visitas a museus por residente, 2025\", \"O concelho tem um museu, que recebeu 184 752 visitantes em 2025.\"]",
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]"
@@ -6881,6 +6894,27 @@
      [
       "Domingo",
       291
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "horários de quarta-feira, 16, sábado, 12, e domingo, 13 de dezembro de 2026",
+    "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, dezembro de 2026",
+    "d": [
+     [
+      "Dia útil",
+      784
+     ],
+     [
+      "Sábado",
+      271
+     ],
+     [
+      "Domingo",
+      247
      ]
     ],
     "ser": null,
