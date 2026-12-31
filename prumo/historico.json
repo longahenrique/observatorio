@@ -215,6 +215,11 @@
     "em": "2026-12-29",
     "p": "outubro de 2026",
     "v": 2806
+   },
+   {
+    "em": "2026-12-31",
+    "p": "novembro de 2026",
+    "v": 2717
    }
   ],
   "mfam": [
@@ -568,6 +573,13 @@
     "em": "2026-12-31",
     "p": "2026",
     "v": 6.18
+   }
+  ],
+  "ocup": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 191.1
    }
   ]
  },
@@ -1769,6 +1781,64 @@
    "t": "O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação",
    "u": "Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026",
    "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ocup",
+   "tipo": "novo",
+   "t": "Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %",
+   "u": "Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "avaliacao",
+   "tipo": "valor",
+   "t": "Os bancos avaliam as casas 20 % acima da média do país",
+   "u": "Valor mediano da avaliação bancária, euros por m², novembro de 2026",
+   "pag": "Habitação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "escser",
+   "tipo": "revisto",
+   "t": "A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país",
+   "u": "Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "hosp",
+   "tipo": "revisto",
+   "t": "Metade dos residentes demora mais de 17,9 minutos de carro até um hospital com urgência, contra 12,7 no país",
+   "u": "Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "educdesc",
+   "tipo": "revisto",
+   "t": "A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025",
+   "u": "Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "A nova Escola Básica de Sampaio tem 1 milhão de euros inscrito no plano de investimentos, também sem financiamento definido. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Metade dos residentes com 18 ou mais anos está a mais de 18,3 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2023/2024).",
+   "pag": "Educação",
+   "pid": "educacao"
   }
  ],
  "assin": {
@@ -1820,7 +1890,7 @@
   "vendas": "[[[\"Quinta do Conde\", 561], [\"Castelo\", 414], [\"Santiago\", 184]], null, null]",
   "verao": "[[[\"Sesimbra\", 40.2], [\"Península de Setúbal\", 35.3], [\"Portugal\", 34.9]], null, null]",
   "desserie": "[[[\"jan\", 1337], [\"fev\", 1285], [\"mar\", 1276], [\"abr\", 1209], [\"mai\", 1112], [\"jun\", 1086], [\"jul\", 1136], [\"ago\", 1184], [\"set\", 1138], [\"out\", 1127], [\"nov\", 1154]], null, null]",
-  "avaliacao": "[[[\"Sesimbra\", 2806], [\"Península de Setúbal\", 2845], [\"Portugal\", 2282]], null, null]",
+  "avaliacao": "[[[\"Sesimbra\", 2717], [\"Península de Setúbal\", 2815], [\"Portugal\", 2257]], null, null]",
   "mfam": "[[[\"ULS da Arrábida\", 39.8], [\"Lisboa e Vale do Tejo\", 30], [\"Portugal\", 15.5]], null, null]",
   "mfamser": "[[[\"2023\", 26.2], [\"2024\", 30.8], [\"2025\", 37.9], [\"2026\", 39.8]], null, null]",
   "modo21": "[[[\"Individual, Sesimbra\", 65.1], [\"Individual, Península\", 56.4], [\"Coletivo, Sesimbra\", 20], [\"Coletivo, Península\", 26], [\"A pé, Sesimbra\", 14.7], [\"A pé, Península\", 17.2]], null, null]",
@@ -1879,7 +1949,8 @@
   "bombeiros": "[[[\"Sesimbra\", 14.3], [\"Península de Setúbal\", 7.2], [\"Portugal\", 6.7]], null, null]",
   "divser": "[[[\"2014\", 30.85], [\"2015\", 28.84], [\"2016\", 25.36], [\"2017\", 23.38], [\"2018\", 18.01], [\"2019\", 17.59], [\"2020\", 17.11], [\"2021\", 15.53], [\"2022\", 13.45], [\"2023\", 12.96], [\"2024\", 14.44], [\"2025\", 17.38]], null, null]",
   "ffd": "[[[\"Educação\", 6.18], [\"Saúde\", 0.73], [\"Ação social\", 0.54]], null, null]",
-  "educdesc": "[[[\"2023\", 1.1], [\"2024\", 1.2], [\"2025\", 1.88]], null, null]"
+  "educdesc": "[[[\"2023\", 1.1], [\"2024\", 1.2], [\"2025\", 1.88]], null, null]",
+  "ocup": "[[[\"EBS Michel Giacometti\", 191.1], [\"EB Boa Água\", 182.5], [\"EB Maria do Carmo Serrote\", 179.9], [\"EB do Castelo\", 168.2], [\"ES de Sampaio\", 162], [\"EB Navegador Rodrigues Soromenho\", 90.2]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1930,7 +2001,7 @@
   "vendas": "[\"Venderam-se 1 159 casas no concelho num ano\", \"Vendas de alojamentos familiares nos 12 meses até ao 2.º trimestre de 2026\", null]",
   "verao": "[\"Quatro em cada dez dormidas são no verão\", \"Dormidas de julho a setembro no total do ano, em percentagem, 2025\", \"A estada média é de 2,2 noites, abaixo do país (2,5).\"]",
   "desserie": "[\"Em 2026, o desemprego inscrito foi mais alto em janeiro e mais baixo em junho\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de cada mês, número de pessoas\", \"\"]",
-  "avaliacao": "[\"Os bancos avaliam as casas 23 % acima da média do país\", \"Valor mediano da avaliação bancária, euros por m², outubro de 2026\", \"É o valor que os bancos atribuem às casas para conceder crédito, não o preço de venda.\"]",
+  "avaliacao": "[\"Os bancos avaliam as casas 20 % acima da média do país\", \"Valor mediano da avaliação bancária, euros por m², novembro de 2026\", \"É o valor que os bancos atribuem às casas para conceder crédito, não o preço de venda.\"]",
   "mfam": "[\"Quatro em cada dez utentes da ULS da Arrábida não têm médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026\", \"A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São 102 542 utentes sem médico de família. O SNS não publica o número só de Sesimbra.\"]",
   "mfamser": "[\"Em três anos, a parte de utentes sem médico de família subiu de 26 % para 40 %\", \"Utentes da ULS da Arrábida sem médico de família, em percentagem, em junho de cada ano\", null]",
   "modo21": "[\"Dois terços das deslocações diárias são em transporte individual\", \"Residentes empregados ou estudantes por modo de deslocação para o trabalho ou a escola, em percentagem, 2021\", \"O transporte coletivo e o modo pedonal vêm de dois indicadores próximos do INE (0013347 e 0013345). O transporte individual é sobretudo o automóvel.\"]",
@@ -1972,14 +2043,14 @@
   "despser": "[\"A despesa da câmara em desporto por habitante subiu até 2023 e desceu nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. O desporto inclui equipamentos e atividades.\"]",
   "cultdom": "[\"Património e bibliotecas somam dois terços da despesa da câmara em cultura\", \"Despesa da câmara em cultura por domínio, em milhares de euros, 2025\", \"Inclui despesas correntes e de investimento. O património inclui 817 mil euros para o museu. Não houve despesa em arquitetura nem em artesanato.\"]",
   "presser": "[\"A pré-escolarização no concelho subiu 12 pontos desde 2021/2022 e passou a da Península de Setúbal, mas continua abaixo do país\", \"Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025\", \"Crianças inscritas no pré-escolar em relação às crianças dos 3 aos 5 anos residentes.\"]",
-  "escser": "[\"A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025\", \"Alunos matriculados no secundário nas escolas do concelho em relação aos residentes dos 15 aos 17 anos. Parte dos jovens estuda noutros concelhos, por isso a taxa fica abaixo do que seria de esperar.\"]",
+  "escser": "[\"A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025\", \"Alunos matriculados no secundário nas escolas do concelho em relação aos residentes dos 15 aos 17 anos. Os jovens do concelho que estudam noutros concelhos não entram na conta, e os de fora que estudam no concelho entram.\"]",
   "transser": "[\"A taxa de transição e conclusão no secundário ficou entre 86 % e 89 % desde 2020/2021, abaixo do país\", \"Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025\", null]",
   "natser": "[\"A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos\", \"Nados-vivos por mil residentes, de 2021 a 2025\", \"A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
   "dep": "[\"Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país\", \"Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025\", \"Somados, são 52,6 no concelho e 55,5 no país.\"]",
   "farm": "[\"Há metade dos farmacêuticos por mil habitantes do que no país\", \"Farmacêuticos por mil habitantes, 2025\", \"O concelho tem 8 farmácias.\"]",
   "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola, por isso é diferente dos Censos 2021, que contam pessoas. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa. O inquérito à mobilidade feito em 2024 para o plano metropolitano de mobilidade só publica resultados para o conjunto da AML.\"]",
   "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]",
-  "hosp": "[\"Metade dos residentes vive a mais de 18 minutos de carro de um hospital com urgência, contra 13 minutos no país\", \"Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. Um quarto dos residentes do concelho demora mais de 29,5 minutos até uma urgência.\"]",
+  "hosp": "[\"Metade dos residentes demora mais de 17,9 minutos de carro até um hospital com urgência, contra 12,7 no país\", \"Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. Um quarto dos residentes do concelho demora mais de 29,5 minutos até uma urgência.\"]",
   "agua": "[\"A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
   "vz_agua": "[\"Sesimbra é o 3.º concelho da Península com a fatura da água mais alta\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
   "idosos": "[\"Há menos lugares em lares, centros de dia e apoio domiciliário por cada 100 idosos do que no país\", \"Lugares por cada 100 pessoas com 65 ou mais anos, 2025\", \"Os lares são as estruturas residenciais para pessoas idosas. Em 2024, os lares do concelho estavam 89,7 % ocupados, contra 92,9 % no país. Em 2025 a Carta Social não recolheu a ocupação.\"]",
@@ -1989,7 +2060,8 @@
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
   "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros.\"]",
   "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
-  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022, e para esse ano não há valores por município.\"]"
+  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros, mas a DGAL não publicou a despesa reportada por município.\"]",
+  "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]"
  },
  "outros": {
   "populacao": [
@@ -2042,12 +2114,12 @@
    "Em 2024, as creches e amas licenciadas tinham lugar para 43 % das crianças com menos de 3 anos residentes no concelho. Na mediana dos municípios do país eram 64 % (GEP/MTSSS, Carta Social, através do ODSlocal).",
    "A taxa de analfabetismo era de 2,6 % em 2021, abaixo do país (3,1 %) (INE, Censos 2021).",
    "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027).",
-   "O plano de investimentos prevê obras em sete escolas, no valor de 49 milhões de euros até 2031, e 1 milhão, sem financiamento definido, para a nova Escola Básica de Sampaio. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
+   "A nova Escola Básica de Sampaio tem 1 milhão de euros inscrito no plano de investimentos, também sem financiamento definido. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
    "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
    "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE).",
    "Em 2024/2025, os 35 estabelecimentos de ensino do concelho tinham 733 docentes e 447 trabalhadores não docentes (DGEEC, através do INE: docentes e não docentes).",
    "Em 2022/2023, as creches do concelho estavam 86 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035).",
-   "Metade dos residentes com 18 ou mais anos está a mais de 18 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2024/2025)."
+   "Metade dos residentes com 18 ou mais anos está a mais de 18,3 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2023/2024)."
   ],
   "mobilidade": [
    "A maioria das deslocações diárias dos residentes da Quinta do Conde tem destino fora do concelho.",
@@ -3734,6 +3806,27 @@
      [
       "Portugal",
       2282
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "29/12/2026",
+    "u": "Valor mediano da avaliação bancária, euros por m², novembro de 2026",
+    "d": [
+     [
+      "Sesimbra",
+      2717
+     ],
+     [
+      "Península de Setúbal",
+      2815
+     ],
+     [
+      "Portugal",
+      2257
      ]
     ],
     "ser": null,
@@ -7338,6 +7431,74 @@
      [
       "2025",
       1.88
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "ocup": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023, os mais recentes da Carta Educativa",
+    "u": "Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023",
+    "d": [
+     [
+      "EBS Michel Giacometti",
+      191.1
+     ],
+     [
+      "EB Boa Água",
+      182.5
+     ],
+     [
+      "EB Maria do Carmo Serrote",
+      179.9
+     ],
+     [
+      "EB do Castelo",
+      168.2
+     ],
+     [
+      "ES de Sampaio",
+      162
+     ],
+     [
+      "EB Navegador Rodrigues Soromenho",
+      90.2
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2022/2023, os mais recentes da Carta Educativa",
+    "u": "Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023",
+    "d": [
+     [
+      "EBS Michel Giacometti",
+      191.1
+     ],
+     [
+      "EB Boa Água",
+      182.5
+     ],
+     [
+      "EB Maria do Carmo Serrote",
+      179.9
+     ],
+     [
+      "EB do Castelo",
+      168.2
+     ],
+     [
+      "ES de Sampaio",
+      162
+     ],
+     [
+      "EB Navegador Rodrigues Soromenho",
+      90.2
      ]
     ],
     "ser": null,
