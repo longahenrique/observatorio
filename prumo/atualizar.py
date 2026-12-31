@@ -381,14 +381,17 @@ def _v(d, rot):
             return x
     raise KeyError(rot)
 def _dif(d, a='Sesimbra', b='Portugal'):
-    return round(100 * (_v(d, a) / _v(d, b) - 1))
+    return round(100 * (_v(d, a) / _v(d, b) - 1), 1)
+def _f1(x):
+    # percentagens nos títulos com uma casa decimal, nunca arredondadas às unidades
+    return f'{abs(x):.1f}'.replace('.', ',')
 def _maismenos(d, a='Sesimbra', b='Portugal'):
     return 'mais' if _v(d, a) > _v(d, b) else 'menos'
 _DEZ = ['Nenhum', 'Um', 'Dois', 'Três', 'Quatro', 'Cinco', 'Seis', 'Sete', 'Oito', 'Nove', 'Dez']
 TITULOS = {
-    'poder': lambda d: f'O poder de compra fica {abs(round(_v(d, "Sesimbra") - 100))}{P} {"abaixo" if _v(d, "Sesimbra") < 100 else "acima"} do país',
-    'ganho': lambda d: f'Quem trabalha no concelho ganha {"menos" if _dif(d) < 0 else "mais"} {abs(_dif(d))}{P} do que a média nacional',
-    'avaliacao': lambda d: f'Os bancos avaliam as casas {abs(_dif(d))}{P} {"acima" if _dif(d) > 0 else "abaixo"} da média do país',
+    'poder': lambda d: f'O poder de compra fica {_f1(_v(d, "Sesimbra") - 100)}{P} {"abaixo" if _v(d, "Sesimbra") < 100 else "acima"} do país',
+    'ganho': lambda d: f'Quem trabalha no concelho ganha {"menos" if _dif(d) < 0 else "mais"} {_f1(_dif(d))}{P} do que a média nacional',
+    'avaliacao': lambda d: f'Os bancos avaliam as casas {_f1(_dif(d))}{P} {"acima" if _dif(d) > 0 else "abaixo"} da média do país',
     'lixo': lambda d: f'O concelho recolhe {_maismenos(d)} lixo por residente do que o país',
     'crime': lambda d: f'Há {_maismenos(d)} crimes registados por habitante do que no país',
     'rsi': lambda d: f'Há {_maismenos(d)} beneficiários do RSI do que no país',

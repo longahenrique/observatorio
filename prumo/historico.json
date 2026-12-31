@@ -671,160 +671,6 @@
  },
  "eventos": [
   {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Rendimento e trabalho",
-   "u": "Há 270 pensionistas da Segurança Social por mil pessoas em idade ativa, contra 310 no país (Segurança Social, através do INE, 2024).",
-   "pag": "Rendimento e trabalho",
-   "pid": "rendimento"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Rendimento e trabalho",
-   "u": "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025).",
-   "pag": "Rendimento e trabalho",
-   "pid": "rendimento"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Segurança",
-   "u": "Metade dos residentes está a mais de 14,3 minutos de carro do quartel de bombeiros mais próximo, contra 6,7 no país (INE, Carta de equipamentos, 2023).",
-   "pag": "Segurança",
-   "pid": "seguranca"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mar e turismo",
-   "u": "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos).",
-   "pag": "Mar e turismo",
-   "pid": "mar"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Ambiente",
-   "u": "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
-   "pag": "Ambiente",
-   "pid": "ambiente"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Ambiente",
-   "u": "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
-   "pag": "Ambiente",
-   "pid": "ambiente"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Ambiente",
-   "u": "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos. A média do continente é 34,65 euros (ERSAR, encargos tarifários, valores provisórios).",
-   "pag": "Ambiente",
-   "pid": "ambiente"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "agua",
-   "tipo": "novo",
-   "t": "A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal",
-   "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
-   "pag": "Ambiente"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "No 3.º trimestre de 2026, a ANACOM estimava que as redes de fibra ótica cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, dados abertos).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-30",
-   "k": "vz_agua",
-   "tipo": "novo",
-   "t": "Sesimbra é o 3.º concelho da Península com a fatura da água mais alta",
-   "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
-   "pag": "Comparar na Península"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "idosos",
-   "tipo": "novo",
-   "t": "Há menos lugares em lares, centros de dia e apoio domiciliário por cada 100 idosos do que no país",
-   "u": "Lugares por cada 100 pessoas com 65 ou mais anos, 2025",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "bus",
-   "tipo": "novo",
-   "t": "Ao fim de semana passam no concelho pouco mais de um terço dos autocarros de um dia útil",
-   "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027",
-   "pag": "Mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "duplacert",
-   "tipo": "novo",
-   "t": "Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país",
-   "u": "Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025",
-   "pag": "Educação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "museus",
-   "tipo": "novo",
-   "t": "Há quase o dobro das visitas a museus por residente do que no país",
-   "u": "Visitas a museus por residente, 2025",
-   "pag": "Cultura e desporto"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "bombeiros",
-   "tipo": "novo",
-   "t": "Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país",
-   "u": "Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023",
-   "pag": "Segurança"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "imob",
-   "tipo": "revisto",
-   "t": "Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa",
-   "u": "Deslocações por dia dos residentes, por modo principal, em percentagem, 2017",
-   "pag": "Mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "A Carris Metropolitana tem 50 linhas que passam no concelho e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Mobilidade",
-   "u": "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho, o valor mais baixo da Península de Setúbal. Almada tem 41 km, Montijo 22,5 km, Setúbal 22,2 km e Palmela 20,5 km. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026).",
-   "pag": "Mobilidade",
-   "pid": "mobilidade"
-  },
-  {
    "em": "2026-12-31",
    "k": "bus",
    "tipo": "valor",
@@ -2394,6 +2240,159 @@
    "t": "Na ULS da Arrábida, as primeiras consultas de especialidade feitas a tempo subiram de 41,9 % em 2024 para 58,6 % em 2026, acima do país",
    "u": "Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026",
    "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ffd",
+   "tipo": "revisto",
+   "t": "O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83,0 % para a educação",
+   "u": "Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026",
+   "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "precos",
+   "tipo": "revisto",
+   "t": "O preço das casas duplicou em cinco anos",
+   "u": "Valor mediano das vendas nos 12 meses anteriores, euros por m²",
+   "pag": "Habitação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "precof",
+   "tipo": "revisto",
+   "t": "As casas em Santiago custam mais 42,9 % do que no conjunto do concelho",
+   "u": "Valor mediano das vendas, euros por m², 2.º trimestre de 2026",
+   "pag": "Habitação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ganho",
+   "tipo": "revisto",
+   "t": "Quem trabalha no concelho ganha menos 17,3 % do que a média nacional",
+   "u": "Ganho médio mensal por conta de outrem, em euros, 2024",
+   "pag": "Rendimento e trabalho"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "lic",
+   "tipo": "revisto",
+   "t": "Entre licenciados, a diferença atinge 25,2 %",
+   "u": "Ganho médio mensal de trabalhadores com licenciatura, em euros, 2024",
+   "pag": "Rendimento e trabalho"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "poder",
+   "tipo": "revisto",
+   "t": "O poder de compra fica 8,2 % abaixo do país",
+   "u": "Poder de compra por habitante, Portugal = 100, 2023",
+   "pag": "Rendimento e trabalho"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "desemp",
+   "tipo": "revisto",
+   "t": "O desemprego inscrito desceu 13,4 % em cinco anos",
+   "u": "Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de novembro, número de pessoas",
+   "pag": "Rendimento e trabalho"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "crimeser",
+   "tipo": "revisto",
+   "t": "Os crimes registados subiram até 2023 e mantêm-se perto desse nível",
+   "u": "Crimes registados pelas polícias no concelho, por ano",
+   "pag": "Segurança"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "avaliacao",
+   "tipo": "revisto",
+   "t": "Os bancos avaliam as casas 20,4 % acima da média do país",
+   "u": "Valor mediano da avaliação bancária, euros por m², novembro de 2026",
+   "pag": "Habitação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "O concelho tem 8 717 alunos do pré-escolar ao secundário, 90,5 % no ensino público: 1 409 no pré-escolar, 2 484 no 1.º ciclo, 1 172 no 2.º ciclo, 2 056 no 3.º ciclo e 1 596 no secundário (2024/2025, DGEEC, através do INE).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Cultura e desporto",
+   "u": "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 41,6 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
+   "pag": "Cultura e desporto",
+   "pid": "cultura"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Das 7 382 empresas com sede no concelho em 2024, 7 196 eram microempresas e nenhuma era grande. Nesse ano nasceram 1 202 empresas e fecharam 964. Das empresas nascidas em 2022, 52,0 % continuavam ativas dois anos depois, contra 55,9 % no país (INE: empresas, nascimentos, encerramentos e sobrevivência).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Segurança",
+   "u": "Os crimes registados no concelho em 2025 foram 7,4 % dos da Península de Setúbal (INE).",
+   "pag": "Segurança",
+   "pid": "seguranca"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2025 estavam registadas no porto de Sesimbra 466 embarcações de pesca com motor, 8,3 % da frota nacional, e 104 sem motor (DGRM, através do INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92,4 % na hotelaria (INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97,1 % desse valor (INE).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "Até ao fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027).",
+   "pag": "Contas do município",
+   "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Investimentos previstos",
+   "u": "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 23 de dezembro de 2026 tinha recebido 24,5 milhões, 83,3 % do total (Recuperar Portugal, através do portal Mais Transparência).",
+   "pag": "Investimentos previstos",
+   "pid": "investimentos"
   }
  ],
  "assin": {
@@ -2523,24 +2522,24 @@
   "idade": "[\"Santiago tem a população mais velha do concelho\", \"Idade média dos residentes, em anos, 2021\", null]",
   "env": "[\"O envelhecimento aumentou, mas o concelho continua mais jovem do que o país\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, 2025\", null]",
   "mig": "[\"O saldo migratório é positivo, mas cai todos os anos\", \"Diferença entre quem veio viver para o concelho e quem saiu, em pessoas\", null]",
-  "precos": "[\"O preço das casas duplicou em cinco anos\", \"Valor mediano das vendas nos 12 meses anteriores, euros por m²\", \"Entre o 2.º trimestre de 2021 e o 2.º trimestre de 2026 a subida foi de 104 % em Sesimbra e de 86 % no país. Valores nominais, sem descontar a inflação.\"]",
-  "precof": "[\"As casas em Santiago custam mais 43 % do que no conjunto do concelho\", \"Valor mediano das vendas, euros por m², 2.º trimestre de 2026\", null]",
+  "precos": "[\"O preço das casas duplicou em cinco anos\", \"Valor mediano das vendas nos 12 meses anteriores, euros por m²\", \"Entre o 2.º trimestre de 2021 e o 2.º trimestre de 2026 a subida foi de 103,9 % em Sesimbra e de 85,9 % no país. Valores nominais, sem descontar a inflação.\"]",
+  "precof": "[\"As casas em Santiago custam mais 42,9 % do que no conjunto do concelho\", \"Valor mediano das vendas, euros por m², 2.º trimestre de 2026\", null]",
   "renda": "[\"As rendas novas estão acima do país e abaixo da Península\", \"Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026\", \"Mede só contratos novos. Não diz quanto pagam as famílias que já arrendavam.\"]",
   "aloj": "[\"Em Santiago há mais casas de segunda residência do que de morada habitual\", \"Percentagem de alojamentos por uso, 2021\", null]",
   "elh": "[\"O diagnóstico de 2021 identificou 523 famílias em condições indignas\", \"Famílias por tipo de carência, diagnóstico municipal de 2021\", \"Correspondem a 1 272 pessoas. O diagnóstico tem cinco anos.\"]",
   "medfam": "[\"A comissão de utentes fala em 12 500 pessoas sem médico de família na Quinta do Conde\", \"Utentes sem médico de família, junho de 2025\", \"Não é um dado oficial e não foi verificado. Não há um valor público mais recente.\"]",
   "medicos": "[\"Vivem no concelho 2 médicos por mil habitantes, contra 5,7 no país\", \"Médicos residentes por mil habitantes, 2025\", \"O indicador conta médicos pelo sítio onde moram, não onde trabalham. Serve para comparar territórios, não para medir o acesso a consultas.\"]",
   "enf": "[\"Trabalham no concelho 6,2 enfermeiros por mil habitantes, contra 7,7 no país\", \"Enfermeiros por mil habitantes, por local de trabalho, 2025\", \"Conta os enfermeiros pelo sítio onde trabalham. O gráfico dos médicos conta-os pelo sítio onde moram, por isso os dois não se comparam.\"]",
-  "ganho": "[\"Quem trabalha no concelho ganha menos 17 % do que a média nacional\", \"Ganho médio mensal por conta de outrem, em euros, 2024\", \"Conta os empregos localizados no concelho, não os residentes que trabalham fora.\"]",
-  "lic": "[\"Entre licenciados, a diferença atinge 25 %\", \"Ganho médio mensal de trabalhadores com licenciatura, em euros, 2024\", null]",
+  "ganho": "[\"Quem trabalha no concelho ganha menos 17,3 % do que a média nacional\", \"Ganho médio mensal por conta de outrem, em euros, 2024\", \"Conta os empregos localizados no concelho, não os residentes que trabalham fora.\"]",
+  "lic": "[\"Entre licenciados, a diferença atinge 25,2 %\", \"Ganho médio mensal de trabalhadores com licenciatura, em euros, 2024\", null]",
   "rend": "[\"O rendimento declarado muda com a freguesia\", \"Mediana do rendimento anual por contribuinte, depois do IRS, em euros, 2024\", null]",
-  "poder": "[\"O poder de compra fica 8 % abaixo do país\", \"Poder de compra por habitante, Portugal = 100, 2023\", null]",
+  "poder": "[\"O poder de compra fica 8,2 % abaixo do país\", \"Poder de compra por habitante, Portugal = 100, 2023\", null]",
   "peixe": "[\"Um em cada seis quilos de peixe descarregado no país passa por Sesimbra\", \"Capturas nominais por porto de descarga, em toneladas, 2025\", \"O total nacional foi de 119 570 toneladas. A figura mostra os cinco maiores portos.\"]",
   "especies": "[\"A cavala e a sardinha pesam mais de metade\", \"Principais capturas descarregadas em Sesimbra, em toneladas, 2025\", null]",
   "dorm": "[\"Mais de metade das dormidas é de residentes no estrangeiro\", \"Dormidas em alojamento turístico por país de residência, 2025\", \"Total de 273 281 dormidas, das quais 52 % de residentes no estrangeiro. São menos de metade dos hóspedes (47 %), mas ficam mais noites: 2,5 em média, contra 2,0 de quem vive em Portugal. Os alojamentos locais com menos de dez camas não entram nesta estatística.\"]",
-  "desemp": "[\"O desemprego inscrito desceu 13 % em cinco anos\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de novembro, número de pessoas\", \"São pessoas inscritas, não a taxa de desemprego. Quem não se inscreve no IEFP não entra nesta conta. A maior descida é a dos inscritos há um ano ou mais, menos 42 %. No país, o desemprego registado desceu 18 % no mesmo período, de 345 884 para 284 202 pessoas (IEFP). As mulheres são 59 % dos inscritos.\"]",
+  "desemp": "[\"O desemprego inscrito desceu 13,4 % em cinco anos\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de novembro, número de pessoas\", \"São pessoas inscritas, não a taxa de desemprego. Quem não se inscreve no IEFP não entra nesta conta. A maior descida é a dos inscritos há um ano ou mais, menos 42 %. No país, o desemprego registado desceu 18 % no mesmo período, de 345 884 para 284 202 pessoas (IEFP). As mulheres são 59 % dos inscritos.\"]",
   "crime": "[\"Há mais crimes registados por habitante do que no país\", \"Crimes registados pelas polícias por mil habitantes, 2025\", \"Conta os crimes registados pelas autoridades policiais no concelho.\"]",
-  "crimeser": "[\"Os crimes registados subiram até 2023 e mantêm-se perto desse nível\", \"Crimes registados pelas polícias no concelho, por ano\", \"Desde 2021, a subida foi de 22 %, ou de 13 % por habitante (indicador 0012260), porque a população também cresceu. 2021 ainda foi um ano com restrições da pandemia. Conta crimes registados, não crimes cometidos: mais queixas ou mais fiscalização também aumentam o número.\"]",
+  "crimeser": "[\"Os crimes registados subiram até 2023 e mantêm-se perto desse nível\", \"Crimes registados pelas polícias no concelho, por ano\", \"Desde 2021, a subida foi de 22,0 %, ou de 12,6 % por habitante (indicador 0012260), porque a população também cresceu. 2021 ainda foi um ano com restrições da pandemia. Conta crimes registados, não crimes cometidos: mais queixas ou mais fiscalização também aumentam o número.\"]",
   "acid": "[\"Os acidentes com vítimas ficaram entre 131 e 152 por ano desde 2021\", \"Acidentes de viação com vítimas nas estradas do concelho, por ano\", \"Em 2025 morreram 3 pessoas, 15 ficaram feridas com gravidade e 152 com ferimentos ligeiros. Por cada 100 acidentes morreram 2,2 pessoas, contra 1,5 no país. Entre 2021 e 2025 morreram 17 pessoas nas estradas do concelho (indicador 0012775).\"]",
   "vd": "[\"Os crimes registados de violência doméstica subiram até 2023 e desceram nos dois anos seguintes\", \"Crimes de violência doméstica contra cônjuge ou análogos registados pelas polícias no concelho, por ano\", \"Em 2025 foram 2,3 por mil habitantes, como na Península de Setúbal, e 2,2 no país (cálculo com a população usada pelo INE no indicador 0012260). Conta crimes registados, não crimes cometidos: só entram os casos que chegam às polícias.\"]",
   "crimecat": "[\"A diferença para o país está nos crimes contra o património\", \"Crimes registados por mil habitantes, por categoria, 2025\", \"Os crimes contra o património incluem furtos e roubos. A condução com álcool conta casos com taxa igual ou superior a 1,2 g/l.\"]",
@@ -2567,7 +2566,7 @@
   "vendas": "[\"Venderam-se 1 159 casas no concelho num ano\", \"Vendas de alojamentos familiares nos 12 meses até ao 2.º trimestre de 2026\", null]",
   "verao": "[\"Quatro em cada dez dormidas são no verão\", \"Dormidas de julho a setembro no total do ano, em percentagem, 2025\", \"A estada média é de 2,2 noites, abaixo do país (2,5).\"]",
   "desserie": "[\"Em 2026, o desemprego inscrito foi mais alto em janeiro e mais baixo em junho\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de cada mês, número de pessoas\", \"\"]",
-  "avaliacao": "[\"Os bancos avaliam as casas 20 % acima da média do país\", \"Valor mediano da avaliação bancária, euros por m², novembro de 2026\", \"É o valor que os bancos atribuem às casas para conceder crédito, não o preço de venda.\"]",
+  "avaliacao": "[\"Os bancos avaliam as casas 20,4 % acima da média do país\", \"Valor mediano da avaliação bancária, euros por m², novembro de 2026\", \"É o valor que os bancos atribuem às casas para conceder crédito, não o preço de venda.\"]",
   "mfam": "[\"Quatro em cada dez utentes da ULS da Arrábida não têm médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026\", \"A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São 102 542 utentes sem médico de família.\"]",
   "mfamser": "[\"Na ULS da Arrábida, a parte de utentes sem médico de família subiu de 26,2 % para 39,8 % em três anos\", \"Utentes da ULS da Arrábida sem médico de família, em percentagem, em junho de cada ano\", null]",
   "modo21": "[\"Dois terços das deslocações diárias são em transporte individual\", \"Residentes empregados ou estudantes por modo de deslocação para o trabalho ou a escola, em percentagem, 2021\", \"O transporte coletivo e o modo pedonal vêm de dois indicadores próximos do INE (0013347 e 0013345). O transporte individual é sobretudo o automóvel.\"]",
@@ -2625,7 +2624,7 @@
   "museus": "[\"Há quase o dobro das visitas a museus por residente do que no país\", \"Visitas a museus por residente, 2025\", \"O concelho tem um museu, que recebeu 184 752 visitantes em 2025.\"]",
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
   "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros e a câmara fechou o ano com um saldo negativo de 1,0 milhões, depois de um saldo positivo de 0,8 milhões em 2024.\"]",
-  "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
+  "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83,0 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
   "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros, mas a DGAL não publicou a despesa reportada por município.\"]",
   "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191,1 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
   "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]",
@@ -2687,7 +2686,7 @@
    "Em 2024 morreram 2,7 residentes por mil com tumores malignos e 2,8 por mil com doenças do aparelho circulatório. No país os valores foram 2,6 e 2,8 (INE: tumores e aparelho circulatório)."
   ],
   "educacao": [
-   "O concelho tem 8 717 alunos do pré-escolar ao secundário, 91 % no ensino público: 1 409 no pré-escolar, 2 484 no 1.º ciclo, 1 172 no 2.º ciclo, 2 056 no 3.º ciclo e 1 596 no secundário (2024/2025, DGEEC, através do INE).",
+   "O concelho tem 8 717 alunos do pré-escolar ao secundário, 90,5 % no ensino público: 1 409 no pré-escolar, 2 484 no 1.º ciclo, 1 172 no 2.º ciclo, 2 056 no 3.º ciclo e 1 596 no secundário (2024/2025, DGEEC, através do INE).",
    "Em 2024, as creches e amas licenciadas tinham lugar para 43 % das crianças com menos de 3 anos residentes no concelho. Na mediana dos municípios do país eram 64 % (GEP/MTSSS, Carta Social, através do ODSlocal).",
    "A taxa de analfabetismo era de 2,6 % em 2021, abaixo do país (3,1 %) (INE, Censos 2021).",
    "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027).",
@@ -2726,7 +2725,7 @@
    "As compras com cartão nos terminais do concelho foram de 6 674 euros por residente em 2025, contra 7 502 no país (SIBS, através do INE).",
    "As mulheres ganham em média menos 9 % do que os homens nos empregos do concelho. No país a diferença é de 7,7 % (Quadros de Pessoal, através do INE, 2024).",
    "Em 2025 havia 1 896 beneficiários de subsídio de desemprego no concelho (Segurança Social, através do INE).",
-   "Das 7 382 empresas com sede no concelho em 2024, 7 196 eram microempresas e nenhuma era grande. Nesse ano nasceram 1 202 empresas e fecharam 964. Das empresas nascidas em 2022, 52 % continuavam ativas dois anos depois, contra 56 % no país (INE: empresas, nascimentos, encerramentos e sobrevivência).",
+   "Das 7 382 empresas com sede no concelho em 2024, 7 196 eram microempresas e nenhuma era grande. Nesse ano nasceram 1 202 empresas e fecharam 964. Das empresas nascidas em 2022, 52,0 % continuavam ativas dois anos depois, contra 55,9 % no país (INE: empresas, nascimentos, encerramentos e sobrevivência).",
    "A câmara é o maior empregador com sede no concelho: tinha 1 387 postos de trabalho ocupados em dezembro de 2026, incluindo o pessoal não docente das escolas. Nenhuma empresa com sede no concelho tem 250 ou mais pessoas ao serviço. As maiores são 12 empresas médias, com 50 a 249 (Mapa de Pessoal 2027, INE).",
    "Em 2023, 20,1 % dos residentes estavam em risco de pobreza, isto é, viviam em famílias com rendimento inferior a 60 % do rendimento mediano do concelho. Na mediana dos municípios do país eram 18,6 % (GPEARI, Ministério das Finanças, através do ODSlocal).",
    "Em 2024, 38 empresas do concelho tinham o estatuto PME Líder, atribuído pelo IAPMEI a pequenas e médias empresas com bom desempenho financeiro. Eram 20 em 2022 (IAPMEI, através do ODSlocal).",
@@ -2741,7 +2740,7 @@
    "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025)."
   ],
   "seguranca": [
-   "Os crimes registados no concelho em 2025 foram 7 % dos da Península de Setúbal (INE).",
+   "Os crimes registados no concelho em 2025 foram 7,4 % dos da Península de Setúbal (INE).",
    "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
@@ -2754,10 +2753,10 @@
    "Em 2025 a taxa de ocupação das camas turísticas foi de 49,7 %, um pouco acima do país (48,2 %). O concelho tinha 1 565 camas (INE).",
    "Em outubro de 2026 os alojamentos turísticos receberam 12 388 hóspedes, que somaram 23 924 dormidas (INE).",
    "Em 2025 houve 462 dormidas em alojamentos turísticos por cada 100 residentes, contra 719 no país. Há 26 camas turísticas por mil habitantes, contra 44 no país (INE).",
-   "Em 2025 estavam registadas no porto de Sesimbra 466 embarcações de pesca com motor, 8 % da frota nacional, e 104 sem motor (DGRM, através do INE).",
+   "Em 2025 estavam registadas no porto de Sesimbra 466 embarcações de pesca com motor, 8,3 % da frota nacional, e 104 sem motor (DGRM, através do INE).",
    "Em 2026 o concelho tinha 5 praias vigiadas, 2 delas acessíveis a pessoas com mobilidade condicionada (APA, através do INE: vigiadas e acessíveis).",
    "Em 2025 o INE contava 21 estabelecimentos de alojamento turístico no concelho: 5 de hotelaria, 15 de alojamento local e 1 de turismo no espaço rural. Este inquérito só inclui o alojamento local com 10 ou mais camas (INE).",
-   "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92 % na hotelaria (INE).",
+   "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92,4 % na hotelaria (INE).",
    "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos)."
   ],
   "ambiente": [
@@ -2770,7 +2769,7 @@
    "Foram distribuídos 77,2 m³ de água por residente em 2023, mais do que no país (64,9 m³). As segundas residências e os visitantes contam no consumo, mas não nos residentes (INE).",
    "Em 2025 arderam 1,8 hectares no concelho, sobretudo terreno agrícola (ICNF, através do INE).",
    "Em 2024, 55 % dos edifícios do concelho com certificado energético tinham classificação entre A+ e C. Na mediana dos municípios eram 43 % (SCE e DGT, através do ODSlocal).",
-   "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97 % desse valor (INE).",
+   "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97,1 % desse valor (INE).",
    "Em 2024, 26 % dos resíduos urbanos do concelho foram preparados para reutilização e reciclagem, contra 37 % no país (INE).",
    "Entre 1975 e 2025 arderam no concelho 2 668 hectares, e 11 % do território ardeu pelo menos uma vez (ICNF, áreas ardidas, com valores por concelho do Observatório dos Solos e do Território).",
    "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
@@ -2779,9 +2778,8 @@
    "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE)."
   ],
   "contas": [
-   "No fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano, segundo os números provisórios do relatório do orçamento para 2027.",
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
-   "Até ao fim de novembro de 2026, a câmara tinha cobrado 83 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027).",
+   "Até ao fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027).",
    "Os maiores fornecedores da câmara em 2026 foram a EDP Comercial (6,2 milhões de euros, eletricidade), a Gertal (5,6 milhões, refeições escolares), a Construções Pragosa (2,0 milhões, Estrada das Pedreiras), a Edugep (1,9 milhões, atividades nas escolas) e a Tempo Analógico (1,4 milhões, Loja do Cidadão) (Portal BASE).",
    "Em 2025, a câmara comunicou 2,1 milhões de euros em subvenções a 40 entidades. Os Bombeiros Voluntários de Sesimbra receberam 556 mil euros, a Cercizimbra 214 mil, os Serviços Sociais dos trabalhadores da câmara 201 mil e a Liga dos Amigos da Lagoa de Albufeira 135 mil (lista de subvenções 2025).",
    "Em 2025, as receitas da câmara (sem empréstimos) foram de 1 275 euros por habitante, perto do país (1 255) e acima da Península (920) (DGAL, através do INE).",
@@ -2794,7 +2792,7 @@
    "A Estratégia Local de Habitação prevê comprar 47 casas em Santiago (10,2 milhões de euros) e 72 na Quinta do Conde (15,5 milhões). Os dois valores estão sem financiamento definido (PPI 2027–2031).",
    "A Casa do Povo, a demolição das instalações do antigo Ciclo e os arranjos exteriores do novo Tribunal têm cerca de 1 milhão cada, na mesma situação (PPI 2027–2031).",
    "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031).",
-   "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 23 de dezembro de 2026 tinha recebido 24,5 milhões, 83 % do total (Recuperar Portugal, através do portal Mais Transparência)."
+   "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 23 de dezembro de 2026 tinha recebido 24,5 milhões, 83,3 % do total (Recuperar Portugal, através do portal Mais Transparência)."
   ],
   "cultura": [
    "Em 2025, a cultura e o desporto pesaram 8,4 % da despesa da câmara, contra 5,4 % em 2021. No país foram 9,5 % (INE).",
@@ -2803,7 +2801,7 @@
    "O concelho tem 2 recintos de espetáculos, com 457 lugares sentados (INE, 2025).",
    "As 3 galerias e espaços de exposições temporárias do concelho acolheram 104 exposições em 2025 (INE).",
    "Há 11 bens imóveis culturais classificados no concelho: 8 monumentos, 1 conjunto e 2 sítios (INE, 2025).",
-   "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 42 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
+   "Dos visitantes do museu em 2025, 76 829 eram estrangeiros, 41,6 % do total. Os grupos escolares foram 1,3 % dos visitantes, contra 8 % no país (INE: estrangeiros e grupos escolares).",
    "A câmara gastou 1,2 milhões de euros em atividades e equipamentos desportivos em 2025 (INE)."
   ]
  },
