@@ -217,15 +217,17 @@ def fig_sns(r):
     mes = MESES[int(per[5:]) - 1] + ' de ' + per[:4]
     return {'d': [['ULS da Arrábida', pc(r['arr'])], ['Lisboa e Vale do Tejo', pc(r['lvt'])], ['Portugal', pc(r['pt'])]],
             'u': 'Utentes inscritos nos centros de saúde sem médico de família, em percentagem, ' + mes, 'a': mes,
-            'n': 'A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São ' + f"{r['arr']['s']:,}".replace(',', '\u00a0') + ' utentes sem médico de família. O SNS não publica o número só de Sesimbra.'}
+            'n': 'A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São ' + f"{r['arr']['s']:,}".replace(',', '\u00a0') + ' utentes sem médico de família.'}
 
 
 # ---------- Portal BASE: contratos da câmara (recolhido no navegador, numa página de www.base.gov.pt) ----------
 NIF_CAMARA = '501144218'
 def js_base():
-    """Script para correr numa página de www.base.gov.pt: junta os contratos dos três últimos anos completos."""
-    a = datetime.date.today().year
-    anos = [a - 3, a - 2, a - 1]
+    """Script para correr numa página de www.base.gov.pt: junta os contratos de três anos.
+    Em dezembro (a tarefa corre no último dia do mês) entra o ano corrente, que o site já mostra. Nos outros meses, os três últimos anos completos."""
+    hoje = datetime.date.today()
+    a = hoje.year if hoje.month == 12 else hoje.year - 1
+    anos = [a - 2, a - 1, a]
     return ("(async()=>{const P=s=>+String(s).replace(/[€\\s.]/g,'').replace(',','.');const out={anos:{},proc:{},forn:[],aq:0,ano:" + str(anos[-1]) + "};"
             "for(const y of " + json.dumps(anos) + "){let all=[],ids=new Set(),tot=1;for(let p=0;p<60&&all.length<tot;p++){"
             "const body=new URLSearchParams({type:'search_contratos',version:'130.0',query:`tipo=0&tipocontrato=0&adjudicante=" + NIF_CAMARA + "&desdedatapublicacao=${y}-01-01&atedatapublicacao=${y}-12-31&pais=0&distrito=0&concelho=0`,sort:'-publicationDate',page:String(p),size:'25'});"
@@ -259,18 +261,18 @@ def fig_base(r):
     tot = sum(v[1] for v in proc.values()) or 1
     kmax = max(proc, key=lambda k: proc[k][1])
     sv = proc[kmax][1] / tot
-    frase = 'Mais de metade' if sv > 0.5 else 'Quase metade' if sv >= 0.4 else f'{round(sv * 100)}{P}'
+    frase = 'Mais de metade' if sv > 0.5 else 'Quase metade' if sv >= 0.4 else f'{_f1(sv * 100)}{P}'
     t = f'{frase} do valor contratado em {ult} foi por {kmax.lower()}'
     n = f'Contratos publicados em {ult}.'
     ad = proc.get('Ajuste direto')
     if ad:
         pv = ad[1] / tot
         mais_usado = max(proc, key=lambda k: proc[k][0]) == 'Ajuste direto'
-        n = (f'O ajuste direto é o procedimento mais usado em número de contratos, mas vale {round(pv * 100)}{P} do valor.' if mais_usado
-             else f'O ajuste direto vale {round(pv * 100)}{P} do valor.')
+        n = (f'O ajuste direto é o procedimento mais usado em número de contratos e representa {_f1(pv * 100)}{P} do valor.' if mais_usado
+             else f'O ajuste direto representa {_f1(pv * 100)}{P} do valor.')
         aq = r.get('aq', 0)
         if aq > 100000 and ad[1] > aq:
-            n += f' Sem o que foi contratado ao abrigo de acordos-quadro nacionais, como a eletricidade, vale {round(100 * (ad[1] - aq) / (tot - aq))}{P}.'
+            n += f' Sem o que foi contratado ao abrigo de acordos-quadro nacionais, como a eletricidade, vale {_f1(100 * (ad[1] - aq) / (tot - aq))}{P}.'
     contrproc = {'d': d, 't': t,
                  'u': f'Contratos publicados em {ult} por tipo de procedimento, valor em milhões de euros',
                  'a': contr['a'], 'n': n}
@@ -438,7 +440,12 @@ def main():
                 falta = [geo for _, geo in cfg['l'] if geo not in v]
                 if falta:
                     raise ValueError('faltam ' + ', '.join(falta))
-                novo = {'d': [[rot, arredonda(v[geo], cfg['dec'])] for rot, geo in cfg['l']]}
+                if k.startswith('vz_'):
+                    # página Comparar: valores do INE sem arredondar (as casas decimais mostradas são da figura) e por ordem de valor, com a Península e o país no fim
+                    conc = sorted([[rot, round(v[geo], 2)] for rot, geo in cfg['l'] if rot not in ('Península de Setúbal', 'Portugal')], key=lambda x: -x[1])
+                    novo = {'d': conc + [[rot, round(v[geo], 2)] for rot, geo in cfg['l'] if rot in ('Península de Setúbal', 'Portugal')]}
+                else:
+                    novo = {'d': [[rot, arredonda(v[geo], cfg['dec'])] for rot, geo in cfg['l']]}
                 u = (base.get(k) or {}).get('u')
                 if u:
                     novo['u'] = re.sub(r', ((\d\.º trimestre de )|([a-zç]+ de ))?\d{4}$', ', ' + periodo_texto(per).lower() if re.match(r'^[A-Z][a-zç]+ de \d{4}$', per) else ', ' + periodo_texto(per), u)
