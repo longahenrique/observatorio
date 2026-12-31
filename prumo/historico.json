@@ -155,6 +155,11 @@
     "em": "2026-12-29",
     "p": null,
     "v": 546
+   },
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 545
    }
   ],
   "aterro": [
@@ -698,38 +703,6 @@
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "lic",
-   "tipo": "revisto",
-   "t": "Entre licenciados a diferença sobe para 25%",
-   "u": "Ganho médio mensal de trabalhadores com licenciatura, em euros, 2024",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "poder",
-   "tipo": "revisto",
-   "t": "O poder de compra fica 8% abaixo do país",
-   "u": "Poder de compra por habitante, Portugal = 100, 2023",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "dorm",
-   "tipo": "revisto",
-   "t": "Mais de metade das dormidas é de residentes no estrangeiro",
-   "u": "Dormidas em alojamento turístico por país de residência, 2025",
-   "pag": "Mar e turismo"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "fogo",
-   "tipo": "revisto",
-   "t": "A causa da maioria dos incêndios ficou por determinar",
-   "u": "Incêndios rurais no concelho por causa, 2025",
-   "pag": "Ambiente"
-  },
   {
    "em": "2026-12-31",
    "k": "banho",
@@ -2437,6 +2410,40 @@
    "t": "Das ocorrências por resolver no Nós Sesimbra, 264 eram no Castelo, 228 na Quinta do Conde e 42 em Santiago",
    "u": "Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por freguesia, número de ocorrências, 31 de dezembro de 2026",
    "pag": "Ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "alreg",
+   "tipo": "valor",
+   "t": "Há 981 alojamentos locais registados no concelho",
+   "u": "Registos ativos no Registo Nacional de Alojamento Local, por modalidade, 31 de dezembro de 2026",
+   "pag": "Mar e turismo"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "acid",
+   "tipo": "revisto",
+   "t": "Os acidentes com vítimas ficaram entre 131 e 152 por ano desde 2021",
+   "u": "Acidentes de viação com vítimas nas estradas do concelho, por ano",
+   "pag": "Segurança"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "Na ULS da Arrábida, 68,0 % dos doentes à espera de cirurgia estavam dentro do tempo máximo garantido em outubro de 2026. Havia 8 046 inscritos (SNS).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025). Os balcões de bancos e caixas de crédito eram 2,4 por 10 mil habitantes, contra 1,7 na Península de Setúbal e 2,9 no país (INE, 2025).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
   }
  ],
  "assin": {
@@ -2466,7 +2473,7 @@
   "vd": "[[[\"2021\", 117], [\"2022\", 146], [\"2023\", 178], [\"2024\", 146], [\"2025\", 136]], null, null]",
   "crimecat": "[[[\"Património, Sesimbra\", 19.6], [\"Património, país\", 16.2], [\"Integridade física, Sesimbra\", 5.4], [\"Integridade física, país\", 5], [\"Furto de veículo, Sesimbra\", 3], [\"Furto de veículo, país\", 2.4], [\"Condução com álcool, Sesimbra\", 1.5], [\"Condução com álcool, país\", 2]], null, null]",
   "dormmes": "[[[\"jan\", 10703], [\"fev\", 11494], [\"mar\", 17674], [\"abr\", 19817], [\"mai\", 25376], [\"jun\", 31183], [\"jul\", 37513], [\"ago\", 42589], [\"set\", 29874], [\"out\", 23810], [\"nov\", 13079], [\"dez\", 10169]], null, null]",
-  "alreg": "[[[\"Apartamento\", 546], [\"Moradia\", 393], [\"Estabelecimento de hospedagem\", 28], [\"Quartos\", 15]], null, null]",
+  "alreg": "[[[\"Apartamento\", 545], [\"Moradia\", 393], [\"Estabelecimento de hospedagem\", 28], [\"Quartos\", 15]], null, null]",
   "seletiva": "[[[\"Sesimbra\", 38], [\"Península de Setúbal\", 36], [\"Portugal\", 26]], null, null]",
   "retencao": "[[[\"Todo o básico, Sesimbra\", 2.4], [\"Todo o básico, país\", 3.6], [\"1.º ciclo, Sesimbra\", 0.7], [\"1.º ciclo, país\", 1.9], [\"2.º ciclo, Sesimbra\", 2.4], [\"2.º ciclo, país\", 3.6], [\"3.º ciclo, Sesimbra\", 4.6], [\"3.º ciclo, país\", 5.7]], null, null]",
   "vab": "[[[\"Sesimbra\", 20852], [\"Península de Setúbal\", 26519], [\"Portugal\", 31900]], null, null]",
@@ -2588,11 +2595,11 @@
   "desemp": "[\"O desemprego inscrito desceu 13,4 % em cinco anos\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de novembro, número de pessoas\", \"São pessoas inscritas, não a taxa de desemprego. Quem não se inscreve no IEFP não entra nesta conta. A maior descida é a dos inscritos há um ano ou mais, menos 41,9 %. No país, o desemprego registado desceu 17,8 % no mesmo período, de 345 884 para 284 202 pessoas (IEFP, Informação Mensal do Mercado de Emprego de novembro de 2021 e de novembro de 2026). As mulheres são 59 % dos inscritos.\"]",
   "crime": "[\"Há mais crimes registados por habitante do que no país\", \"Crimes registados pelas polícias por mil habitantes, 2025\", \"Conta os crimes registados pelas autoridades policiais no concelho.\"]",
   "crimeser": "[\"Os crimes registados subiram até 2023 e mantêm-se perto desse nível\", \"Crimes registados pelas polícias no concelho, por ano\", \"Desde 2021, a subida foi de 22,0 %, ou de 12,6 % por habitante (indicador 0012260), porque a população também cresceu. 2021 ainda foi um ano com restrições da pandemia. Conta crimes registados, não crimes cometidos: mais queixas ou mais fiscalização também aumentam o número.\"]",
-  "acid": "[\"Os acidentes com vítimas ficaram entre 131 e 152 por ano desde 2021\", \"Acidentes de viação com vítimas nas estradas do concelho, por ano\", \"Em 2025 morreram 3 pessoas, 15 ficaram feridas com gravidade e 152 com ferimentos ligeiros. Por cada 100 acidentes morreram 2,2 pessoas, contra 1,5 no país. Entre 2021 e 2025 morreram 17 pessoas nas estradas do concelho (indicador 0012775).\"]",
+  "acid": "[\"Os acidentes com vítimas ficaram entre 131 e 152 por ano desde 2021\", \"Acidentes de viação com vítimas nas estradas do concelho, por ano\", \"Em 2025 morreram 3 pessoas, 15 ficaram feridas com gravidade e 152 com ferimentos ligeiros. Por cada 100 acidentes morreram 2,16 pessoas, contra 1,5 no país. Entre 2021 e 2025 morreram 17 pessoas nas estradas do concelho (indicador 0012775).\"]",
   "vd": "[\"Os crimes registados de violência doméstica subiram até 2023 e desceram nos dois anos seguintes\", \"Crimes de violência doméstica contra cônjuge ou análogos registados pelas polícias no concelho, por ano\", \"Em 2025 foram 2,3 por mil habitantes, como na Península de Setúbal, e 2,2 no país (cálculo com a população usada pelo INE no indicador 0012260). Conta crimes registados, não crimes cometidos: só entram os casos que chegam às polícias.\"]",
   "crimecat": "[\"A diferença para o país está nos crimes contra o património\", \"Crimes registados por mil habitantes, por categoria, 2025\", \"Os crimes contra o património incluem furtos e roubos. A condução com álcool conta casos com taxa igual ou superior a 1,2 g/l.\"]",
   "dormmes": "[\"Em agosto há quatro vezes mais dormidas do que em dezembro\", \"Dormidas nos alojamentos turísticos do concelho, por mês, 2025\", \"Não inclui quem fica em casa de família ou em segunda residência própria. A população presente no verão é por isso ainda maior do que estas dormidas sugerem.\"]",
-  "alreg": "[\"Há 982 alojamentos locais registados no concelho\", \"Registos ativos no Registo Nacional de Alojamento Local, por modalidade, 28 de dezembro de 2026\", \"Os registos somam 3 223 camas e lugares para 5 230 hóspedes, segundo a capacidade declarada por cada alojamento: 1 697 camas no Castelo, 1 362 em Santiago e 164 na Quinta do Conde. São mais do dobro das camas dos alojamentos turísticos contadas pelo INE, porque essa estatística deixa de fora os alojamentos locais com menos de dez camas. Um registo pode estar ativo sem receber hóspedes.\"]",
+  "alreg": "[\"Há 981 alojamentos locais registados no concelho\", \"Registos ativos no Registo Nacional de Alojamento Local, por modalidade, 31 de dezembro de 2026\", \"Os registos somam 3 221 camas e lugares para 5 226 hóspedes, segundo a capacidade declarada por cada alojamento: 1 694 camas no Castelo, 1 363 em Santiago e 164 na Quinta do Conde. São mais do dobro das camas dos alojamentos turísticos contadas pelo INE, porque essa estatística deixa de fora os alojamentos locais com menos de dez camas. Um registo pode estar ativo sem receber hóspedes.\"]",
   "seletiva": "[\"A recolha seletiva pesa mais em Sesimbra do que no país\", \"Resíduos urbanos recolhidos seletivamente, em percentagem do total recolhido, 2025\", \"\"]",
   "retencao": "[\"A retenção e a desistência sobem ao longo do básico e ficam abaixo do país em cada ciclo\", \"Alunos que ficaram retidos ou desistiram, por ciclo, em percentagem, ano letivo 2024/2025\", \"Na Península de Setúbal, a taxa do conjunto do básico foi de 5,2 %.\"]",
   "vab": "[\"Cada pessoa ao serviço das empresas do concelho gera 20 852 € por ano, contra 31 900 € no país\", \"Valor acrescentado bruto das empresas por pessoa ao serviço, em euros, 2024\", \"O valor acrescentado bruto é a riqueza que as empresas criam, sem o que compram a outras. No concelho foram 291 milhões de euros, divididos pelas 13 939 pessoas ao serviço (indicador 0013861). Deixa de fora o Estado, como as escolas, os centros de saúde e a câmara. O INE não calcula o PIB de cada concelho.\"]",
@@ -2725,7 +2732,7 @@
    "A conclusão da nova unidade da Quinta do Conde estava entre as ações previstas pelo município para 2026.",
    "Em 2025 trabalhavam no concelho 367 enfermeiras e enfermeiros (Ordem dos Enfermeiros, através do INE).",
    "Em 2025 havia 53 médicos dentistas a residir no concelho (Ordem dos Médicos Dentistas, através do INE).",
-   "Na ULS da Arrábida, 67,8 % dos doentes à espera de cirurgia estavam dentro do tempo máximo garantido em setembro de 2026. Havia 8 151 inscritos (SNS).",
+   "Na ULS da Arrábida, 68,0 % dos doentes à espera de cirurgia estavam dentro do tempo máximo garantido em outubro de 2026. Havia 8 046 inscritos (SNS).",
    "Em novembro de 2026, 43 % das mulheres dos 50 aos 70 anos inscritas na ULS da Arrábida tinham mamografia nos últimos dois anos. No rastreio do cancro do colo do útero eram 57 % e no do cólon e reto 52 % (SNS).",
    "As urgências da ULS da Arrábida registaram 120 799 atendimentos em 2025, dos quais 32 879 na urgência pediátrica (SNS).",
    "Em novembro de 2026, 64 % dos utentes inscritos nos centros de saúde da ULS da Arrábida tinham tido pelo menos uma consulta médica no último ano, e 80 % nos últimos três anos (SNS).",
@@ -2789,7 +2796,7 @@
    "Em 2025 havia 743 beneficiários da prestação social para a inclusão, destinada a pessoas com deficiência, e 4 695 beneficiários do abono de família (Segurança Social, através do INE: prestação e abono).",
    "Os pais gozaram 36 dias de licença parental inicial por cada 100 dias gozados pelas mães, como no país (Segurança Social, através do INE, 2025).",
    "Há 270 pensionistas da Segurança Social por mil pessoas em idade ativa, contra 310 no país (Segurança Social, através do INE, 2024).",
-   "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025)."
+   "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025). Os balcões de bancos e caixas de crédito eram 2,4 por 10 mil habitantes, contra 1,7 na Península de Setúbal e 2,9 no país (INE, 2025)."
   ],
   "seguranca": [
    "Os crimes registados no concelho em 2025 foram 7,4 % dos da Península de Setúbal (INE).",
@@ -3882,6 +3889,31 @@
      [
       "Apartamento",
       546
+     ],
+     [
+      "Moradia",
+      393
+     ],
+     [
+      "Estabelecimento de hospedagem",
+      28
+     ],
+     [
+      "Quartos",
+      15
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Registos ativos no Registo Nacional de Alojamento Local, por modalidade, 31 de dezembro de 2026",
+    "d": [
+     [
+      "Apartamento",
+      545
      ],
      [
       "Moradia",

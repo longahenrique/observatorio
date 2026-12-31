@@ -1,0 +1,1038 @@
+{
+ "figs": {
+  "env": {
+   "d": [
+    [
+     "Sesimbra",
+     144.2
+    ],
+    [
+     "Península de Setúbal",
+     153.7
+    ],
+    [
+     "Portugal",
+     188.8
+    ]
+   ],
+   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, 2025",
+   "a": "22/06/2026",
+   "t": "Há 144,2 idosos por cada 100 jovens, menos do que na Península de Setúbal e no país"
+  },
+  "medicos": {
+   "d": [
+    [
+     "Sesimbra",
+     2.0
+    ],
+    [
+     "Península de Setúbal",
+     3.3
+    ],
+    [
+     "Portugal",
+     5.7
+    ]
+   ],
+   "a": "28/07/2026"
+  },
+  "enf": {
+   "d": [
+    [
+     "Sesimbra",
+     6.2
+    ],
+    [
+     "Península de Setúbal",
+     7.1
+    ],
+    [
+     "Portugal",
+     7.7
+    ]
+   ],
+   "a": "25/07/2026"
+  },
+  "ganho": {
+   "d": [
+    [
+     "Sesimbra",
+     1302.97
+    ],
+    [
+     "Península de Setúbal",
+     1545.45
+    ],
+    [
+     "Portugal",
+     1576.03
+    ]
+   ],
+   "u": "Ganho médio mensal por conta de outrem, em euros, 2024",
+   "a": "27/03/2026",
+   "t": "Quem trabalha no concelho ganha menos 17,3 % do que a média nacional"
+  },
+  "poder": {
+   "d": [
+    [
+     "Sesimbra",
+     91.83
+    ],
+    [
+     "Península de Setúbal",
+     99.35
+    ],
+    [
+     "Portugal",
+     100.0
+    ]
+   ],
+   "a": "06/11/2025",
+   "t": "O poder de compra fica 8,2 % abaixo do país"
+  },
+  "lixo": {
+   "d": [
+    [
+     "Sesimbra",
+     703
+    ],
+    [
+     "Península de Setúbal",
+     531
+    ],
+    [
+     "Portugal",
+     497
+    ]
+   ],
+   "a": "04/12/2026",
+   "t": "O concelho recolhe mais lixo por residente do que o país"
+  },
+  "crime": {
+   "d": [
+    [
+     "Sesimbra",
+     36.6
+    ],
+    [
+     "Península de Setúbal",
+     31.5
+    ],
+    [
+     "Portugal",
+     32.0
+    ]
+   ],
+   "a": "26/06/2026",
+   "t": "Há mais crimes registados por habitante do que no país"
+  },
+  "rend": {
+   "d": [
+    [
+     "Quinta do Conde",
+     14265
+    ],
+    [
+     "Castelo",
+     13514
+    ],
+    [
+     "Santiago",
+     11779
+    ],
+    [
+     "Sesimbra (concelho)",
+     13730
+    ],
+    [
+     "Península de Setúbal",
+     13284
+    ],
+    [
+     "Portugal",
+     12316
+    ]
+   ],
+   "u": "Mediana do rendimento anual por contribuinte, depois do IRS, em euros, 2024",
+   "a": "24/07/2026"
+  },
+  "precof": {
+   "d": [
+    [
+     "Santiago",
+     4380
+    ],
+    [
+     "Quinta do Conde",
+     3009
+    ],
+    [
+     "Castelo",
+     2837
+    ],
+    [
+     "Península de Setúbal",
+     2890
+    ],
+    [
+     "Portugal",
+     2264
+    ]
+   ],
+   "u": "Valor mediano das vendas, euros por m², 2.º trimestre de 2026",
+   "a": "23/10/2026"
+  },
+  "renda": {
+   "d": [
+    [
+     "Santiago",
+     14.06
+    ],
+    [
+     "Quinta do Conde",
+     9.91
+    ],
+    [
+     "Castelo",
+     9.56
+    ],
+    [
+     "Sesimbra (concelho)",
+     10.19
+    ],
+    [
+     "Península de Setúbal",
+     11.56
+    ],
+    [
+     "Portugal",
+     9.76
+    ]
+   ],
+   "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
+   "a": "29/09/2026"
+  },
+  "aterro": {
+   "d": [
+    [
+     "Sesimbra",
+     78.6
+    ],
+    [
+     "Península de Setúbal",
+     71.3
+    ],
+    [
+     "Portugal",
+     48.9
+    ]
+   ],
+   "u": "Resíduos urbanos depositados em aterro, em percentagem, 2025",
+   "a": "04/12/2026"
+  },
+  "seletiva": {
+   "d": [
+    [
+     "Sesimbra",
+     38
+    ],
+    [
+     "Península de Setúbal",
+     36
+    ],
+    [
+     "Portugal",
+     26
+    ]
+   ],
+   "u": "Resíduos urbanos recolhidos seletivamente, em percentagem do total recolhido, 2025",
+   "a": "04/12/2026"
+  },
+  "avaliacao": {
+   "d": [
+    [
+     "Sesimbra",
+     2717
+    ],
+    [
+     "Península de Setúbal",
+     2815
+    ],
+    [
+     "Portugal",
+     2257
+    ]
+   ],
+   "u": "Valor mediano da avaliação bancária, euros por m², novembro de 2026",
+   "a": "29/12/2026",
+   "t": "Os bancos avaliam as casas 20,4 % acima da média do país"
+  },
+  "proprias": {
+   "d": [
+    [
+     "Sesimbra",
+     71.2
+    ],
+    [
+     "Península de Setúbal",
+     60.5
+    ],
+    [
+     "Portugal",
+     49.9
+    ]
+   ],
+   "u": "Receitas próprias no total das receitas da câmara municipal, em percentagem, 2025",
+   "a": "21/11/2026"
+  },
+  "pessoal": {
+   "d": [
+    [
+     "Sesimbra",
+     42.5
+    ],
+    [
+     "Península de Setúbal",
+     36.6
+    ],
+    [
+     "Portugal",
+     30.0
+    ]
+   ],
+   "u": "Despesas com pessoal no total das despesas da câmara municipal, em percentagem, 2025",
+   "a": "21/11/2026",
+   "t": "O pessoal pesa mais na despesa da câmara do que no país"
+  },
+  "rsi": {
+   "d": [
+    [
+     "Sesimbra",
+     18.3
+    ],
+    [
+     "Península de Setúbal",
+     27.8
+    ],
+    [
+     "Portugal",
+     21.4
+    ]
+   ],
+   "a": "03/11/2026",
+   "t": "Há menos beneficiários do RSI do que no país"
+  },
+  "pensao": {
+   "d": [
+    [
+     "Sesimbra",
+     9208
+    ],
+    [
+     "Península de Setúbal",
+     9225
+    ],
+    [
+     "Portugal",
+     8066
+    ]
+   ],
+   "u": "Valor médio anual das pensões da Segurança Social, em euros, 2025",
+   "a": "28/08/2026"
+  },
+  "superior": {
+   "d": [
+    [
+     "Sesimbra",
+     10.7
+    ],
+    [
+     "Península de Setúbal",
+     17.9
+    ],
+    [
+     "Portugal",
+     26.6
+    ]
+   ],
+   "u": "Trabalhadores por conta de outrem com ensino superior, em percentagem, 2024",
+   "a": "27/03/2026"
+  },
+  "verao": {
+   "d": [
+    [
+     "Sesimbra",
+     40.2
+    ],
+    [
+     "Península de Setúbal",
+     35.3
+    ],
+    [
+     "Portugal",
+     34.9
+    ]
+   ],
+   "u": "Dormidas de julho a setembro no total do ano, em percentagem, 2025",
+   "a": "09/07/2026"
+  },
+  "gini": {
+   "d": [
+    [
+     "Quinta do Conde",
+     35.0
+    ],
+    [
+     "Santiago",
+     39.1
+    ],
+    [
+     "Castelo",
+     40.3
+    ],
+    [
+     "Sesimbra (concelho)",
+     37.6
+    ],
+    [
+     "Península de Setúbal",
+     39.6
+    ],
+    [
+     "Portugal",
+     40.6
+    ]
+   ],
+   "u": "Coeficiente de Gini do rendimento bruto declarado por contribuinte, 2024",
+   "a": "24/07/2026"
+  },
+  "vendas": {
+   "d": [
+    [
+     "Quinta do Conde",
+     561
+    ],
+    [
+     "Castelo",
+     414
+    ],
+    [
+     "Santiago",
+     184
+    ]
+   ],
+   "u": "Vendas de alojamentos familiares nos 12 meses até ao 2.º trimestre de 2026",
+   "a": "23/10/2026"
+  },
+  "mig": {
+   "d": [
+    [
+     "2021",
+     2368
+    ],
+    [
+     "2022",
+     1877
+    ],
+    [
+     "2023",
+     1490
+    ],
+    [
+     "2024",
+     975
+    ],
+    [
+     "2025",
+     531
+    ]
+   ],
+   "a": "22/06/2026"
+  },
+  "crimeser": {
+   "d": [
+    [
+     "2021",
+     1784
+    ],
+    [
+     "2022",
+     1956
+    ],
+    [
+     "2023",
+     2221
+    ],
+    [
+     "2024",
+     2092
+    ],
+    [
+     "2025",
+     2177
+    ]
+   ],
+   "a": "31/03/2026"
+  },
+  "desserie": {
+   "t": "Em 2026, o desemprego inscrito foi mais alto em janeiro e mais baixo em junho",
+   "u": "Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de cada mês, número de pessoas",
+   "tipo": "colunas",
+   "d": [
+    [
+     "jan",
+     1337
+    ],
+    [
+     "fev",
+     1285
+    ],
+    [
+     "mar",
+     1276
+    ],
+    [
+     "abr",
+     1209
+    ],
+    [
+     "mai",
+     1112
+    ],
+    [
+     "jun",
+     1086
+    ],
+    [
+     "jul",
+     1136
+    ],
+    [
+     "ago",
+     1184
+    ],
+    [
+     "set",
+     1138
+    ],
+    [
+     "out",
+     1127
+    ],
+    [
+     "nov",
+     1154
+    ]
+   ],
+   "dn": [
+    "janeiro de 2026",
+    "fevereiro de 2026",
+    "março de 2026",
+    "abril de 2026",
+    "maio de 2026",
+    "junho de 2026",
+    "julho de 2026",
+    "agosto de 2026",
+    "setembro de 2026",
+    "outubro de 2026",
+    "novembro de 2026"
+   ],
+   "s": "IEFP, Desemprego registado por concelho",
+   "l": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+novembro+2026.pdf",
+   "a": "novembro de 2026",
+   "n": ""
+  },
+  "alreg": {
+   "t": "Há 981 alojamentos locais registados no concelho",
+   "u": "Registos ativos no Registo Nacional de Alojamento Local, por modalidade, 31 de dezembro de 2026",
+   "d": [
+    [
+     "Apartamento",
+     545
+    ],
+    [
+     "Moradia",
+     393
+    ],
+    [
+     "Estabelecimento de hospedagem",
+     28
+    ],
+    [
+     "Quartos",
+     15
+    ]
+   ],
+   "a": "consultado a 31/12/2026",
+   "n": "Os registos somam 3 221 camas e lugares para 5 226 hóspedes, segundo a capacidade declarada por cada alojamento: 1 694 camas no Castelo, 1 363 em Santiago e 164 na Quinta do Conde. São mais do dobro das camas dos alojamentos turísticos contadas pelo INE, porque essa estatística deixa de fora os alojamentos locais com menos de dez camas. Um registo pode estar ativo sem receber hóspedes."
+  },
+  "mfam": {
+   "d": [
+    [
+     "ULS da Arrábida",
+     39.8
+    ],
+    [
+     "Lisboa e Vale do Tejo",
+     30.0
+    ],
+    [
+     "Portugal",
+     15.5
+    ]
+   ],
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026",
+   "a": "junho de 2026",
+   "t": "Quatro em cada dez utentes da ULS da Arrábida não têm médico de família"
+  }
+ },
+ "mes": "dezembro de 2026",
+ "iefp": {
+  "2026-01": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+janeiro+2026.pdf",
+   "homens": 584,
+   "mulheres": 753,
+   "menos_1_ano": 914,
+   "um_ano_ou_mais": 423,
+   "primeiro_emprego": 65,
+   "novo_emprego": 1272,
+   "total": 1337,
+   "idades": {
+    "menos de 25": 113,
+    "25-34": 270,
+    "35-54": 627,
+    "55 ou mais": 327
+   },
+   "escolaridade": [
+    99,
+    91,
+    151,
+    268,
+    580,
+    148
+   ],
+   "inscritos_no_mes": 311,
+   "colocacoes_no_mes": 34,
+   "motivos_inscricao": [
+    9,
+    64,
+    17,
+    11,
+    167,
+    4,
+    39
+   ]
+  },
+  "2026-02": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+fevereiro+2026.pdf",
+   "homens": 577,
+   "mulheres": 708,
+   "menos_1_ano": 870,
+   "um_ano_ou_mais": 415,
+   "primeiro_emprego": 58,
+   "novo_emprego": 1227,
+   "total": 1285,
+   "idades": {
+    "menos de 25": 104,
+    "25-34": 264,
+    "35-54": 605,
+    "55 ou mais": 312
+   },
+   "escolaridade": [
+    103,
+    90,
+    154,
+    251,
+    544,
+    143
+   ],
+   "inscritos_no_mes": 200,
+   "colocacoes_no_mes": 10,
+   "motivos_inscricao": [
+    12,
+    22,
+    12,
+    7,
+    116,
+    2,
+    29
+   ]
+  },
+  "2026-03": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+mar%C3%A7o+2026.pdf",
+   "homens": 582,
+   "mulheres": 694,
+   "menos_1_ano": 874,
+   "um_ano_ou_mais": 402,
+   "primeiro_emprego": 67,
+   "novo_emprego": 1209,
+   "total": 1276,
+   "idades": {
+    "menos de 25": 118,
+    "25-34": 275,
+    "35-54": 567,
+    "55 ou mais": 316
+   },
+   "escolaridade": [
+    104,
+    86,
+    150,
+    244,
+    555,
+    137
+   ],
+   "inscritos_no_mes": 211,
+   "colocacoes_no_mes": 33,
+   "motivos_inscricao": [
+    15,
+    43,
+    16,
+    14,
+    86,
+    7,
+    30
+   ]
+  },
+  "2026-04": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+abril+2026.pdf",
+   "homens": 510,
+   "mulheres": 699,
+   "menos_1_ano": 816,
+   "um_ano_ou_mais": 393,
+   "primeiro_emprego": 51,
+   "novo_emprego": 1158,
+   "total": 1209,
+   "idades": {
+    "menos de 25": 98,
+    "25-34": 252,
+    "35-54": 549,
+    "55 ou mais": 310
+   },
+   "escolaridade": [
+    84,
+    85,
+    131,
+    227,
+    523,
+    159
+   ],
+   "inscritos_no_mes": 178,
+   "colocacoes_no_mes": 85,
+   "motivos_inscricao": [
+    5,
+    38,
+    15,
+    9,
+    75,
+    3,
+    33
+   ]
+  },
+  "2026-05": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+maio+2026.pdf",
+   "homens": 447,
+   "mulheres": 665,
+   "menos_1_ano": 710,
+   "um_ano_ou_mais": 402,
+   "primeiro_emprego": 45,
+   "novo_emprego": 1067,
+   "total": 1112,
+   "idades": {
+    "menos de 25": 91,
+    "25-34": 211,
+    "35-54": 514,
+    "55 ou mais": 296
+   },
+   "escolaridade": [
+    73,
+    74,
+    118,
+    213,
+    470,
+    164
+   ],
+   "inscritos_no_mes": 136,
+   "colocacoes_no_mes": 25,
+   "motivos_inscricao": [
+    9,
+    24,
+    6,
+    5,
+    62,
+    2,
+    28
+   ]
+  },
+  "2026-06": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+junho+2026.pdf",
+   "homens": 441,
+   "mulheres": 645,
+   "menos_1_ano": 678,
+   "um_ano_ou_mais": 408,
+   "primeiro_emprego": 46,
+   "novo_emprego": 1040,
+   "total": 1086,
+   "idades": {
+    "menos de 25": 78,
+    "25-34": 215,
+    "35-54": 499,
+    "55 ou mais": 294
+   },
+   "escolaridade": [
+    61,
+    70,
+    120,
+    202,
+    486,
+    147
+   ],
+   "inscritos_no_mes": 157,
+   "colocacoes_no_mes": 19,
+   "motivos_inscricao": [
+    6,
+    29,
+    6,
+    9,
+    70,
+    3,
+    34
+   ]
+  },
+  "2026-07": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+julho+2026.pdf",
+   "homens": 463,
+   "mulheres": 673,
+   "menos_1_ano": 725,
+   "um_ano_ou_mais": 411,
+   "primeiro_emprego": 56,
+   "novo_emprego": 1080,
+   "total": 1136,
+   "idades": {
+    "menos de 25": 85,
+    "25-34": 235,
+    "35-54": 524,
+    "55 ou mais": 292
+   },
+   "escolaridade": [
+    60,
+    69,
+    110,
+    223,
+    512,
+    162
+   ],
+   "inscritos_no_mes": 205,
+   "colocacoes_no_mes": 16,
+   "motivos_inscricao": [
+    13,
+    34,
+    7,
+    8,
+    120,
+    2,
+    21
+   ]
+  },
+  "2026-08": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+agosto+2026.pdf",
+   "homens": 468,
+   "mulheres": 716,
+   "menos_1_ano": 755,
+   "um_ano_ou_mais": 429,
+   "primeiro_emprego": 64,
+   "novo_emprego": 1120,
+   "total": 1184,
+   "idades": {
+    "menos de 25": 99,
+    "25-34": 247,
+    "35-54": 535,
+    "55 ou mais": 303
+   },
+   "escolaridade": [
+    59,
+    77,
+    113,
+    221,
+    543,
+    171
+   ],
+   "inscritos_no_mes": 170,
+   "colocacoes_no_mes": 13,
+   "motivos_inscricao": [
+    14,
+    41,
+    10,
+    8,
+    72,
+    1,
+    24
+   ]
+  },
+  "2026-09": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+setembro+2026.pdf",
+   "homens": 458,
+   "mulheres": 680,
+   "menos_1_ano": 719,
+   "um_ano_ou_mais": 419,
+   "primeiro_emprego": 70,
+   "novo_emprego": 1068,
+   "total": 1138,
+   "idades": {
+    "menos de 25": 113,
+    "25-34": 237,
+    "35-54": 493,
+    "55 ou mais": 295
+   },
+   "escolaridade": [
+    68,
+    67,
+    106,
+    201,
+    503,
+    193
+   ],
+   "inscritos_no_mes": 201,
+   "colocacoes_no_mes": 41,
+   "motivos_inscricao": [
+    20,
+    32,
+    11,
+    8,
+    103,
+    2,
+    25
+   ]
+  },
+  "2026-10": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+outubro+2026.pdf",
+   "homens": 438,
+   "mulheres": 689,
+   "menos_1_ano": 709,
+   "um_ano_ou_mais": 418,
+   "primeiro_emprego": 58,
+   "novo_emprego": 1069,
+   "total": 1127,
+   "idades": {
+    "menos de 25": 103,
+    "25-34": 230,
+    "35-54": 495,
+    "55 ou mais": 299
+   },
+   "escolaridade": [
+    59,
+    72,
+    121,
+    193,
+    502,
+    180
+   ],
+   "inscritos_no_mes": 203,
+   "colocacoes_no_mes": 18,
+   "motivos_inscricao": [
+    17,
+    31,
+    16,
+    12,
+    90,
+    2,
+    35
+   ]
+  },
+  "2026-11": {
+   "url": "https://www.iefp.pt/documents/10181/13482465/SIE+-+Desemprego+registado+por+concelhos+novembro+2026.pdf",
+   "homens": 473,
+   "mulheres": 681,
+   "menos_1_ano": 779,
+   "um_ano_ou_mais": 375,
+   "primeiro_emprego": 57,
+   "novo_emprego": 1097,
+   "total": 1154,
+   "idades": {
+    "menos de 25": 114,
+    "25-34": 236,
+    "35-54": 531,
+    "55 ou mais": 273
+   },
+   "escolaridade": [
+    65,
+    68,
+    125,
+    202,
+    510,
+    184
+   ],
+   "inscritos_no_mes": 202,
+   "colocacoes_no_mes": 24,
+   "motivos_inscricao": [
+    17,
+    37,
+    11,
+    17,
+    79,
+    2,
+    39
+   ]
+  }
+ },
+ "obras": {
+  "giacometti": [
+   [
+    15961893,
+    "19-11-2026",
+    17505,
+    "Ajuste Direto Regime Geral",
+    "Prospecção Geológico-Geotécnica da Nova Escola Secundária Michele Giacometti da Quinta do Conde",
+    "Geoworks, Unipessoal Lda"
+   ]
+  ],
+  "soromenho": [
+   [
+    15949269,
+    "18-11-2026",
+    32568,
+    "Concurso público",
+    "Apetrechamento da fase de Ampliação da Escola Básica Navegador Rodrigues Soromenho - 2026",
+    "BI-BRIGHT, COMUNICAÇÃO VISUAL INTERACTIVA S.A."
+   ],
+   [
+    15948955,
+    "18-11-2026",
+    116743.64,
+    "Concurso público",
+    "Apetrechamento da fase de Ampliação da Escola Básica Navegador Rodrigues Soromenho - 2026",
+    "Nautilus, SA"
+   ]
+  ],
+  "protecaocivil": [
+   [
+    15949241,
+    "18-11-2026",
+    16000,
+    "Ajuste Direto Regime Geral",
+    "Elaboração dos Projectos de Especialidades das Infraestruturas Externas do Futuro Centro Operacional da Proteção Civil de Sesimbra",
+    "Eglobal Internacional - Engenharia, Ld.ª"
+   ]
+  ],
+  "loja": [
+   [
+    15679430,
+    "25-09-2026",
+    1444222.18,
+    "Concurso público simplificado",
+    "Requalificação de Edifício Existente para Fins de Atendimento Público – Loja do Cidadão da Quinta do Conde",
+    "Tempo Analógico, Lda"
+   ]
+  ],
+  "pedreiras": [
+   [
+    12964832,
+    "28-01-2026",
+    1973236.84,
+    "Concurso público",
+    "Requalificação da Estrada das Pedreiras, que consiste na reabilitação e repavimentação da Estrada das Pedreiras e na reabilitação da rede de abastecimento de água em alguns troços",
+    "Construções Pragosa"
+   ]
+  ]
+ },
+ "obras_a": "31/12/2026"
+}
