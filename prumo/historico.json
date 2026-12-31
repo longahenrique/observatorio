@@ -707,27 +707,23 @@
     "p": "2021",
     "v": 5242
    }
+  ],
+  "assocarea": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 555.7
+   }
+  ],
+  "clubes": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 87.6
+   }
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, 2021).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "A compra de 86 casas na Cotovia, para renda apoiada, estava inscrita no orçamento de 2026 com 15,2 milhões de euros (Relatório do Orçamento 2027).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
   {
    "em": "2026-12-31",
    "k": "",
@@ -2462,6 +2458,22 @@
    "u": "A 10 de julho de 2025, a Assembleia Municipal aprovou a suspensão de novos registos de alojamento local na zona urbana consolidada da vila de Sesimbra, por um máximo de um ano ou até entrar em vigor o regulamento municipal do alojamento local (Assembleia Municipal de Sesimbra, Edital n.º 85/2025, p. 1 e 2).",
    "pag": "Mar e turismo",
    "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "assocarea",
+   "tipo": "novo",
+   "t": "Os bombeiros receberam 26,4 % das subvenções que a câmara comunicou em 2025, a cultura, festas e recreio 17,3 % e o desporto 13,0 %",
+   "u": "Subvenções comunicadas pela câmara municipal em 2025, por área do apoio, em milhares de euros",
+   "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "clubes",
+   "tipo": "novo",
+   "t": "O Grupo Desportivo de Sesimbra e o Grupo Desportivo de Alfarim receberam 54,7 % dos apoios da câmara ao desporto em 2025",
+   "u": "Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros",
+   "pag": "Cultura e desporto"
   }
  ],
  "assin": {
@@ -2590,7 +2602,9 @@
   "nossesimbra": "[[[\"Viaturas abandonadas\", 125], [\"Árvores em risco ou caídas\", 123], [\"Escolas e jardins de infância\", 58], [\"Água: roturas, fugas e pressão\", 50], [\"Limpeza de terrenos\", 23], [\"Lagarta do pinheiro\", 11], [\"Outros temas\", 147]], null, null]",
   "nosfreg": "[[[\"Castelo\", 264], [\"Quinta do Conde\", 228], [\"Santiago\", 42]], null, null]",
   "idadegr": "[[[\"Santiago\", [344, 2177, 1562]], [\"Castelo\", [2850, 12783, 4579]], [\"Quinta do Conde\", [4635, 18909, 4545]], [\"Concelho\", [7829, 33869, 10686]]], [[\"0 a 14 anos\", \"#C98A00\", \"#000\"], [\"15 a 64 anos\", \"#C7D3D9\", \"#000\"], [\"65 ou mais anos\", \"#0B6A9C\", \"#fff\"]], null]",
-  "destinos": "[[[\"Lisboa\", 5242], [\"Seixal\", 1886], [\"Setúbal\", 1446], [\"Almada\", 1398], [\"Palmela\", 1196], [\"Barreiro\", 829], [\"Outros municípios\", 2074]], null, null]"
+  "destinos": "[[[\"Lisboa\", 5242], [\"Seixal\", 1886], [\"Setúbal\", 1446], [\"Almada\", 1398], [\"Palmela\", 1196], [\"Barreiro\", 829], [\"Outros municípios\", 2074]], null, null]",
+  "assocarea": "[[[\"Bombeiros e proteção civil\", 555.7], [\"Ação social e saúde\", 406.6], [\"Cultura, festas e recreio\", 362.6], [\"Desporto\", 273.4], [\"Ambiente, animais e espaços verdes\", 211.3], [\"Serviços sociais dos trabalhadores da câmara\", 201.3], [\"Educação\", 90.2], [\"Outros\", 0.6]], null, null]",
+  "clubes": "[[[\"Grupo Desportivo de Sesimbra\", 87.6], [\"Grupo Desportivo de Alfarim\", 62], [\"Associação de Desenvolvimento da Quinta do Conde\", 34.1], [\"Núcleo de Espeleologia da Costa Azul\", 30], [\"Associação do Yoga, Ashrama de Sesimbra\", 16.1], [\"Clube Naval de Sesimbra\", 15.3], [\"União Trabalhadora Zambujalense\", 12.7]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2718,7 +2732,9 @@
   "nossesimbra": "[\"As viaturas abandonadas e as árvores em risco ou caídas são 46,2 % das 537 ocorrências ativas no Nós Sesimbra\", \"Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por tema, número de ocorrências, 31 de dezembro de 2026\", \"São as ocorrências comunicadas pelos munícipes que estavam por resolver e visíveis no mapa da aplicação. As resolvidas deixam de aparecer. Os temas juntam categorias da aplicação: as árvores incluem 110 pedidos de avaliação de árvores em risco e 13 quedas, as escolas juntam as categorias de cada escola e jardim de infância, a água junta roturas, pavimento danificado por roturas, fugas em marcos de água e problemas de pressão.\"]",
   "nosfreg": "[\"Das ocorrências por resolver no Nós Sesimbra, 264 eram no Castelo, 228 na Quinta do Conde e 42 em Santiago\", \"Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por freguesia, número de ocorrências, 31 de dezembro de 2026\", \"Três ocorrências estavam assinaladas fora dos limites do concelho, duas delas no mar. Na Quinta do Conde, as viaturas abandonadas são o tema com mais ocorrências (73). No Castelo são as árvores em risco ou caídas (69), e é também lá que estão 37 das ocorrências de água.\"]",
   "idadegr": "[\"Santiago tem quatro vezes e meia mais idosos do que crianças\", \"Percentagem de residentes por idade, 2021\", null]",
-  "destinos": "[\"Dos residentes que trabalhavam ou estudavam noutro concelho, 5 242 iam para Lisboa\", \"Residentes empregados ou estudantes que trabalhavam ou estudavam noutro município, por município de destino, número de pessoas, 2021\", \"São 14 071 pessoas, mais 98 que trabalhavam ou estudavam no estrangeiro. Conta quem vive no alojamento a maior parte do ano.\"]"
+  "destinos": "[\"Dos residentes que trabalhavam ou estudavam noutro concelho, 5 242 iam para Lisboa\", \"Residentes empregados ou estudantes que trabalhavam ou estudavam noutro município, por município de destino, número de pessoas, 2021\", \"São 14 071 pessoas, mais 98 que trabalhavam ou estudavam no estrangeiro. Conta quem vive no alojamento a maior parte do ano.\"]",
+  "assocarea": "[\"Os bombeiros receberam 26,4 % das subvenções que a câmara comunicou em 2025, a cultura, festas e recreio 17,3 % e o desporto 13,0 %\", \"Subvenções comunicadas pela câmara municipal em 2025, por área do apoio, em milhares de euros\", \"A área de cada apoio foi atribuída pela finalidade indicada na lista. Os montantes são os transferidos que a câmara comunicou, incluindo os de protocolos aprovados em anos anteriores. As escolas de samba e as comissões de festas estão na cultura, festas e recreio.\"]",
+  "clubes": "[\"O Grupo Desportivo de Sesimbra e o Grupo Desportivo de Alfarim receberam 54,7 % dos apoios da câmara ao desporto em 2025\", \"Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros\", \"Inclui o apoio ao associativismo desportivo aprovado em reunião de câmara a 5 de fevereiro de 2025, 102,4 mil euros repartidos por seis entidades, e apoios a obras, torneios, transportes e provas. A Federação Portuguesa de Ciclismo recebeu 15,0 mil euros para uma etapa da Clássica da Arrábida.\"]"
  },
  "outros": {
   "populacao": [
@@ -9901,6 +9917,166 @@
      [
       "Outros municípios",
       2074
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "assocarea": [
+   {
+    "em": "2026-12-31",
+    "a": "20/02/2026",
+    "u": "Subvenções comunicadas pela câmara municipal em 2025, por área do apoio, em milhares de euros",
+    "d": [
+     [
+      "Bombeiros e proteção civil",
+      555.7
+     ],
+     [
+      "Ação social e saúde",
+      406.6
+     ],
+     [
+      "Cultura, festas e recreio",
+      362.6
+     ],
+     [
+      "Desporto",
+      273.4
+     ],
+     [
+      "Ambiente, animais e espaços verdes",
+      211.3
+     ],
+     [
+      "Serviços sociais dos trabalhadores da câmara",
+      201.3
+     ],
+     [
+      "Educação",
+      90.2
+     ],
+     [
+      "Outros",
+      0.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "20/02/2026",
+    "u": "Subvenções comunicadas pela câmara municipal em 2025, por área do apoio, em milhares de euros",
+    "d": [
+     [
+      "Bombeiros e proteção civil",
+      555.7
+     ],
+     [
+      "Ação social e saúde",
+      406.6
+     ],
+     [
+      "Cultura, festas e recreio",
+      362.6
+     ],
+     [
+      "Desporto",
+      273.4
+     ],
+     [
+      "Ambiente, animais e espaços verdes",
+      211.3
+     ],
+     [
+      "Serviços sociais dos trabalhadores da câmara",
+      201.3
+     ],
+     [
+      "Educação",
+      90.2
+     ],
+     [
+      "Outros",
+      0.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "clubes": [
+   {
+    "em": "2026-12-31",
+    "a": "20/02/2026",
+    "u": "Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros",
+    "d": [
+     [
+      "Grupo Desportivo de Sesimbra",
+      87.6
+     ],
+     [
+      "Grupo Desportivo de Alfarim",
+      62
+     ],
+     [
+      "Associação de Desenvolvimento da Quinta do Conde",
+      34.1
+     ],
+     [
+      "Núcleo de Espeleologia da Costa Azul",
+      30
+     ],
+     [
+      "Associação do Yoga, Ashrama de Sesimbra",
+      16.1
+     ],
+     [
+      "Clube Naval de Sesimbra",
+      15.3
+     ],
+     [
+      "União Trabalhadora Zambujalense",
+      12.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "20/02/2026",
+    "u": "Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros",
+    "d": [
+     [
+      "Grupo Desportivo de Sesimbra",
+      87.6
+     ],
+     [
+      "Grupo Desportivo de Alfarim",
+      62
+     ],
+     [
+      "Associação de Desenvolvimento da Quinta do Conde",
+      34.1
+     ],
+     [
+      "Núcleo de Espeleologia da Costa Azul",
+      30
+     ],
+     [
+      "Associação do Yoga, Ashrama de Sesimbra",
+      16.1
+     ],
+     [
+      "Clube Naval de Sesimbra",
+      15.3
+     ],
+     [
+      "União Trabalhadora Zambujalense",
+      12.7
      ]
     ],
     "ser": null,
