@@ -667,41 +667,16 @@
     "p": "dezembro de 2026",
     "v": 3
    }
+  ],
+  "nasa": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 204
+   }
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "idade",
-   "tipo": "valor",
-   "t": "Santiago tem quatro vezes e meia mais idosos do que crianças",
-   "u": "Percentagem de residentes por idade, 2021",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "elh",
-   "tipo": "valor",
-   "t": "Há 523 famílias identificadas em condições indignas",
-   "u": "Famílias por tipo de carência, diagnóstico municipal de 2021",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "modos",
-   "tipo": "novo",
-   "t": "Seis em cada dez deslocações na Quinta do Conde são de carro",
-   "u": "Percentagem das deslocações por modo, 2021",
-   "pag": "Mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "ppi",
-   "tipo": "novo",
-   "t": "Em 2026 a habitação foi a maior das áreas analisadas",
-   "u": "Grandes Opções do Plano 2026, áreas selecionadas, em milhões de euros",
-   "pag": "Contas do município"
-  },
   {
    "em": "2026-12-31",
    "k": "receita",
@@ -2407,6 +2382,39 @@
    "u": "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei permite usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027).",
    "pag": "Contas do município",
    "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "nasa",
+   "tipo": "novo",
+   "t": "Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro",
+   "u": "Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "envser",
+   "tipo": "revisto",
+   "t": "O índice de envelhecimento do concelho subiu todos os anos desde 2022",
+   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025",
+   "pag": "População"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "educdesc",
+   "tipo": "revisto",
+   "t": "A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025",
+   "u": "Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2026, uma família que gaste 10 m³ de água por mês pagava em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -2529,7 +2537,8 @@
   "vz_ciclo": "[[[\"Almada\", 41], [\"Montijo\", 22.5], [\"Setúbal\", 22.2], [\"Palmela\", 20.5], [\"Seixal\", 15.4], [\"Moita\", 13.6], [\"Barreiro\", 13.4], [\"Alcochete\", 4.7], [\"Sesimbra\", 3]], null, null]",
   "consser": "[null, [[\"ULS da Arrábida\", \"#0B6A9C\", [41.9, 55.7, 58.6]], [\"Portugal\", \"#7F929B\", [49.2, 49.4, 49.3]]], [\"2024\", \"2025\", \"2026\"]]",
   "modos": "[[[\"Automóvel\", 60], [\"Transporte público\", 24], [\"A pé\", 15]], null, null]",
-  "ppi": "[[[\"Habitação e urbanização\", 18.829], [\"Saneamento e salubridade\", 10.018], [\"Educação\", 8.245], [\"Rede viária\", 4.834], [\"Abastecimento de água\", 3.106]], null, null]"
+  "ppi": "[[[\"Habitação e urbanização\", 18.829], [\"Saneamento e salubridade\", 10.018], [\"Educação\", 8.245], [\"Rede viária\", 4.834], [\"Abastecimento de água\", 3.106]], null, null]",
+  "nasa": "[[[\"Até setembro\", 204], [\"Até outubro\", 26], [\"Até novembro\", 26]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2615,7 +2624,7 @@
   "banho": "[\"Cinco das seis águas balneares são excelentes\", \"Águas balneares por classe de qualidade, número de águas balneares, 2025\", null]",
   "receita": "[\"Os impostos são a maior fonte de receita da câmara\", \"Receita prevista no orçamento de 2027, em milhões de euros\", \"Dos 40,1 milhões de impostos, 19,3 vêm do IMT, 17,3 do IMI, 2,5 do IUC e 1 da derrama.\"]",
   "despesa": "[\"Pessoal e aquisição de bens e serviços representam três quartos da despesa\", \"Despesa prevista no orçamento de 2027, em milhões de euros\", \"Em 2026, o investimento previsto era de 35,2 milhões. Em dezembro de 2026, a câmara tinha 1 387 postos de trabalho ocupados.\"]",
-  "envser": "[\"O índice de envelhecimento do concelho sobe todos os anos desde 2022\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025\", \"A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
+  "envser": "[\"O índice de envelhecimento do concelho subiu todos os anos desde 2022\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025\", \"A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
   "rendser": "[\"O rendimento mediano declarado no concelho subiu todos os anos desde 2018 e passou o da Península de Setúbal em 2022\", \"Mediana do rendimento anual por contribuinte, depois do IRS, em euros, de 2018 a 2024\", \"Valores nominais, sem descontar a inflação.\"]",
   "ganhoser": "[\"O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país\", \"Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024\", \"Valores nominais, sem descontar a inflação. A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
   "cultser": "[\"A despesa da câmara em cultura por habitante subiu todos os anos desde 2021 e passou a do país em 2024\", \"Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. A cultura inclui património, bibliotecas, espetáculos e festas.\"]",
@@ -2639,7 +2648,7 @@
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
   "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros e a câmara fechou o ano com um saldo negativo de 1,0 milhões, depois de um saldo positivo de 0,8 milhões em 2024.\"]",
   "ffd": "[\"O Estado previu 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83,0 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
-  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros. A DGAL não publicou a despesa reportada por município.\"]",
+  "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebeu o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros. A DGAL não publicou a despesa reportada por município.\"]",
   "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191,1 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
   "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]",
   "vz_perdasr": "[\"Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede\", \"Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024\", \"A ERSAR classifica o valor de Sesimbra como insatisfatório. A água que entra na rede e não é faturada, que junta as perdas e os consumos que não se cobram, foi de 37,3 %. A água distribuída cumpriu todos os controlos de qualidade: o indicador «água segura» foi de 100 %.\"]",
@@ -2651,7 +2660,8 @@
   "vz_ciclo": "[\"Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados\", \"Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026\", \"Não é uma fonte oficial e pode estar incompleto. O valor de Sesimbra é aproximado.\"]",
   "consser": "[\"Na ULS da Arrábida, as primeiras consultas de especialidade feitas a tempo subiram de 41,9 % em 2024 para 58,6 % em 2026, acima do país\", \"Primeiras consultas de especialidade hospitalar feitas dentro do tempo máximo de resposta garantido, em percentagem, de 2024 a 2026\", \"O valor de 2026 conta as consultas de janeiro a outubro. O tempo máximo depende da prioridade com que o centro de saúde pediu a consulta. O SNS não publica este indicador por concelho.\"]",
   "modos": "[\"Seis em cada dez deslocações na Quinta do Conde são de carro\", \"Percentagem das deslocações por modo, 2021\", \"A fonte arredonda os valores, por isso a soma não chega a 100.\"]",
-  "ppi": "[\"Em 2026 a habitação foi a maior das áreas analisadas\", \"Grandes Opções do Plano 2026, áreas selecionadas, em milhões de euros\", \"O total do plano é de 65,7 milhões. A compra de 86 casas na Cotovia, com 15,2 milhões de comparticipação do IHRU, explica boa parte da primeira linha. São valores previstos, não executados.\"]"
+  "ppi": "[\"Em 2026 a habitação foi a maior das áreas analisadas\", \"Grandes Opções do Plano 2026, áreas selecionadas, em milhões de euros\", \"O total do plano é de 65,7 milhões. A compra de 86 casas na Cotovia, com 15,2 milhões de comparticipação do IHRU, explica boa parte da primeira linha. São valores previstos, não executados.\"]",
+  "nasa": "[\"Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro\", \"Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos\", \"Conta os alunos do 1.º ao 12.º ano que, desde o início do ano letivo, não tiveram nenhuma aula a pelo menos uma disciplina. Em novembro eram 0,4 % dos alunos do concelho, a mesma percentagem do país. Os dados vêm dos registos das escolas e são atualizados no dia 15 de cada mês.\"]"
  },
  "outros": {
   "populacao": [
@@ -2790,7 +2800,7 @@
    "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
    "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
    "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
-   "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
+   "Em 2026, uma família que gaste 10 m³ de água por mês pagava em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
    "Em 2024, a rede de distribuição perdeu 244 litros de água por ramal e por dia, um valor que a ERSAR classifica como insatisfatório (ERSAR, indicadores da qualidade do serviço).",
    "Em 2024, 88,7 % das casas do concelho tinham rede pública de esgotos disponível e contrato de serviço. Contando também as soluções individuais, como fossas, o serviço chegava a 96 % das casas (ERSAR, indicadores da qualidade do serviço).",
    "Em 2024, 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço)."
@@ -9230,6 +9240,50 @@
      [
       "Abastecimento de água",
       3.106
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "nasa": [
+   {
+    "em": "2026-12-31",
+    "a": "atualizado a 10/12/2026",
+    "u": "Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos",
+    "d": [
+     [
+      "Até setembro",
+      204
+     ],
+     [
+      "Até outubro",
+      26
+     ],
+     [
+      "Até novembro",
+      26
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "atualizado a 10/12/2026",
+    "u": "Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos",
+    "d": [
+     [
+      "Até setembro",
+      204
+     ],
+     [
+      "Até outubro",
+      26
+     ],
+     [
+      "Até novembro",
+      26
      ]
     ],
     "ser": null,
