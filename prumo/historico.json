@@ -522,6 +522,13 @@
     "p": "2026",
     "v": 35.69
    }
+  ],
+  "vz_agua": [
+   {
+    "em": "2026-12-30",
+    "p": "2026",
+    "v": 35.69
+   }
   ]
  },
  "eventos": [
@@ -1567,6 +1574,14 @@
    "u": "No 3.º trimestre de 2026, a ANACOM estimava que as redes de fibra ótica cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, dados abertos).",
    "pag": "Habitação",
    "pid": "habitacao"
+  },
+  {
+   "em": "2026-12-30",
+   "k": "vz_agua",
+   "tipo": "novo",
+   "t": "Sesimbra é o 3.º concelho da Península com a fatura da água mais alta",
+   "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
+   "pag": "Comparar na Península"
   }
  ],
  "assin": {
@@ -1668,7 +1683,8 @@
   "imob": "[[[\"Automóvel, Sesimbra\", 70.4], [\"Automóvel, AML\", 58.9], [\"A pé, Sesimbra\", 19.7], [\"A pé, AML\", 23], [\"Autocarro, Sesimbra\", 3.3], [\"Autocarro, AML\", 8.8], [\"Comboio, metro e barco, Sesimbra\", 2.7], [\"Comboio, metro e barco, AML\", 6.3]], null, null]",
   "natura": "[[[\"Sesimbra\", 50.6], [\"Península de Setúbal\", 23.2], [\"Portugal\", 21.6]], null, null]",
   "hosp": "[[[\"Urgência, Sesimbra\", 17.9], [\"Urgência, Península\", 12.4], [\"Urgência, país\", 12.7], [\"Maternidade, Sesimbra\", 17.9], [\"Maternidade, Península\", 12.5], [\"Maternidade, país\", 14.4]], null, null]",
-  "agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Média do continente\", 34.65], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5]], null, null]"
+  "agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Média do continente\", 34.65], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5]], null, null]",
+  "vz_agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5], [\"Média do continente\", 34.65]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1769,7 +1785,8 @@
   "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa.\"]",
   "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]",
   "hosp": "[\"Metade dos residentes vive a mais de 18 minutos de carro de um hospital com urgência, contra 13 minutos no país\", \"Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. Um quarto dos residentes do concelho demora mais de 29,5 minutos até uma urgência.\"]",
-  "agua": "[\"A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]"
+  "agua": "[\"A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
+  "vz_agua": "[\"Sesimbra é o 3.º concelho da Península com a fatura da água mais alta\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]"
  },
  "outros": {
   "populacao": [
@@ -6558,6 +6575,98 @@
      [
       "Palmela",
       26.5
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_agua": [
+   {
+    "em": "2026-12-30",
+    "a": "valores provisórios de 2026",
+    "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
+    "d": [
+     [
+      "Barreiro",
+      46.15
+     ],
+     [
+      "Moita",
+      36.63
+     ],
+     [
+      "Sesimbra",
+      35.69
+     ],
+     [
+      "Seixal",
+      34.04
+     ],
+     [
+      "Almada",
+      32.75
+     ],
+     [
+      "Setúbal",
+      31.47
+     ],
+     [
+      "Alcochete",
+      27.85
+     ],
+     [
+      "Palmela",
+      26.5
+     ],
+     [
+      "Média do continente",
+      34.65
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-30",
+    "a": "valores provisórios de 2026",
+    "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
+    "d": [
+     [
+      "Barreiro",
+      46.15
+     ],
+     [
+      "Moita",
+      36.63
+     ],
+     [
+      "Sesimbra",
+      35.69
+     ],
+     [
+      "Seixal",
+      34.04
+     ],
+     [
+      "Almada",
+      32.75
+     ],
+     [
+      "Setúbal",
+      31.47
+     ],
+     [
+      "Alcochete",
+      27.85
+     ],
+     [
+      "Palmela",
+      26.5
+     ],
+     [
+      "Média do continente",
+      34.65
      ]
     ],
     "ser": null,
