@@ -729,24 +729,6 @@
    "k": "",
    "tipo": "texto",
    "t": "Texto novo ou revisto na página Habitação",
-   "u": "Havia 51 acessos à internet de banda larga fixa por cada 100 habitantes em 2025, acima do país (42) e da Península (44) (INE).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "Em 2021, 7 % das casas do concelho estavam vagas, contra 9,6 % na Península de Setúbal e 12,1 % no país. Na Quinta do Conde eram 5,1 % (INE, Censos 2021).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
    "u": "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área).",
    "pag": "Habitação",
    "pid": "habitacao"
@@ -2471,6 +2453,24 @@
    "t": "A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos",
    "u": "Nados-vivos por mil residentes, de 2021 a 2025",
    "pag": "População"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2025, 46,8 % dos hóspedes dos estabelecimentos de alojamento turístico do concelho residiam no estrangeiro, contra 60,7 % no país (INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2024, o consumo de eletricidade foi de 4 283,3 kWh por consumidor, contra 7 498,1 kWh no país. O valor inclui casas, empresas e serviços públicos (INE).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -2852,7 +2852,8 @@
    "Em 2026 o concelho tinha 5 praias vigiadas, 2 delas acessíveis a pessoas com mobilidade condicionada (APA, através do INE: vigiadas e acessíveis).",
    "Em 2025 o INE contava 21 estabelecimentos de alojamento turístico no concelho: 5 de hotelaria, 15 de alojamento local e 1 de turismo no espaço rural. Este inquérito só inclui o alojamento local com 10 ou mais camas (INE).",
    "Os alojamentos turísticos faturaram 22 milhões de euros em 2025, 92,4 % na hotelaria (INE).",
-   "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos)."
+   "Em 2025 os alojamentos turísticos receberam 121 888 hóspedes, 2,1 por residente, contra 2,8 no país. Tinham 722 quartos (INE: hóspedes, por residente e quartos).",
+   "Em 2025, 46,8 % dos hóspedes dos estabelecimentos de alojamento turístico do concelho residiam no estrangeiro, contra 60,7 % no país (INE)."
   ],
   "ambiente": [
    "A água da rede de Sesimbra recebeu pelo quinto ano consecutivo o selo de qualidade exemplar da entidade reguladora, relativo a 2024.",
@@ -2874,7 +2875,8 @@
    "Em 2026, uma família que gaste 10 m³ de água por mês pagava em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
    "Em 2024, a rede de distribuição perdeu 244 litros de água por ramal e por dia, um valor que a ERSAR classifica como insatisfatório (ERSAR, indicadores da qualidade do serviço).",
    "Em 2024, 88,7 % das casas do concelho tinham rede pública de esgotos disponível e contrato de serviço. Contando também as soluções individuais, como fossas, o serviço chegava a 96 % das casas (ERSAR, indicadores da qualidade do serviço).",
-   "Em 2024, 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço)."
+   "Em 2024, 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço).",
+   "Em 2024, o consumo de eletricidade foi de 4 283,3 kWh por consumidor, contra 7 498,1 kWh no país. O valor inclui casas, empresas e serviços públicos (INE)."
   ],
   "contas": [
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Ficam isentas de derrama durante três anos as empresas que instalem a sede no concelho e as que já cá têm sede, desde que criem e mantenham postos de trabalho nesse período: um nas microempresas, três nas pequenas e seis nas médias empresas (Relatório do Orçamento 2027, p. 3 e 4).",
