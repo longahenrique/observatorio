@@ -681,17 +681,16 @@
     "p": null,
     "v": 163
    }
+  ],
+  "nossesimbra": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 125
+   }
   ]
  },
  "eventos": [
-  {
-   "em": "2026-12-31",
-   "k": "renda",
-   "tipo": "revisto",
-   "t": "As rendas novas estão acima da mediana nacional",
-   "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
-   "pag": "Habitação"
-  },
   {
    "em": "2026-12-31",
    "k": "medicos",
@@ -2423,6 +2422,14 @@
    "u": "Em 2021, o INEM registou 6 692 ocorrências pré-hospitalares no concelho, 711 delas de prioridade emergente (INEM, através do INE, os dados mais recentes por concelho).",
    "pag": "Segurança",
    "pid": "seguranca"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "nossesimbra",
+   "tipo": "novo",
+   "t": "As viaturas abandonadas e as árvores em risco ou caídas são 46,2 % das 537 ocorrências ativas no Nós Sesimbra",
+   "u": "Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por tema, número de ocorrências, 31 de dezembro de 2026",
+   "pag": "Ambiente"
   }
  ],
  "assin": {
@@ -2547,7 +2554,8 @@
   "modos": "[[[\"Automóvel\", 60], [\"Transporte público\", 24], [\"A pé\", 15]], null, null]",
   "ppi": "[[[\"Habitação e urbanização\", 18.829], [\"Saneamento e salubridade\", 10.018], [\"Educação\", 8.245], [\"Rede viária\", 4.834], [\"Abastecimento de água\", 3.106]], null, null]",
   "nasa": "[[[\"Até setembro\", 204], [\"Até outubro\", 26], [\"Até novembro\", 26]], null, null]",
-  "ocup1": "[[[\"EB Aiana de Cima\", 163], [\"EB Alfarim\", 163], [\"EB 3 da Quinta do Conde\", 161.2], [\"EB Aldeia do Meco\", 147.8], [\"EB Sesimbra\", 130.4], [\"EB Maria do Carmo Serrote\", 105.8], [\"EB Boa Água\", 105.1], [\"Pólo do Conde 2\", 102.9], [\"EB 2 da Quinta do Conde\", 101.1], [\"EB Pinhal General\", 98.2], [\"EB Casal do Sapo\", 97.8], [\"EB Sampaio\", 91], [\"EB Zambujal\", 89.1], [\"EB Cotovia\", 86], [\"EB Azoia\", 39.1]], null, null]"
+  "ocup1": "[[[\"EB Aiana de Cima\", 163], [\"EB Alfarim\", 163], [\"EB 3 da Quinta do Conde\", 161.2], [\"EB Aldeia do Meco\", 147.8], [\"EB Sesimbra\", 130.4], [\"EB Maria do Carmo Serrote\", 105.8], [\"EB Boa Água\", 105.1], [\"Pólo do Conde 2\", 102.9], [\"EB 2 da Quinta do Conde\", 101.1], [\"EB Pinhal General\", 98.2], [\"EB Casal do Sapo\", 97.8], [\"EB Sampaio\", 91], [\"EB Zambujal\", 89.1], [\"EB Cotovia\", 86], [\"EB Azoia\", 39.1]], null, null]",
+  "nossesimbra": "[[[\"Viaturas abandonadas\", 125], [\"Árvores em risco ou caídas\", 123], [\"Escolas e jardins de infância\", 58], [\"Água: roturas, fugas e pressão\", 50], [\"Limpeza de terrenos\", 23], [\"Lagarta do pinheiro\", 11], [\"Outros temas\", 147]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2671,7 +2679,8 @@
   "modos": "[\"Seis em cada dez deslocações na Quinta do Conde são de carro\", \"Percentagem das deslocações por modo, 2021\", \"A fonte arredonda os valores, por isso a soma não chega a 100.\"]",
   "ppi": "[\"Em 2026 a habitação foi a maior das áreas analisadas\", \"Grandes Opções do Plano 2026, áreas selecionadas, em milhões de euros\", \"O total do plano é de 65,7 milhões. A compra de 86 casas na Cotovia, com 15,2 milhões de comparticipação do IHRU, explica boa parte da primeira linha. São valores previstos, não executados.\"]",
   "nasa": "[\"Os alunos sem aulas a pelo menos uma disciplina desde o início do ano letivo passaram de 204 em setembro para 26 em outubro e em novembro\", \"Alunos das escolas públicas do concelho sem nenhuma aula a pelo menos uma disciplina desde o início do ano letivo 2026/2027, número de alunos\", \"Conta os alunos do 1.º ao 12.º ano que, desde o início do ano letivo, não tiveram nenhuma aula a pelo menos uma disciplina. Em novembro eram 0,4 % dos alunos do concelho, a mesma percentagem do país. Em outubro e em novembro, os 26 alunos eram do 8.º ano, 4,1 % dos alunos desse ano no concelho, contra 1,2 % no país. Em setembro, o 5.º, o 6.º e o 7.º anos tinham 79, 56 e 49 alunos nesta situação.\"]",
-  "ocup1": "[\"Nove das 15 escolas públicas do 1.º ciclo tinham mais alunos do que os lugares previstos em 2022/2023, até 163,0 %\", \"Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No conjunto do concelho, a taxa era de 110,8 %, com 2 217 alunos em 87 salas. Na EB 3 da Quinta do Conde predomina o regime duplo.\"]"
+  "ocup1": "[\"Nove das 15 escolas públicas do 1.º ciclo tinham mais alunos do que os lugares previstos em 2022/2023, até 163,0 %\", \"Taxa de ocupação máxima das escolas públicas do 1.º ciclo, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No conjunto do concelho, a taxa era de 110,8 %, com 2 217 alunos em 87 salas. Na EB 3 da Quinta do Conde predomina o regime duplo.\"]",
+  "nossesimbra": "[\"As viaturas abandonadas e as árvores em risco ou caídas são 46,2 % das 537 ocorrências ativas no Nós Sesimbra\", \"Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por tema, número de ocorrências, 31 de dezembro de 2026\", \"São as ocorrências comunicadas pelos munícipes que estavam por resolver e visíveis no mapa da aplicação. As resolvidas deixam de aparecer. Os temas juntam categorias da aplicação: as árvores incluem 110 pedidos de avaliação de árvores em risco e 13 quedas, as escolas juntam as categorias de cada escola e jardim de infância, a água junta roturas, pavimento danificado por roturas, fugas em marcos de água e problemas de pressão.\"]"
  },
  "outros": {
   "populacao": [
@@ -9435,6 +9444,82 @@
      [
       "EB Azoia",
       39.1
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "nossesimbra": [
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por tema, número de ocorrências, 31 de dezembro de 2026",
+    "d": [
+     [
+      "Viaturas abandonadas",
+      125
+     ],
+     [
+      "Árvores em risco ou caídas",
+      123
+     ],
+     [
+      "Escolas e jardins de infância",
+      58
+     ],
+     [
+      "Água: roturas, fugas e pressão",
+      50
+     ],
+     [
+      "Limpeza de terrenos",
+      23
+     ],
+     [
+      "Lagarta do pinheiro",
+      11
+     ],
+     [
+      "Outros temas",
+      147
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Ocorrências por resolver no mapa público da aplicação Nós Sesimbra, por tema, número de ocorrências, 31 de dezembro de 2026",
+    "d": [
+     [
+      "Viaturas abandonadas",
+      125
+     ],
+     [
+      "Árvores em risco ou caídas",
+      123
+     ],
+     [
+      "Escolas e jardins de infância",
+      58
+     ],
+     [
+      "Água: roturas, fugas e pressão",
+      50
+     ],
+     [
+      "Limpeza de terrenos",
+      23
+     ],
+     [
+      "Lagarta do pinheiro",
+      11
+     ],
+     [
+      "Outros temas",
+      147
      ]
     ],
     "ser": null,
