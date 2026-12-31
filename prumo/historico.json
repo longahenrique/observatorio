@@ -672,46 +672,6 @@
  "eventos": [
   {
    "em": "2026-12-31",
-   "k": "bus",
-   "tipo": "valor",
-   "t": "Ao fim de semana passam no concelho cerca de um terço dos autocarros de um dia útil",
-   "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, dezembro de 2026",
-   "pag": "Mobilidade"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "envser",
-   "tipo": "revisto",
-   "t": "O índice de envelhecimento do concelho sobe todos os anos desde 2022",
-   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "ganhoser",
-   "tipo": "revisto",
-   "t": "O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país",
-   "u": "Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "natser",
-   "tipo": "revisto",
-   "t": "A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos",
-   "u": "Nados-vivos por mil residentes, de 2021 a 2025",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "pend",
-   "tipo": "revisto",
-   "t": "Na Quinta do Conde, a deslocação diária demora em média 29,6 minutos, contra 19,9 no país",
-   "u": "Duração média da deslocação para o trabalho ou a escola, em minutos, 2021",
-   "pag": "Mobilidade"
-  },
-  {
-   "em": "2026-12-31",
    "k": "divser",
    "tipo": "novo",
    "t": "A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões",
@@ -2393,6 +2353,51 @@
    "u": "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 23 de dezembro de 2026 tinha recebido 24,5 milhões, 83,3 % do total (Recuperar Portugal, através do portal Mais Transparência).",
    "pag": "Investimentos previstos",
    "pid": "investimentos"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2024, a rede de distribuição perdeu 244 litros de água por ramal e por dia, um valor que a ERSAR classifica como insatisfatório (ERSAR, indicadores da qualidade do serviço).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2024, 88,7 % das casas do concelho tinham rede pública de esgotos disponível e contrato de serviço. Contando também as soluções individuais, como fossas, o serviço chegava a 96 % das casas (ERSAR, indicadores da qualidade do serviço).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Em 2024, só 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "No fim de 2025, o rácio da dívida total da câmara era de 24 %. É o indicador que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras (Conselho das Finanças Públicas, a partir de dados da DGAL).",
+   "pag": "Contas do município",
+   "pid": "contas"
   }
  ],
  "assin": {
@@ -2775,7 +2780,11 @@
    "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
    "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
    "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
-   "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE)."
+   "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE).",
+   "Em 2026, uma família que gaste 10 m³ de água por mês paga em Sesimbra 35,69 euros, com IVA e taxas: 10,70 pela água, 18,24 pelo saneamento e 6,75 pelos resíduos (ERSAR, encargos tarifários, valores provisórios).",
+   "Em 2024, a rede de distribuição perdeu 244 litros de água por ramal e por dia, um valor que a ERSAR classifica como insatisfatório (ERSAR, indicadores da qualidade do serviço).",
+   "Em 2024, 88,7 % das casas do concelho tinham rede pública de esgotos disponível e contrato de serviço. Contando também as soluções individuais, como fossas, o serviço chegava a 96 % das casas (ERSAR, indicadores da qualidade do serviço).",
+   "Em 2024, só 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço)."
   ],
   "contas": [
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
@@ -2786,7 +2795,8 @@
    "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei só deixa usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027).",
    "O orçamento de 2027 prevê cerca de 3 milhões de euros para 118 novas casas e para a reabilitação de bairros com renda apoiada e acessível (Lusa). No plano de investimentos, a linha da Estratégia Local de Habitação tem 82 mil euros para 2027 (página dos investimentos). A notícia não diz que rubricas somam os 3 milhões.",
    "A requalificação de escolas, o novo Centro Operacional de Proteção Civil, em Sampaio, e um edifício central para os serviços municipais estão estimados, em conjunto, em mais de 20 milhões de euros (Lusa).",
-   "A Assembleia Municipal aprovou o orçamento de 2027 a 18 de dezembro de 2026, com 8 votos a favor, 10 abstenções e 6 contra (Câmara Municipal de Sesimbra)."
+   "A Assembleia Municipal aprovou o orçamento de 2027 a 18 de dezembro de 2026, com 8 votos a favor, 10 abstenções e 6 contra (Câmara Municipal de Sesimbra).",
+   "No fim de 2025, o rácio da dívida total da câmara era de 24 %. É o indicador que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras (Conselho das Finanças Públicas, a partir de dados da DGAL)."
   ],
   "investimentos": [
    "A Estratégia Local de Habitação prevê comprar 47 casas em Santiago (10,2 milhões de euros) e 72 na Quinta do Conde (15,5 milhões). Os dois valores estão sem financiamento definido (PPI 2027–2031).",
