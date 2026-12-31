@@ -396,6 +396,7 @@ TITULOS = {
     'crime': lambda d: f'Há {_maismenos(d)} crimes registados por habitante do que no país',
     'rsi': lambda d: f'Há {_maismenos(d)} beneficiários do RSI do que no país',
     'pessoal': lambda d: f'O pessoal pesa {_maismenos(d)} na despesa da câmara do que no país',
+    'env': lambda d: (lambda S, P1, PT: f'Há {_f1(S)} idosos por cada 100 jovens, ' + ('menos do que na Península de Setúbal e no país' if S < P1 and S < PT else 'mais do que na Península de Setúbal e no país' if S > P1 and S > PT else ('menos' if S < PT else 'mais') + ' do que no país'))(_v(d, 'Sesimbra'), _v(d, 'Península de Setúbal'), _v(d, 'Portugal')),
     # crimeser: título fixo no index.html (descreve a forma da série, não só a variação)
     'mfam': lambda d: f'{_DEZ[round(_v(d, "ULS da Arrábida") / 10)]} em cada dez utentes da ULS da Arrábida não têm médico de família',
 }
