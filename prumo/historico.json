@@ -715,24 +715,6 @@
    "k": "",
    "tipo": "texto",
    "t": "Texto novo ou revisto na página População",
-   "u": "A população cresceu 0,82 % em 2025, mais do que no país (0,32 %) e menos do que na Península de Setúbal (1,07 %) (INE).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Por cada 100 pessoas dos 55 aos 64 anos há 89 dos 20 aos 29, como no país (90). Na Península de Setúbal são 108 (INE, 2025).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
    "u": "Em 21,5 % dos casamentos celebrados em 2025, um dos cônjuges tinha nacionalidade estrangeira, contra 14,5 % no país (INE).",
    "pag": "População",
    "pid": "populacao"
@@ -2462,6 +2444,24 @@
    "u": "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031, p. 10 e 11).",
    "pag": "Investimentos previstos",
    "pid": "investimentos"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "A 10 de julho de 2025, a Assembleia Municipal aprovou a suspensão de novos registos de alojamento local na zona urbana consolidada da vila de Sesimbra, por um máximo de um ano ou até entrar em vigor o regulamento municipal do alojamento local (Câmara Municipal de Sesimbra, ordem de trabalhos da reunião de 16 de julho de 2025, p. 1).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "O concelho tem estações de tratamento de águas residuais na Quinta do Conde, em Sesimbra e na Lagoa/Meco, geridas pela SIMARSUL. Na Península de Setúbal, 98,83 % da população estava servida com tratamento em 2022 (SIMARSUL, p. 7).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -2830,7 +2830,7 @@
   ],
   "mar": [
    "Em 2024 a lota de Sesimbra foi a primeira do continente em quantidade e a segunda em valor, com 33,2 milhões de euros.",
-   "A 10 de julho de 2025, a Assembleia Municipal aprovou a suspensão de novos registos de alojamento local na zona urbana consolidada da vila de Sesimbra, por um máximo de um ano ou até entrar em vigor o regulamento municipal do alojamento local (Câmara Municipal de Sesimbra, ata de 16 de julho de 2025).",
+   "A 10 de julho de 2025, a Assembleia Municipal aprovou a suspensão de novos registos de alojamento local na zona urbana consolidada da vila de Sesimbra, por um máximo de um ano ou até entrar em vigor o regulamento municipal do alojamento local (Câmara Municipal de Sesimbra, ordem de trabalhos da reunião de 16 de julho de 2025, p. 1).",
    "Em 2022 o porto de Sesimbra descarregou 26 775 toneladas de pescado, mais 6,7 % do que em 2013. O preço médio subiu de 1,22 para 1,50 euros por quilo (PEDEPES 2035, p. 62, com dados da DGRM e do INE).",
    "Em 2025 a taxa de ocupação das camas turísticas foi de 49,7 %, acima do país (48,2 %). O concelho tinha 1 565 camas (INE).",
    "Em outubro de 2026 os alojamentos turísticos receberam 12 388 hóspedes, que somaram 23 924 dormidas (INE: hóspedes e dormidas).",
@@ -2843,7 +2843,7 @@
   ],
   "ambiente": [
    "A água da rede de Sesimbra recebeu pelo quinto ano consecutivo o selo de qualidade exemplar da entidade reguladora, relativo a 2024.",
-   "O concelho tem estações de tratamento de águas residuais na Quinta do Conde, em Sesimbra e na Lagoa/Meco, geridas pela SIMARSUL. Na Península de Setúbal, 98,8 % da população estava servida com tratamento em 2022 (SIMARSUL).",
+   "O concelho tem estações de tratamento de águas residuais na Quinta do Conde, em Sesimbra e na Lagoa/Meco, geridas pela SIMARSUL. Na Península de Setúbal, 98,83 % da população estava servida com tratamento em 2022 (SIMARSUL, p. 7).",
    "A Arrábida foi classificada Reserva da Biosfera da UNESCO em setembro de 2025, depois da candidatura apresentada em junho de 2024 com o apoio de Palmela, Sesimbra, Setúbal e da AMRS (PEDEPES 2035, p. 83).",
    "O consumo de eletricidade foi de 2 731 kWh por residente em 2024, cerca de 60 % do valor nacional. Este indicador soma casas, serviços e indústria. Só nas casas, o consumo foi de 1 487 kWh por habitante, acima do país (1 310 kWh) (DGEG, através do INE: total e doméstico).",
    "Em 2025 foram recolhidos seletivamente 268 kg de resíduos por residente, o dobro do país (128 kg). A conta divide pelos residentes tudo o que foi separado no concelho, também por visitantes, segundas residências e comércio (INE).",
