@@ -609,6 +609,34 @@
     "p": "2024",
     "v": 88.7
    }
+  ],
+  "mfamc": [
+   {
+    "em": "2026-12-31",
+    "p": "novembro de 2026",
+    "v": 10.3
+   }
+  ],
+  "vz_mfam": [
+   {
+    "em": "2026-12-31",
+    "p": "novembro de 2026",
+    "v": 10.3
+   }
+  ],
+  "vz_divida": [
+   {
+    "em": "2026-12-31",
+    "p": "fim de 2025",
+    "v": 24
+   }
+  ],
+  "vz_ciclo": [
+   {
+    "em": "2026-12-31",
+    "p": "dezembro de 2026",
+    "v": 3
+   }
   ]
  },
  "eventos": [
@@ -1916,6 +1944,87 @@
    "t": "Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos",
    "u": "Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024",
    "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "mfamc",
+   "tipo": "novo",
+   "t": "Na Quinta do Conde, 16 % dos utentes não têm médico de família, contra 3 % no Castelo e 5 % em Santiago",
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_mfam",
+   "tipo": "novo",
+   "t": "Sesimbra é o 2.º concelho da Península com menos utentes sem médico de família",
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, por concelho de residência, em percentagem, novembro de 2026",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_divida",
+   "tipo": "novo",
+   "t": "Sesimbra tem o mesmo valor que Alcochete e Palmela em rácio da dívida da câmara",
+   "u": "Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_ciclo",
+   "tipo": "novo",
+   "t": "Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados",
+   "u": "Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "divser",
+   "tipo": "revisto",
+   "t": "A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões",
+   "u": "Dívida total do município no fim de cada ano, em milhões de euros",
+   "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "mfam",
+   "tipo": "revisto",
+   "t": "Quatro em cada dez utentes da ULS da Arrábida não têm médico de família",
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_renda",
+   "tipo": "revisto",
+   "t": "Sesimbra tem o mesmo valor que Montijo em rendas novas",
+   "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_divida",
+   "tipo": "revisto",
+   "t": "Sesimbra, Alcochete e Palmela têm o 3.º valor mais baixo da Península em rácio da dívida da câmara",
+   "u": "Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_renda",
+   "tipo": "revisto",
+   "t": "Sesimbra e Montijo têm o 3.º valor mais baixo da Península em rendas novas",
+   "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
+   "pag": "Comparar na Península"
   }
  ],
  "assin": {
@@ -2031,7 +2140,11 @@
   "cos": "[[[\"Artificializado, 1995\", 11.7], [\"Artificializado, 2018\", 15.1], [\"Agricultura, 1995\", 11.7], [\"Agricultura, 2018\", 9.2], [\"Pastagens, 1995\", 4.8], [\"Pastagens, 2018\", 2.9], [\"Matos, 1995\", 13.6], [\"Matos, 2018\", 15.1]], null, null]",
   "vz_perdasr": "[[[\"Setúbal\", 336], [\"Almada\", 284], [\"Moita\", 258], [\"Sesimbra\", 244], [\"Seixal\", 190], [\"Palmela\", 167], [\"Montijo\", 160], [\"Alcochete\", 148], [\"Barreiro\", 131]], null, null]",
   "vz_biorres": "[[[\"Setúbal\", 61], [\"Montijo\", 49], [\"Seixal\", 29], [\"Moita\", 16], [\"Barreiro\", 13], [\"Almada\", 10], [\"Palmela\", 9], [\"Alcochete\", 4], [\"Sesimbra\", 4]], null, null]",
-  "vz_esgotos": "[[[\"Montijo\", 100], [\"Seixal\", 99.2], [\"Almada\", 98.9], [\"Barreiro\", 97.2], [\"Setúbal\", 95.5], [\"Moita\", 93.8], [\"Palmela\", 93], [\"Sesimbra\", 88.7]], null, null]"
+  "vz_esgotos": "[[[\"Montijo\", 100], [\"Seixal\", 99.2], [\"Almada\", 98.9], [\"Barreiro\", 97.2], [\"Setúbal\", 95.5], [\"Moita\", 93.8], [\"Palmela\", 93], [\"Sesimbra\", 88.7]], null, null]",
+  "mfamc": "[[[\"Quinta do Conde\", 16.1], [\"Castelo\", 3.4], [\"Santiago\", 4.8], [\"Sesimbra (concelho)\", 10.3], [\"Península de Setúbal\", 27.4], [\"Portugal\", 12.8]], null, null]",
+  "vz_mfam": "[[[\"Palmela\", 47.1], [\"Setúbal\", 46.4], [\"Montijo\", 42], [\"Moita\", 41.5], [\"Barreiro\", 27.7], [\"Seixal\", 16.6], [\"Almada\", 13.1], [\"Sesimbra\", 10.3], [\"Alcochete\", 9.2], [\"Península de Setúbal\", 27.4], [\"Portugal\", 12.8]], null, null]",
+  "vz_divida": "[[[\"Setúbal\", 81], [\"Barreiro\", 44], [\"Seixal\", 41], [\"Moita\", 27], [\"Sesimbra\", 24], [\"Alcochete\", 24], [\"Palmela\", 24], [\"Montijo\", 8], [\"Almada\", 7]], null, null]",
+  "vz_ciclo": "[[[\"Almada\", 41], [\"Montijo\", 22.5], [\"Setúbal\", 22.2], [\"Palmela\", 20.5], [\"Seixal\", 15.4], [\"Moita\", 13.6], [\"Barreiro\", 13.4], [\"Alcochete\", 4.7], [\"Sesimbra\", 3]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2083,7 +2196,7 @@
   "verao": "[\"Quatro em cada dez dormidas são no verão\", \"Dormidas de julho a setembro no total do ano, em percentagem, 2025\", \"A estada média é de 2,2 noites, abaixo do país (2,5).\"]",
   "desserie": "[\"Em 2026, o desemprego inscrito foi mais alto em janeiro e mais baixo em junho\", \"Desempregados inscritos no IEFP no concelho de Sesimbra, no fim de cada mês, número de pessoas\", \"\"]",
   "avaliacao": "[\"Os bancos avaliam as casas 20 % acima da média do país\", \"Valor mediano da avaliação bancária, euros por m², novembro de 2026\", \"É o valor que os bancos atribuem às casas para conceder crédito, não o preço de venda.\"]",
-  "mfam": "[\"Quatro em cada dez utentes da ULS da Arrábida não têm médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026\", \"A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São 102 542 utentes sem médico de família. O SNS não publica o número só de Sesimbra.\"]",
+  "mfam": "[\"Quatro em cada dez utentes da ULS da Arrábida não têm médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, em percentagem, junho de 2026\", \"A ULS da Arrábida serve Setúbal, Palmela e Sesimbra. São 102 542 utentes sem médico de família.\"]",
   "mfamser": "[\"Em três anos, a parte de utentes sem médico de família subiu de 26 % para 40 %\", \"Utentes da ULS da Arrábida sem médico de família, em percentagem, em junho de cada ano\", null]",
   "modo21": "[\"Dois terços das deslocações diárias são em transporte individual\", \"Residentes empregados ou estudantes por modo de deslocação para o trabalho ou a escola, em percentagem, 2021\", \"O transporte coletivo e o modo pedonal vêm de dois indicadores próximos do INE (0013347 e 0013345). O transporte individual é sobretudo o automóvel.\"]",
   "secund": "[\"Em Santiago, um terço dos residentes tem pelo menos o secundário\", \"Residentes com pelo menos o ensino secundário completo, em percentagem, 2021\", \"\"]",
@@ -2099,7 +2212,7 @@
   "vz_crime": "[\"Sesimbra é o 2.º concelho da Península com mais crimes registados por habitante\", \"Crimes registados pelas polícias por mil habitantes, 2025\", null]",
   "vz_rend": "[\"Sesimbra é o 2.º concelho da Península com o rendimento mediano mais alto\", \"Mediana do rendimento anual por contribuinte, depois do IRS, em euros, 2024\", null]",
   "vz_vendas": "[\"Sesimbra é o 2.º concelho da Península com as casas mais caras\", \"Preço mediano das casas vendidas nos últimos 12 meses, euros por m², 2.º trimestre de 2026\", null]",
-  "vz_renda": "[\"Sesimbra é o 3.º concelho da Península com as rendas novas mais baratas\", \"Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026\", null]",
+  "vz_renda": "[\"Sesimbra e Montijo têm o 3.º valor mais baixo da Península em rendas novas\", \"Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026\", null]",
   "vz_lixo": "[\"Sesimbra é o 2.º concelho da Península com mais lixo recolhido por habitante\", \"Resíduos urbanos recolhidos por habitante, em quilos, 2025\", null]",
   "vz_proprias": "[\"Sesimbra é o concelho da Península com mais receitas próprias no orçamento da câmara\", \"Receitas próprias no total das receitas da câmara, em percentagem, 2025\", null]",
   "vz_poder": "[\"Sesimbra é o 2.º concelho da Península com menor poder de compra\", \"Poder de compra por habitante, Portugal = 100, 2023\", null]",
@@ -2139,14 +2252,18 @@
   "duplacert": "[\"Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país\", \"Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025\", \"Os cursos de dupla certificação dão o diploma do secundário e uma qualificação profissional. Desde 2020/2021, o valor do concelho ficou entre 24,7 % e 27,3 %.\"]",
   "museus": "[\"Há quase o dobro das visitas a museus por residente do que no país\", \"Visitas a museus por residente, 2025\", \"O concelho tem um museu, que recebeu 184 752 visitantes em 2025.\"]",
   "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
-  "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros.\"]",
+  "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros e a câmara fechou o ano com um saldo negativo de 1,0 milhões, depois de um saldo positivo de 0,8 milhões em 2024.\"]",
   "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
   "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros, mas a DGAL não publicou a despesa reportada por município.\"]",
   "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
   "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]",
   "vz_perdasr": "[\"Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede\", \"Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024\", \"A ERSAR classifica o valor de Sesimbra como insatisfatório. A água que entra na rede e não é faturada, que junta as perdas e os consumos que não se cobram, foi de 37,3 %. A água distribuída cumpriu todos os controlos de qualidade: o indicador «água segura» foi de 100 %.\"]",
   "vz_biorres": "[\"Sesimbra e Alcochete são os concelhos da Península com menos casas com recolha de biorresíduos por perto\", \"Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024\", \"A distância é de 100 metros nas freguesias urbanas e de 200 nas restantes. Em Sesimbra, as tarifas de resíduos pagaram 46 % dos gastos do serviço, e a ERSAR classifica esta cobertura como insatisfatória.\"]",
-  "vz_esgotos": "[\"Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos\", \"Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024\", \"Em Sesimbra, 11,3 % das casas não estão ligadas à rede pública de esgotos, e a ERSAR classifica o valor como insatisfatório. Contando também as soluções individuais, como fossas, o serviço chega a 96 % das casas. Alcochete não reportou valor.\"]"
+  "vz_esgotos": "[\"Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos\", \"Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024\", \"Em Sesimbra, 11,3 % das casas não estão ligadas à rede pública de esgotos, e a ERSAR classifica o valor como insatisfatório. Contando também as soluções individuais, como fossas, o serviço chega a 96 % das casas. Alcochete não reportou valor.\"]",
+  "mfamc": "[\"Na Quinta do Conde, 16 % dos utentes não têm médico de família, contra 3 % no Castelo e 5 % em Santiago\", \"Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026\", \"São 6 056 utentes sem médico de família no concelho, 5 054 deles na Quinta do Conde. Conta a freguesia onde o utente mora, e não o centro de saúde onde está inscrito. Por isso o valor do país é diferente do gráfico da ULS da Arrábida, que usa outra série do SNS.\"]",
+  "vz_mfam": "[\"Sesimbra é o 2.º concelho da Península com menos utentes sem médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, por concelho de residência, em percentagem, novembro de 2026\", null]",
+  "vz_divida": "[\"Sesimbra, Alcochete e Palmela têm o 3.º valor mais baixo da Península em rácio da dívida da câmara\", \"Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025\", \"É o rácio que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras.\"]",
+  "vz_ciclo": "[\"Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados\", \"Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026\", \"Não é uma fonte oficial e pode estar incompleto. O valor de Sesimbra é aproximado.\"]"
  },
  "outros": {
   "populacao": [
@@ -2221,7 +2338,7 @@
    "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
    "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
    "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE).",
-   "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho, o valor mais baixo da Península de Setúbal. Almada tem 41 km, Montijo 22,5 km, Setúbal 22,2 km e Palmela 20,5 km. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026)."
+   "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026)."
   ],
   "rendimento": [
    "Em Santiago, o rendimento mediano por contribuinte é o mais baixo das três freguesias e o preço das casas é o mais alto (INE, 2024, e INE, 2026).",
@@ -7937,6 +8054,366 @@
      [
       "Sesimbra",
       88.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "mfamc": [
+   {
+    "em": "2026-12-31",
+    "a": "novembro de 2026",
+    "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026",
+    "d": [
+     [
+      "Quinta do Conde",
+      16.1
+     ],
+     [
+      "Castelo",
+      3.4
+     ],
+     [
+      "Santiago",
+      4.8
+     ],
+     [
+      "Sesimbra (concelho)",
+      10.3
+     ],
+     [
+      "Península de Setúbal",
+      27.4
+     ],
+     [
+      "Portugal",
+      12.8
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "novembro de 2026",
+    "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026",
+    "d": [
+     [
+      "Quinta do Conde",
+      16.1
+     ],
+     [
+      "Castelo",
+      3.4
+     ],
+     [
+      "Santiago",
+      4.8
+     ],
+     [
+      "Sesimbra (concelho)",
+      10.3
+     ],
+     [
+      "Península de Setúbal",
+      27.4
+     ],
+     [
+      "Portugal",
+      12.8
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_mfam": [
+   {
+    "em": "2026-12-31",
+    "a": "novembro de 2026",
+    "u": "Utentes inscritos nos centros de saúde sem médico de família, por concelho de residência, em percentagem, novembro de 2026",
+    "d": [
+     [
+      "Palmela",
+      47.1
+     ],
+     [
+      "Setúbal",
+      46.4
+     ],
+     [
+      "Montijo",
+      42
+     ],
+     [
+      "Moita",
+      41.5
+     ],
+     [
+      "Barreiro",
+      27.7
+     ],
+     [
+      "Seixal",
+      16.6
+     ],
+     [
+      "Almada",
+      13.1
+     ],
+     [
+      "Sesimbra",
+      10.3
+     ],
+     [
+      "Alcochete",
+      9.2
+     ],
+     [
+      "Península de Setúbal",
+      27.4
+     ],
+     [
+      "Portugal",
+      12.8
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "novembro de 2026",
+    "u": "Utentes inscritos nos centros de saúde sem médico de família, por concelho de residência, em percentagem, novembro de 2026",
+    "d": [
+     [
+      "Palmela",
+      47.1
+     ],
+     [
+      "Setúbal",
+      46.4
+     ],
+     [
+      "Montijo",
+      42
+     ],
+     [
+      "Moita",
+      41.5
+     ],
+     [
+      "Barreiro",
+      27.7
+     ],
+     [
+      "Seixal",
+      16.6
+     ],
+     [
+      "Almada",
+      13.1
+     ],
+     [
+      "Sesimbra",
+      10.3
+     ],
+     [
+      "Alcochete",
+      9.2
+     ],
+     [
+      "Península de Setúbal",
+      27.4
+     ],
+     [
+      "Portugal",
+      12.8
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_divida": [
+   {
+    "em": "2026-12-31",
+    "a": "julho de 2026",
+    "u": "Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025",
+    "d": [
+     [
+      "Setúbal",
+      81
+     ],
+     [
+      "Barreiro",
+      44
+     ],
+     [
+      "Seixal",
+      41
+     ],
+     [
+      "Moita",
+      27
+     ],
+     [
+      "Sesimbra",
+      24
+     ],
+     [
+      "Alcochete",
+      24
+     ],
+     [
+      "Palmela",
+      24
+     ],
+     [
+      "Montijo",
+      8
+     ],
+     [
+      "Almada",
+      7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "julho de 2026",
+    "u": "Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025",
+    "d": [
+     [
+      "Setúbal",
+      81
+     ],
+     [
+      "Barreiro",
+      44
+     ],
+     [
+      "Seixal",
+      41
+     ],
+     [
+      "Moita",
+      27
+     ],
+     [
+      "Sesimbra",
+      24
+     ],
+     [
+      "Alcochete",
+      24
+     ],
+     [
+      "Palmela",
+      24
+     ],
+     [
+      "Montijo",
+      8
+     ],
+     [
+      "Almada",
+      7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_ciclo": [
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026",
+    "d": [
+     [
+      "Almada",
+      41
+     ],
+     [
+      "Montijo",
+      22.5
+     ],
+     [
+      "Setúbal",
+      22.2
+     ],
+     [
+      "Palmela",
+      20.5
+     ],
+     [
+      "Seixal",
+      15.4
+     ],
+     [
+      "Moita",
+      13.6
+     ],
+     [
+      "Barreiro",
+      13.4
+     ],
+     [
+      "Alcochete",
+      4.7
+     ],
+     [
+      "Sesimbra",
+      3
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026",
+    "d": [
+     [
+      "Almada",
+      41
+     ],
+     [
+      "Montijo",
+      22.5
+     ],
+     [
+      "Setúbal",
+      22.2
+     ],
+     [
+      "Palmela",
+      20.5
+     ],
+     [
+      "Seixal",
+      15.4
+     ],
+     [
+      "Moita",
+      13.6
+     ],
+     [
+      "Barreiro",
+      13.4
+     ],
+     [
+      "Alcochete",
+      4.7
+     ],
+     [
+      "Sesimbra",
+      3
      ]
     ],
     "ser": null,
