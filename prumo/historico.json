@@ -581,6 +581,13 @@
     "p": null,
     "v": 191.1
    }
+  ],
+  "cos": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 11.7
+   }
   ]
  },
  "eventos": [
@@ -1839,6 +1846,23 @@
    "u": "Metade dos residentes com 18 ou mais anos está a mais de 18,3 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2023/2024).",
    "pag": "Educação",
    "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "cos",
+   "tipo": "novo",
+   "t": "Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %",
+   "u": "Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018",
+   "pag": "Ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "Entre 1975 e 2025 arderam no concelho 2 668 hectares, e 11 % do território ardeu pelo menos uma vez (ICNF, áreas ardidas, com valores por concelho do Observatório dos Solos e do Território).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
   }
  ],
  "assin": {
@@ -1950,7 +1974,8 @@
   "divser": "[[[\"2014\", 30.85], [\"2015\", 28.84], [\"2016\", 25.36], [\"2017\", 23.38], [\"2018\", 18.01], [\"2019\", 17.59], [\"2020\", 17.11], [\"2021\", 15.53], [\"2022\", 13.45], [\"2023\", 12.96], [\"2024\", 14.44], [\"2025\", 17.38]], null, null]",
   "ffd": "[[[\"Educação\", 6.18], [\"Saúde\", 0.73], [\"Ação social\", 0.54]], null, null]",
   "educdesc": "[[[\"2023\", 1.1], [\"2024\", 1.2], [\"2025\", 1.88]], null, null]",
-  "ocup": "[[[\"EBS Michel Giacometti\", 191.1], [\"EB Boa Água\", 182.5], [\"EB Maria do Carmo Serrote\", 179.9], [\"EB do Castelo\", 168.2], [\"ES de Sampaio\", 162], [\"EB Navegador Rodrigues Soromenho\", 90.2]], null, null]"
+  "ocup": "[[[\"EBS Michel Giacometti\", 191.1], [\"EB Boa Água\", 182.5], [\"EB Maria do Carmo Serrote\", 179.9], [\"EB do Castelo\", 168.2], [\"ES de Sampaio\", 162], [\"EB Navegador Rodrigues Soromenho\", 90.2]], null, null]",
+  "cos": "[[[\"Artificializado, 1995\", 11.7], [\"Artificializado, 2018\", 15.1], [\"Agricultura, 1995\", 11.7], [\"Agricultura, 2018\", 9.2], [\"Pastagens, 1995\", 4.8], [\"Pastagens, 2018\", 2.9], [\"Matos, 1995\", 13.6], [\"Matos, 2018\", 15.1]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2061,7 +2086,8 @@
   "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros.\"]",
   "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
   "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros, mas a DGAL não publicou a despesa reportada por município.\"]",
-  "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]"
+  "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
+  "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]"
  },
  "outros": {
   "populacao": [
@@ -2195,6 +2221,7 @@
    "Em 2024, 55 % dos edifícios do concelho com certificado energético tinham classificação entre A+ e C. Na mediana dos municípios eram 43 % (SCE e DGT, através do ODSlocal).",
    "Em 2025 a câmara gastou cerca de 152 euros por residente em ambiente, contra 87 na Península de Setúbal e 82 no país. A gestão de resíduos levou 97 % desse valor (INE).",
    "Em 2024, 26 % dos resíduos urbanos do concelho foram preparados para reutilização e reciclagem, contra 37 % no país (INE).",
+   "Entre 1975 e 2025 arderam no concelho 2 668 hectares, e 11 % do território ardeu pelo menos uma vez (ICNF, áreas ardidas, com valores por concelho do Observatório dos Solos e do Território).",
    "Há 528 m² de território artificializado por residente, contra 307 na Península de Setúbal (DGT, através do INE, 2023).",
    "O concelho tem 3 organizações não governamentais de ambiente por 100 mil habitantes. No país há 1 (INE, 2025).",
    "As áreas protegidas ocupam 22,7 % do território do concelho, contra 9,2 % no país (ICNF, através do INE, 2025).",
@@ -7499,6 +7526,90 @@
      [
       "EB Navegador Rodrigues Soromenho",
       90.2
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "cos": [
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018",
+    "d": [
+     [
+      "Artificializado, 1995",
+      11.7
+     ],
+     [
+      "Artificializado, 2018",
+      15.1
+     ],
+     [
+      "Agricultura, 1995",
+      11.7
+     ],
+     [
+      "Agricultura, 2018",
+      9.2
+     ],
+     [
+      "Pastagens, 1995",
+      4.8
+     ],
+     [
+      "Pastagens, 2018",
+      2.9
+     ],
+     [
+      "Matos, 1995",
+      13.6
+     ],
+     [
+      "Matos, 2018",
+      15.1
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "consultado a 31/12/2026",
+    "u": "Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018",
+    "d": [
+     [
+      "Artificializado, 1995",
+      11.7
+     ],
+     [
+      "Artificializado, 2018",
+      15.1
+     ],
+     [
+      "Agricultura, 1995",
+      11.7
+     ],
+     [
+      "Agricultura, 2018",
+      9.2
+     ],
+     [
+      "Pastagens, 1995",
+      4.8
+     ],
+     [
+      "Pastagens, 2018",
+      2.9
+     ],
+     [
+      "Matos, 1995",
+      13.6
+     ],
+     [
+      "Matos, 2018",
+      15.1
      ]
     ],
     "ser": null,
