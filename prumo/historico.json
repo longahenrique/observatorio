@@ -588,6 +588,27 @@
     "p": null,
     "v": 11.7
    }
+  ],
+  "vz_perdasr": [
+   {
+    "em": "2026-12-31",
+    "p": "2024",
+    "v": 244
+   }
+  ],
+  "vz_biorres": [
+   {
+    "em": "2026-12-31",
+    "p": "2024",
+    "v": 4
+   }
+  ],
+  "vz_esgotos": [
+   {
+    "em": "2026-12-31",
+    "p": "2024",
+    "v": 88.7
+   }
   ]
  },
  "eventos": [
@@ -1863,6 +1884,38 @@
    "u": "Entre 1975 e 2025 arderam no concelho 2 668 hectares, e 11 % do território ardeu pelo menos uma vez (ICNF, áreas ardidas, com valores por concelho do Observatório dos Solos e do Território).",
    "pag": "Ambiente",
    "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_perdasr",
+   "tipo": "novo",
+   "t": "Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede",
+   "u": "Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_biorres",
+   "tipo": "novo",
+   "t": "Sesimbra é o concelho da Península com menos casas com recolha de biorresíduos por perto",
+   "u": "Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_biorres",
+   "tipo": "revisto",
+   "t": "Sesimbra e Alcochete são os concelhos da Península com menos casas com recolha de biorresíduos por perto",
+   "u": "Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024",
+   "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "vz_esgotos",
+   "tipo": "novo",
+   "t": "Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos",
+   "u": "Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024",
+   "pag": "Comparar na Península"
   }
  ],
  "assin": {
@@ -1975,7 +2028,10 @@
   "ffd": "[[[\"Educação\", 6.18], [\"Saúde\", 0.73], [\"Ação social\", 0.54]], null, null]",
   "educdesc": "[[[\"2023\", 1.1], [\"2024\", 1.2], [\"2025\", 1.88]], null, null]",
   "ocup": "[[[\"EBS Michel Giacometti\", 191.1], [\"EB Boa Água\", 182.5], [\"EB Maria do Carmo Serrote\", 179.9], [\"EB do Castelo\", 168.2], [\"ES de Sampaio\", 162], [\"EB Navegador Rodrigues Soromenho\", 90.2]], null, null]",
-  "cos": "[[[\"Artificializado, 1995\", 11.7], [\"Artificializado, 2018\", 15.1], [\"Agricultura, 1995\", 11.7], [\"Agricultura, 2018\", 9.2], [\"Pastagens, 1995\", 4.8], [\"Pastagens, 2018\", 2.9], [\"Matos, 1995\", 13.6], [\"Matos, 2018\", 15.1]], null, null]"
+  "cos": "[[[\"Artificializado, 1995\", 11.7], [\"Artificializado, 2018\", 15.1], [\"Agricultura, 1995\", 11.7], [\"Agricultura, 2018\", 9.2], [\"Pastagens, 1995\", 4.8], [\"Pastagens, 2018\", 2.9], [\"Matos, 1995\", 13.6], [\"Matos, 2018\", 15.1]], null, null]",
+  "vz_perdasr": "[[[\"Setúbal\", 336], [\"Almada\", 284], [\"Moita\", 258], [\"Sesimbra\", 244], [\"Seixal\", 190], [\"Palmela\", 167], [\"Montijo\", 160], [\"Alcochete\", 148], [\"Barreiro\", 131]], null, null]",
+  "vz_biorres": "[[[\"Setúbal\", 61], [\"Montijo\", 49], [\"Seixal\", 29], [\"Moita\", 16], [\"Barreiro\", 13], [\"Almada\", 10], [\"Palmela\", 9], [\"Alcochete\", 4], [\"Sesimbra\", 4]], null, null]",
+  "vz_esgotos": "[[[\"Montijo\", 100], [\"Seixal\", 99.2], [\"Almada\", 98.9], [\"Barreiro\", 97.2], [\"Setúbal\", 95.5], [\"Moita\", 93.8], [\"Palmela\", 93], [\"Sesimbra\", 88.7]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -2087,7 +2143,10 @@
   "ffd": "[\"O Estado prevê 7,4 milhões de euros em 2026 para as competências descentralizadas da câmara, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. As verbas da saúde dependem de um auto de transferência que a câmara não tinha assinado no fim de 2025, segundo a DGAL. Em 2024 o total previsto foi de 7,0 milhões de euros e em 2025, de 7,2 milhões.\"]",
   "educdesc": "[\"A despesa que a câmara reportou com as competências da educação passou as verbas do Estado e as receitas próprias em 4,2 milhões de euros de 2023 a 2025\", \"Despesa reportada acima do Fundo de Financiamento da Descentralização e das receitas próprias da competência, em milhões de euros\", \"A despesa reportada foi de 7,36 milhões de euros em 2023, 8,43 em 2024 e 9,02 em 2025. O fundo transferiu 5,63, 5,91 e 6,04 milhões, e as receitas próprias da competência, como as refeições pagas pelas famílias, somaram 0,64, 1,32 e 1,10 milhões. A DGAL nota que a despesa reportada pelos municípios pode incluir despesa que o fundo não cobre, como pessoal acima do rácio ou refeições acima do valor de referência. Além deste fundo, a câmara recebe o Fundo Social Municipal, 2,09 milhões de euros em 2025, para as competências na educação que já tinha antes. A competência passou para a câmara em abril de 2022. Nesse ano o fundo transferiu 4,32 milhões de euros, mas a DGAL não publicou a despesa reportada por município.\"]",
   "ocup": "[\"Cinco das seis escolas públicas do 2.º e 3.º ciclos e do secundário tinham mais alunos do que a lotação em 2022/2023, até 191 %\", \"Taxa de ocupação máxima das escolas públicas do 2.º e 3.º ciclos e do secundário, em percentagem, ano letivo 2022/2023\", \"Acima de 100 % há mais alunos do que os lugares previstos para as salas. No 1.º ciclo público, a taxa era de 110,8 %, com 2 217 alunos em 87 salas, e chegava a 163 % nas escolas de Aiana de Cima e de Alfarim e a 161 % na EB 3 da Quinta do Conde, onde predomina o regime duplo.\"]",
-  "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]"
+  "cos": "[\"Entre 1995 e 2018, os territórios artificializados passaram de 11,7 % para 15,1 % do concelho e a agricultura desceu de 11,7 % para 9,2 %\", \"Parte do território por classe de ocupação do solo, em percentagem, 1995 e 2018\", \"Quase todo o aumento das áreas artificializadas aconteceu até 2007, quando já eram 14,7 % do território. A floresta manteve-se perto de metade, 53,1 % em 1995 e 52,0 % em 2018. A carta seguinte, de 2018 a 2025, segue outras regras e não se compara com esta série.\"]",
+  "vz_perdasr": "[\"Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede\", \"Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024\", \"A ERSAR classifica o valor de Sesimbra como insatisfatório. A água que entra na rede e não é faturada, que junta as perdas e os consumos que não se cobram, foi de 37,3 %. A água distribuída cumpriu todos os controlos de qualidade: o indicador «água segura» foi de 100 %.\"]",
+  "vz_biorres": "[\"Sesimbra e Alcochete são os concelhos da Península com menos casas com recolha de biorresíduos por perto\", \"Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024\", \"A distância é de 100 metros nas freguesias urbanas e de 200 nas restantes. Em Sesimbra, as tarifas de resíduos pagaram 46 % dos gastos do serviço, e a ERSAR classifica esta cobertura como insatisfatória.\"]",
+  "vz_esgotos": "[\"Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos\", \"Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024\", \"Em Sesimbra, 11,3 % das casas não estão ligadas à rede pública de esgotos, e a ERSAR classifica o valor como insatisfatório. Contando também as soluções individuais, como fossas, o serviço chega a 96 % das casas. Alcochete não reportou valor.\"]"
  },
  "outros": {
   "populacao": [
@@ -7610,6 +7669,274 @@
      [
       "Matos, 2018",
       15.1
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_perdasr": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024",
+    "d": [
+     [
+      "Setúbal",
+      336
+     ],
+     [
+      "Almada",
+      284
+     ],
+     [
+      "Moita",
+      258
+     ],
+     [
+      "Sesimbra",
+      244
+     ],
+     [
+      "Seixal",
+      190
+     ],
+     [
+      "Palmela",
+      167
+     ],
+     [
+      "Montijo",
+      160
+     ],
+     [
+      "Alcochete",
+      148
+     ],
+     [
+      "Barreiro",
+      131
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024",
+    "d": [
+     [
+      "Setúbal",
+      336
+     ],
+     [
+      "Almada",
+      284
+     ],
+     [
+      "Moita",
+      258
+     ],
+     [
+      "Sesimbra",
+      244
+     ],
+     [
+      "Seixal",
+      190
+     ],
+     [
+      "Palmela",
+      167
+     ],
+     [
+      "Montijo",
+      160
+     ],
+     [
+      "Alcochete",
+      148
+     ],
+     [
+      "Barreiro",
+      131
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_biorres": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024",
+    "d": [
+     [
+      "Setúbal",
+      61
+     ],
+     [
+      "Montijo",
+      49
+     ],
+     [
+      "Seixal",
+      29
+     ],
+     [
+      "Moita",
+      16
+     ],
+     [
+      "Barreiro",
+      13
+     ],
+     [
+      "Almada",
+      10
+     ],
+     [
+      "Palmela",
+      9
+     ],
+     [
+      "Alcochete",
+      4
+     ],
+     [
+      "Sesimbra",
+      4
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024",
+    "d": [
+     [
+      "Setúbal",
+      61
+     ],
+     [
+      "Montijo",
+      49
+     ],
+     [
+      "Seixal",
+      29
+     ],
+     [
+      "Moita",
+      16
+     ],
+     [
+      "Barreiro",
+      13
+     ],
+     [
+      "Almada",
+      10
+     ],
+     [
+      "Palmela",
+      9
+     ],
+     [
+      "Alcochete",
+      4
+     ],
+     [
+      "Sesimbra",
+      4
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "vz_esgotos": [
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024",
+    "d": [
+     [
+      "Montijo",
+      100
+     ],
+     [
+      "Seixal",
+      99.2
+     ],
+     [
+      "Almada",
+      98.9
+     ],
+     [
+      "Barreiro",
+      97.2
+     ],
+     [
+      "Setúbal",
+      95.5
+     ],
+     [
+      "Moita",
+      93.8
+     ],
+     [
+      "Palmela",
+      93
+     ],
+     [
+      "Sesimbra",
+      88.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "dados de 2024, os mais recentes",
+    "u": "Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024",
+    "d": [
+     [
+      "Montijo",
+      100
+     ],
+     [
+      "Seixal",
+      99.2
+     ],
+     [
+      "Almada",
+      98.9
+     ],
+     [
+      "Barreiro",
+      97.2
+     ],
+     [
+      "Setúbal",
+      95.5
+     ],
+     [
+      "Moita",
+      93.8
+     ],
+     [
+      "Palmela",
+      93
+     ],
+     [
+      "Sesimbra",
+      88.7
      ]
     ],
     "ser": null,
