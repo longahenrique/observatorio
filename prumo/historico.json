@@ -712,240 +712,6 @@
  "eventos": [
   {
    "em": "2026-12-31",
-   "k": "idade",
-   "tipo": "valor",
-   "t": "Santiago tem a população mais velha do concelho",
-   "u": "Idade média dos residentes, em anos, 2021",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "elh",
-   "tipo": "valor",
-   "t": "O diagnóstico de 2021 identificou 523 famílias em condições indignas",
-   "u": "Famílias por tipo de carência, diagnóstico municipal de 2021",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "receita",
-   "tipo": "valor",
-   "t": "Os impostos são a maior fonte de receita da câmara",
-   "u": "Receita prevista no orçamento de 2027, em milhões de euros",
-   "pag": "Contas do município"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "despesa",
-   "tipo": "valor",
-   "t": "Pessoal e aquisição de bens e serviços representam três quartos da despesa",
-   "u": "Despesa prevista no orçamento de 2027, em milhões de euros",
-   "pag": "Contas do município"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "mfamc",
-   "tipo": "revisto",
-   "t": "Na Quinta do Conde, 16,1 % dos utentes não têm médico de família, contra 3,4 % no Castelo e 4,8 % em Santiago",
-   "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia de residência, em percentagem, novembro de 2026",
-   "pag": "Saúde"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "env",
-   "tipo": "revisto",
-   "t": "O envelhecimento aumentou, mas o concelho continua mais jovem do que o país",
-   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, 2025",
-   "pag": "População"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "precos",
-   "tipo": "revisto",
-   "t": "O preço das casas duplicou em cinco anos",
-   "u": "Valor mediano das vendas nos 12 meses anteriores, euros por m²",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "precof",
-   "tipo": "revisto",
-   "t": "As casas em Santiago custam mais 43 % do que no conjunto do concelho",
-   "u": "Valor mediano das vendas, euros por m², 2.º trimestre de 2026",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "renda",
-   "tipo": "revisto",
-   "t": "As rendas novas estão acima do país e abaixo da Península",
-   "u": "Renda mediana dos novos contratos, euros por m², 2.º trimestre de 2026",
-   "pag": "Habitação"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "medicos",
-   "tipo": "revisto",
-   "t": "Vivem no concelho 2 médicos por mil habitantes, contra 5,7 no país",
-   "u": "Médicos residentes por mil habitantes, 2025",
-   "pag": "Saúde"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "enf",
-   "tipo": "revisto",
-   "t": "Trabalham no concelho 6,2 enfermeiros por mil habitantes, contra 7,7 no país",
-   "u": "Enfermeiros por mil habitantes, por local de trabalho, 2025",
-   "pag": "Saúde"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "ganho",
-   "tipo": "revisto",
-   "t": "Quem trabalha no concelho ganha menos 17 % do que a média nacional",
-   "u": "Ganho médio mensal por conta de outrem, em euros, 2024",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "lic",
-   "tipo": "revisto",
-   "t": "Entre licenciados, a diferença atinge 25 %",
-   "u": "Ganho médio mensal de trabalhadores com licenciatura, em euros, 2024",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "poder",
-   "tipo": "revisto",
-   "t": "O poder de compra fica 8 % abaixo do país",
-   "u": "Poder de compra por habitante, Portugal = 100, 2023",
-   "pag": "Rendimento e trabalho"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "dorm",
-   "tipo": "revisto",
-   "t": "Mais de metade das dormidas é de residentes no estrangeiro",
-   "u": "Dormidas em alojamento turístico por país de residência, 2025",
-   "pag": "Mar e turismo"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "mfamser",
-   "tipo": "revisto",
-   "t": "Na ULS da Arrábida, a parte de utentes sem médico de família subiu de 26,2 % para 39,8 % em três anos",
-   "u": "Utentes da ULS da Arrábida sem médico de família, em percentagem, em junho de cada ano",
-   "pag": "Saúde"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "fogo",
-   "tipo": "revisto",
-   "t": "A causa da maioria dos incêndios ficou por determinar",
-   "u": "Incêndios rurais no concelho por causa, número de incêndios, 2025",
-   "pag": "Ambiente"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "banho",
-   "tipo": "revisto",
-   "t": "Cinco das seis águas balneares são excelentes",
-   "u": "Águas balneares por classe de qualidade, número de águas balneares, 2025",
-   "pag": "Ambiente"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Santiago perdeu 15,7 % da população entre 2011 e 2021. A Quinta do Conde ganhou 9,7 % (Câmara Municipal).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Em 2021, 5,0 % dos residentes tinham nacionalidade estrangeira, contra 5,2 % no país (INE, Censos 2021). No fim de 2024, a AIMA contava 6 559 estrangeiros com autorização de residência no concelho (AIMA). As duas fontes contam pessoas de forma diferente e em datas diferentes.",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Nas autárquicas de 2025, a abstenção na eleição para a câmara foi de 47,8 %, acima do país (40,7 %) e perto da Península de Setúbal (48,2 %). Nas legislativas de 2025 foi de 34,0 %, abaixo do país (41,8 %) (SGMAI, através do INE: autárquicas e legislativas).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Em 2021, 52,5 % dos residentes de Santiago com 5 ou mais anos tinham pelo menos uma dificuldade (ver, ouvir, andar, memória, cuidados pessoais ou comunicar). No concelho eram 41,7 % (INE, Censos 2021).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Em 2025 nasceram 508 crianças e morreram 555 pessoas residentes no concelho. A taxa de mortalidade (9,4 por mil) é inferior à do país (10,7) (INE). É uma taxa bruta: o concelho tem uma população mais jovem do que o país, o que explica parte da diferença.",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Em 2025 nasceram 38,3 crianças por mil mulheres dos 15 aos 49 anos, mais do que no país (36,3) e menos do que na Península de Setúbal (41,0) (INE).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Em 2025 houve 5,8 casamentos e 1,7 divórcios por mil residentes. No país foram 3,3 e 1,3 (INE: casamentos e divórcios).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Dos residentes com 65 ou mais anos, 48,6 % tinham 75 ou mais em 2025, contra 50,5 % no país (INE).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Há 96,2 homens por cada 100 mulheres no concelho. No país são 95,7 (INE, 2025).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página População",
-   "u": "Vivem no concelho 303,7 pessoas por km², contra 576,9 na Península de Setúbal e 123,9 no país (INE, 2025).",
-   "pag": "População",
-   "pid": "populacao"
-  },
-  {
-   "em": "2026-12-31",
    "k": "",
    "tipo": "texto",
    "t": "Texto novo ou revisto na página População",
@@ -2444,6 +2210,258 @@
    "t": "Das 12 áreas de serviço, a educação tem a maior despesa prevista",
    "u": "Despesa prevista para 2027 por área de serviço, em milhões de euros",
    "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página População",
+   "u": "Em 2021, 5,0 % dos residentes tinham nacionalidade estrangeira, contra 5,2 % no país (INE, Censos 2021). No fim de 2024, a AIMA contava 6 559 estrangeiros com autorização de residência no concelho (AIMA, p. 7). As duas fontes contam pessoas de forma diferente e em datas diferentes.",
+   "pag": "População",
+   "pid": "populacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Habitação",
+   "u": "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, p. 128, 2021).",
+   "pag": "Habitação",
+   "pid": "habitacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Habitação",
+   "u": "A compra de 86 casas na Cotovia, para renda apoiada, estava inscrita no orçamento de 2026 com 15,2 milhões de euros (Relatório do Orçamento 2027, p. 18).",
+   "pag": "Habitação",
+   "pid": "habitacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal, p. 2).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Saúde",
+   "u": "A conclusão da nova unidade da Quinta do Conde estava entre as ações previstas pelo município para 2026 (p. 16).",
+   "pag": "Saúde",
+   "pid": "saude"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027, p. 22).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "A nova Escola Básica de Sampaio tem 1 milhão de euros inscrito no plano de investimentos, também sem financiamento definido. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031, p. 1).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Educação",
+   "u": "Em 2022/2023, as creches do concelho estavam 86,1 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035, p. 122 e 124).",
+   "pag": "Educação",
+   "pid": "educacao"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "O município previa fazer em 2026 os projetos desse plano (p. 5), com cofinanciamento do Lisboa 2030.",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "O plano estratégico da região (PEDEPES 2035, p. 32) conclui que, na Península de Setúbal, a rede de transportes públicos é insuficiente e tem horários desajustados das necessidades das pessoas e das empresas.",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "O mesmo plano propõe uma alternativa à EN378, a ligar Sesimbra ao nó do Fogueteiro (A2 e A33), e uma ligação de Sesimbra aos comboios do Fogueteiro, de Coina e de Corroios (PEDEPES 2035, p. 161).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 92).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 153 e 155).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 222).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em novembro de 2026, 57 dos desempregados inscritos procuravam o primeiro emprego (IEFP, p. 9).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em novembro de 2026, 510 dos inscritos tinham o secundário e 184 tinham curso superior (15,9 %). Em novembro de 2021 eram 527 e 203 (IEFP, 2026, p. 23 e 2021, p. 24).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Ao longo de novembro de 2026 inscreveram-se 202 novos desempregados no concelho e o centro de emprego fez 24 colocações. O motivo de inscrição mais frequente foi o fim de um contrato não permanente (79 pessoas). Foram despedidas 37 (IEFP, p. 30 e 38).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "A câmara é o maior empregador com sede no concelho: tinha 1 387 postos de trabalho ocupados em dezembro de 2026, incluindo o pessoal não docente das escolas. Nenhuma empresa com sede no concelho tem 250 ou mais pessoas ao serviço. As maiores são 12 empresas médias, com 50 a 249 (Mapa de Pessoal 2027, p. 37, INE).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Segurança",
+   "u": "Em abril de 2020, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal, p. 4).",
+   "pag": "Segurança",
+   "pid": "seguranca"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mar e turismo",
+   "u": "Em 2022 o porto de Sesimbra descarregou 26 775 toneladas de pescado, mais 6,7 % do que em 2013. O preço médio subiu de 1,22 para 1,50 euros por quilo (PEDEPES 2035, p. 62, com dados da DGRM e do INE).",
+   "pag": "Mar e turismo",
+   "pid": "mar"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Ambiente",
+   "u": "A Arrábida foi classificada Reserva da Biosfera da UNESCO em setembro de 2025, depois da candidatura apresentada em junho de 2024 com o apoio de Palmela, Sesimbra, Setúbal e da AMRS (PEDEPES 2035, p. 83).",
+   "pag": "Ambiente",
+   "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Ficam isentas de derrama durante três anos as empresas que instalem a sede no concelho e as que já cá têm sede, desde que criem e mantenham postos de trabalho nesse período: um nas microempresas, três nas pequenas e seis nas médias empresas (Relatório do Orçamento 2027, p. 3 e 4).",
+   "pag": "Contas do município",
+   "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "Até ao fim de novembro de 2026, a câmara tinha cobrado 83,26 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027, p. 2).",
+   "pag": "Contas do município",
+   "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei permite usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027, p. 31 a 33).",
+   "pag": "Contas do município",
+   "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "No fim de 2025, o rácio da dívida total da câmara era de 24 %. É o indicador que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras (Conselho das Finanças Públicas, a partir de dados da DGAL, p. 5).",
+   "pag": "Contas do município",
+   "pid": "contas"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Investimentos previstos",
+   "u": "A Estratégia Local de Habitação prevê comprar 47 casas em Santiago (10,2 milhões de euros) e 72 na Quinta do Conde (15,5 milhões). Os dois valores estão sem financiamento definido (PPI 2027–2031, p. 11).",
+   "pag": "Investimentos previstos",
+   "pid": "investimentos"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Investimentos previstos",
+   "u": "A Casa do Povo, a demolição das instalações do antigo Ciclo e os arranjos exteriores do novo Tribunal têm cerca de 1 milhão cada, na mesma situação (PPI 2027–2031, p. 12 e 33).",
+   "pag": "Investimentos previstos",
+   "pid": "investimentos"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Investimentos previstos",
+   "u": "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031, p. 10 e 11).",
+   "pag": "Investimentos previstos",
+   "pid": "investimentos"
   }
  ],
  "assin": {
@@ -2705,7 +2723,7 @@
  "outros": {
   "populacao": [
    "Santiago perdeu 15,7 % da população entre 2011 e 2021. A Quinta do Conde ganhou 9,7 % (Câmara Municipal).",
-   "Em 2021, 5,0 % dos residentes tinham nacionalidade estrangeira, contra 5,2 % no país (INE, Censos 2021). No fim de 2024, a AIMA contava 6 559 estrangeiros com autorização de residência no concelho (AIMA). As duas fontes contam pessoas de forma diferente e em datas diferentes.",
+   "Em 2021, 5,0 % dos residentes tinham nacionalidade estrangeira, contra 5,2 % no país (INE, Censos 2021). No fim de 2024, a AIMA contava 6 559 estrangeiros com autorização de residência no concelho (AIMA, p. 7). As duas fontes contam pessoas de forma diferente e em datas diferentes.",
    "Nas autárquicas de 2025, a abstenção na eleição para a câmara foi de 47,8 %, acima do país (40,7 %) e perto da Península de Setúbal (48,2 %). Nas legislativas de 2025 foi de 34,0 %, abaixo do país (41,8 %) (SGMAI, através do INE: autárquicas e legislativas).",
    "Em 2021, 52,5 % dos residentes de Santiago com 5 ou mais anos tinham pelo menos uma dificuldade (ver, ouvir, andar, memória, cuidados pessoais ou comunicar). No concelho eram 41,7 % (INE, Censos 2021).",
    "Em 2025 nasceram 508 crianças e morreram 555 pessoas residentes no concelho. A taxa de mortalidade (9,4 por mil) é inferior à do país (10,7) (INE). É uma taxa bruta: o concelho tem uma população mais jovem do que o país, o que explica parte da diferença.",
@@ -2719,8 +2737,8 @@
    "Em 21,5 % dos casamentos celebrados em 2025, um dos cônjuges tinha nacionalidade estrangeira, contra 14,5 % no país (INE)."
   ],
   "habitacao": [
-   "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, 2021).",
-   "A compra de 86 casas na Cotovia, para renda apoiada, estava inscrita no orçamento de 2026 com 15,2 milhões de euros (Relatório do Orçamento 2027).",
+   "O município geria 298 fogos sociais em 2021. Destes, 135 estavam ocupados e a precisar de obras (Estratégia Local de Habitação, p. 128, 2021).",
+   "A compra de 86 casas na Cotovia, para renda apoiada, estava inscrita no orçamento de 2026 com 15,2 milhões de euros (Relatório do Orçamento 2027, p. 18).",
    "O município iniciou em maio de 2025 um regulamento do alojamento local.",
    "O crédito à habitação por residente era de 6 966 euros em 2025, cerca de três quartos da média nacional (9 417) (Banco de Portugal, através do INE).",
    "Nos 12 meses até junho de 2026 foram assinados 501 novos contratos de arrendamento no concelho: 201 na Quinta do Conde, 195 no Castelo e 105 em Santiago (INE).",
@@ -2731,9 +2749,9 @@
    "No 3.º trimestre de 2026, a ANACOM estimava que as redes de alta velocidade, de fibra ótica e de cabo, cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Só a fibra ótica chegava a 95,5 % das casas e estabelecimentos do país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, STAT.ANACOM)."
   ],
   "saude": [
-   "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal).",
+   "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal, p. 2).",
    "Em junho de 2025 foi anulado o concurso para seis médicos na Quinta do Conde.",
-   "A conclusão da nova unidade da Quinta do Conde estava entre as ações previstas pelo município para 2026.",
+   "A conclusão da nova unidade da Quinta do Conde estava entre as ações previstas pelo município para 2026 (p. 16).",
    "Em 2025 trabalhavam no concelho 367 enfermeiras e enfermeiros (Ordem dos Enfermeiros, através do INE).",
    "Em 2025 havia 53 médicos dentistas a residir no concelho (Ordem dos Médicos Dentistas, através do INE).",
    "Na ULS da Arrábida, 68,0 % dos doentes à espera de cirurgia estavam dentro do tempo máximo garantido em outubro de 2026. Havia 8 046 inscritos (SNS).",
@@ -2752,44 +2770,44 @@
    "O concelho tem 8 717 alunos do pré-escolar ao secundário, 90,5 % no ensino público: 1 409 no pré-escolar, 2 484 no 1.º ciclo, 1 172 no 2.º ciclo, 2 056 no 3.º ciclo e 1 596 no secundário (2024/2025, DGEEC, através do INE).",
    "Em 2024, as creches e amas licenciadas tinham lugar para 43 % das crianças com menos de 3 anos residentes no concelho. Na mediana dos municípios do país eram 64 % (GEP/MTSSS, Carta Social, através do ODSlocal).",
    "A taxa de analfabetismo era de 2,6 % em 2021, abaixo do país (3,1 %) (INE, Censos 2021).",
-   "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027).",
-   "A nova Escola Básica de Sampaio tem 1 milhão de euros inscrito no plano de investimentos, também sem financiamento definido. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
+   "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027, p. 22).",
+   "A nova Escola Básica de Sampaio tem 1 milhão de euros inscrito no plano de investimentos, também sem financiamento definido. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031, p. 1).",
    "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
    "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE).",
    "Em 2024/2025, os 35 estabelecimentos de ensino do concelho tinham 733 docentes e 447 trabalhadores não docentes (DGEEC, através do INE: docentes e não docentes).",
-   "Em 2022/2023, as creches do concelho estavam 86 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035).",
+   "Em 2022/2023, as creches do concelho estavam 86,1 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035, p. 122 e 124).",
    "Metade dos residentes com 18 ou mais anos está a mais de 18,3 minutos de carro de uma instituição de ensino superior, contra 15,5 no país (INE, 2023/2024)."
   ],
   "mobilidade": [
    "A maioria das deslocações diárias dos residentes da Quinta do Conde tem destino fora do concelho.",
    "O plano de mobilidade da Quinta do Conde propõe uma vila em que os serviços fiquem a 15 minutos a pé ou de bicicleta (Câmara Municipal).",
-   "O município previa fazer em 2026 os projetos desse plano, com cofinanciamento do Lisboa 2030.",
-   "O plano estratégico da região (PEDEPES 2035) conclui que, na Península de Setúbal, a rede de transportes públicos é insuficiente e tem horários desajustados das necessidades das pessoas e das empresas.",
-   "O mesmo plano propõe uma alternativa à EN378, a ligar Sesimbra ao nó do Fogueteiro (A2 e A33), e uma ligação de Sesimbra aos comboios do Fogueteiro, de Coina e de Corroios (PEDEPES 2035).",
+   "O município previa fazer em 2026 os projetos desse plano (p. 5), com cofinanciamento do Lisboa 2030.",
+   "O plano estratégico da região (PEDEPES 2035, p. 32) conclui que, na Península de Setúbal, a rede de transportes públicos é insuficiente e tem horários desajustados das necessidades das pessoas e das empresas.",
+   "O mesmo plano propõe uma alternativa à EN378, a ligar Sesimbra ao nó do Fogueteiro (A2 e A33), e uma ligação de Sesimbra aos comboios do Fogueteiro, de Coina e de Corroios (PEDEPES 2035, p. 161).",
    "Em 2025, a Carris Metropolitana transportou 2,7 milhões de passageiros no concelho, mais 7,5 % do que em 2024 (Carris Metropolitana, citada pelo O Almadense).",
    "Desde abril de 2025 há autocarros noturnos entre o Fogueteiro, a Quinta do Conde e Sesimbra (Carris Metropolitana).",
    "Em 2025 registaram-se 12,5 veículos novos por mil residentes, contra 20,6 no país (INE).",
    "O concelho tinha 35 pontos de carregamento de carros elétricos em dezembro de 2025 (INE).",
    "A Carris Metropolitana tem 50 linhas que passam no concelho e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
-   "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
-   "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
-   "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
+   "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 92).",
+   "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 153 e 155).",
+   "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde, p. 222).",
    "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE).",
    "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026)."
   ],
   "rendimento": [
    "Em Santiago, o rendimento mediano por contribuinte é o mais baixo das três freguesias e o preço das casas é o mais alto (INE, 2024, e INE, 2026).",
    "A taxa de desemprego era de 8,0 % em 2021, próxima da nacional, de 8,1 % (Censos).",
-   "Em novembro de 2026, 57 dos desempregados inscritos procuravam o primeiro emprego (IEFP).",
+   "Em novembro de 2026, 57 dos desempregados inscritos procuravam o primeiro emprego (IEFP, p. 9).",
    "Por idades, entre novembro de 2021 e novembro de 2026 os inscritos com menos de 25 anos passaram de 130 para 114, 9,9 % do total em 2026, e os de 55 ou mais anos de 311 para 273. O grupo dos 35 aos 54 anos continua a ser o maior: 623 em 2021, 531 em 2026 (IEFP).",
-   "Em novembro de 2026, 510 dos inscritos tinham o secundário e 184 tinham curso superior (15,9 %). Em novembro de 2021 eram 527 e 203 (IEFP, 2026 e 2021).",
-   "Ao longo de novembro de 2026 inscreveram-se 202 novos desempregados no concelho e o centro de emprego fez 24 colocações. O motivo de inscrição mais frequente foi o fim de um contrato não permanente (79 pessoas). Foram despedidas 37 (IEFP).",
+   "Em novembro de 2026, 510 dos inscritos tinham o secundário e 184 tinham curso superior (15,9 %). Em novembro de 2021 eram 527 e 203 (IEFP, 2026, p. 23 e 2021, p. 24).",
+   "Ao longo de novembro de 2026 inscreveram-se 202 novos desempregados no concelho e o centro de emprego fez 24 colocações. O motivo de inscrição mais frequente foi o fim de um contrato não permanente (79 pessoas). Foram despedidas 37 (IEFP, p. 30 e 38).",
    "O rendimento bruto declarado por contribuinte foi de 17 869 euros em 2024, acima do país (17 063). Por freguesia: 18 610 no Castelo, 17 653 na Quinta do Conde e 16 041 em Santiago (INE).",
    "As compras com cartão nos terminais do concelho foram de 6 674 euros por residente em 2025, contra 7 502 no país (SIBS, através do INE).",
    "As mulheres ganham em média menos 9 % do que os homens nos empregos do concelho. No país a diferença é de 7,7 % (Quadros de Pessoal, através do INE, 2024).",
    "Em 2025 havia 1 896 beneficiários de subsídio de desemprego no concelho (Segurança Social, através do INE).",
    "Das 7 382 empresas com sede no concelho em 2024, 7 196 eram microempresas e nenhuma era grande. Nesse ano nasceram 1 202 empresas e fecharam 964. Das empresas nascidas em 2022, 52,0 % continuavam ativas dois anos depois, contra 55,9 % no país (INE: empresas, nascimentos, encerramentos e sobrevivência).",
-   "A câmara é o maior empregador com sede no concelho: tinha 1 387 postos de trabalho ocupados em dezembro de 2026, incluindo o pessoal não docente das escolas. Nenhuma empresa com sede no concelho tem 250 ou mais pessoas ao serviço. As maiores são 12 empresas médias, com 50 a 249 (Mapa de Pessoal 2027, INE).",
+   "A câmara é o maior empregador com sede no concelho: tinha 1 387 postos de trabalho ocupados em dezembro de 2026, incluindo o pessoal não docente das escolas. Nenhuma empresa com sede no concelho tem 250 ou mais pessoas ao serviço. As maiores são 12 empresas médias, com 50 a 249 (Mapa de Pessoal 2027, p. 37, INE).",
    "Em 2023, 20,1 % dos residentes estavam em risco de pobreza, isto é, viviam em famílias com rendimento inferior a 60 % do rendimento mediano do concelho. Na mediana dos municípios do país eram 18,6 % (GPEARI, Ministério das Finanças, através do ODSlocal).",
    "Em 2024, 38 empresas do concelho tinham o estatuto PME Líder, atribuído pelo IAPMEI a pequenas e médias empresas com bom desempenho financeiro. Eram 20 em 2022 (IAPMEI, através do ODSlocal).",
    "Em 2024 o IRS liquidado foi de 1 439 euros por habitante, 11,4 % do rendimento bruto declarado. No país foram 1 424 euros e 11,7 % (INE: por habitante e percentagem).",
@@ -2807,13 +2825,13 @@
    "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
-   "Em abril de 2020, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal).",
+   "Em abril de 2020, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal, p. 4).",
    "Em 2021, o INEM registou 6 692 ocorrências pré-hospitalares no concelho, 711 delas de prioridade emergente (INEM, através do INE, os dados mais recentes por concelho)."
   ],
   "mar": [
    "Em 2024 a lota de Sesimbra foi a primeira do continente em quantidade e a segunda em valor, com 33,2 milhões de euros.",
    "A 10 de julho de 2025, a Assembleia Municipal aprovou a suspensão de novos registos de alojamento local na zona urbana consolidada da vila de Sesimbra, por um máximo de um ano ou até entrar em vigor o regulamento municipal do alojamento local (Câmara Municipal de Sesimbra, ata de 16 de julho de 2025).",
-   "Em 2022 o porto de Sesimbra descarregou 26 775 toneladas de pescado, mais 6,7 % do que em 2013. O preço médio subiu de 1,22 para 1,50 euros por quilo (PEDEPES 2035, com dados da DGRM e do INE).",
+   "Em 2022 o porto de Sesimbra descarregou 26 775 toneladas de pescado, mais 6,7 % do que em 2013. O preço médio subiu de 1,22 para 1,50 euros por quilo (PEDEPES 2035, p. 62, com dados da DGRM e do INE).",
    "Em 2025 a taxa de ocupação das camas turísticas foi de 49,7 %, acima do país (48,2 %). O concelho tinha 1 565 camas (INE).",
    "Em outubro de 2026 os alojamentos turísticos receberam 12 388 hóspedes, que somaram 23 924 dormidas (INE: hóspedes e dormidas).",
    "Em 2025 houve 462 dormidas em alojamentos turísticos por cada 100 residentes, contra 719 no país. Há 26 camas turísticas por mil habitantes, contra 44 no país (INE: dormidas e camas).",
@@ -2826,7 +2844,7 @@
   "ambiente": [
    "A água da rede de Sesimbra recebeu pelo quinto ano consecutivo o selo de qualidade exemplar da entidade reguladora, relativo a 2024.",
    "O concelho tem estações de tratamento de águas residuais na Quinta do Conde, em Sesimbra e na Lagoa/Meco, geridas pela SIMARSUL. Na Península de Setúbal, 98,8 % da população estava servida com tratamento em 2022 (SIMARSUL).",
-   "A Arrábida foi classificada Reserva da Biosfera da UNESCO em setembro de 2025, depois da candidatura apresentada em junho de 2024 com o apoio de Palmela, Sesimbra, Setúbal e da AMRS (PEDEPES 2035).",
+   "A Arrábida foi classificada Reserva da Biosfera da UNESCO em setembro de 2025, depois da candidatura apresentada em junho de 2024 com o apoio de Palmela, Sesimbra, Setúbal e da AMRS (PEDEPES 2035, p. 83).",
    "O consumo de eletricidade foi de 2 731 kWh por residente em 2024, cerca de 60 % do valor nacional. Este indicador soma casas, serviços e indústria. Só nas casas, o consumo foi de 1 487 kWh por habitante, acima do país (1 310 kWh) (DGEG, através do INE: total e doméstico).",
    "Em 2025 foram recolhidos seletivamente 268 kg de resíduos por residente, o dobro do país (128 kg). A conta divide pelos residentes tudo o que foi separado no concelho, também por visitantes, segundas residências e comércio (INE).",
    "Em 2024, 100 % da água da torneira do concelho era segura, acima do país (98,9 %) (ERSAR, através do INE).",
@@ -2846,21 +2864,21 @@
    "Em 2024, 4 % das casas do concelho tinham um contentor de biorresíduos alimentares por perto, recolha porta a porta ou compostor. A distância conta até 100 metros nas freguesias urbanas e até 200 nas restantes (ERSAR, indicadores da qualidade do serviço)."
   ],
   "contas": [
-   "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Ficam isentas de derrama durante três anos as empresas que instalem a sede no concelho e as que já cá têm sede, desde que criem e mantenham postos de trabalho nesse período: um nas microempresas, três nas pequenas e seis nas médias empresas (Relatório do Orçamento 2027).",
-   "Até ao fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027).",
+   "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Ficam isentas de derrama durante três anos as empresas que instalem a sede no concelho e as que já cá têm sede, desde que criem e mantenham postos de trabalho nesse período: um nas microempresas, três nas pequenas e seis nas médias empresas (Relatório do Orçamento 2027, p. 3 e 4).",
+   "Até ao fim de novembro de 2026, a câmara tinha cobrado 83,26 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027, p. 2).",
    "Os maiores fornecedores da câmara em 2026 foram a EDP Comercial (6,2 milhões de euros, eletricidade), a Gertal (5,6 milhões, refeições escolares), a Construções Pragosa (2,0 milhões, Estrada das Pedreiras), a Edugep (1,9 milhões, atividades nas escolas) e a Tempo Analógico (1,4 milhões, Loja do Cidadão) (Portal BASE).",
    "Em 2025, a câmara comunicou 2,1 milhões de euros em subvenções a 40 entidades. Os Bombeiros Voluntários de Sesimbra receberam 556 mil euros, a Cercizimbra 214 mil, os Serviços Sociais dos trabalhadores da câmara 201 mil e a Liga dos Amigos da Lagoa de Albufeira 135 mil (lista de subvenções 2025).",
    "Em 2025, as receitas da câmara (sem empréstimos) foram de 1 275 euros por habitante, perto do país (1 255) e acima da Península (920) (DGAL, através do INE).",
-   "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei permite usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027).",
+   "No fim de novembro de 2026, a dívida da câmara que conta para o limite legal era de 17,0 milhões de euros. O limite é de 101,1 milhões, uma vez e meia a média das receitas dos três anos anteriores, o que deixa uma margem de 84,1 milhões. Em 2026, a lei permite usar 40 % dessa margem num ano, cerca de 33,6 milhões, e descontado o empréstimo da Estrada das Pedreiras ficavam 32,3 milhões. O relatório desconta 1,3 milhões deste empréstimo, menos do que o valor contratado, sem explicar a diferença. As dívidas de curto prazo a terceiros, sem contar empréstimos, desceram 7,6 milhões face ao fim de 2025, para 2,3 milhões (Relatório do Orçamento 2027, p. 31 a 33).",
    "O orçamento de 2027 prevê cerca de 3 milhões de euros para 118 novas casas e para a reabilitação de bairros com renda apoiada e acessível (Lusa). No plano de investimentos, a linha da Estratégia Local de Habitação tem 82 mil euros para 2027 (página dos investimentos). A notícia não diz que rubricas somam os 3 milhões.",
    "A requalificação de escolas, o novo Centro Operacional de Proteção Civil, em Sampaio, e um edifício central para os serviços municipais estão estimados, em conjunto, em mais de 20 milhões de euros (Lusa).",
    "A Assembleia Municipal aprovou o orçamento de 2027 a 18 de dezembro de 2026, com 8 votos a favor, 10 abstenções e 6 contra (Câmara Municipal de Sesimbra).",
-   "No fim de 2025, o rácio da dívida total da câmara era de 24 %. É o indicador que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras (Conselho das Finanças Públicas, a partir de dados da DGAL)."
+   "No fim de 2025, o rácio da dívida total da câmara era de 24 %. É o indicador que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras (Conselho das Finanças Públicas, a partir de dados da DGAL, p. 5)."
   ],
   "investimentos": [
-   "A Estratégia Local de Habitação prevê comprar 47 casas em Santiago (10,2 milhões de euros) e 72 na Quinta do Conde (15,5 milhões). Os dois valores estão sem financiamento definido (PPI 2027–2031).",
-   "A Casa do Povo, a demolição das instalações do antigo Ciclo e os arranjos exteriores do novo Tribunal têm cerca de 1 milhão cada, na mesma situação (PPI 2027–2031).",
-   "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031).",
+   "A Estratégia Local de Habitação prevê comprar 47 casas em Santiago (10,2 milhões de euros) e 72 na Quinta do Conde (15,5 milhões). Os dois valores estão sem financiamento definido (PPI 2027–2031, p. 11).",
+   "A Casa do Povo, a demolição das instalações do antigo Ciclo e os arranjos exteriores do novo Tribunal têm cerca de 1 milhão cada, na mesma situação (PPI 2027–2031, p. 12 e 33).",
+   "Para a requalificação de bairros de habitação municipal (Zambujal, Boa Água, Rua Leão de Oliveira, Fonte de Sesimbra e Rua General Humberto Delgado) estão previstos cerca de 3,7 milhões de euros, quase todos sem financiamento definido (PPI 2027–2031, p. 10 e 11).",
    "A câmara tem 11 projetos financiados pelo Plano de Recuperação e Resiliência, no valor de 29,4 milhões de euros. A 30 de dezembro de 2026 tinha recebido 24,5 milhões, 83,2 % do total (Recuperar Portugal, através do portal Mais Transparência)."
   ],
   "cultura": [
