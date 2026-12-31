@@ -54,7 +54,7 @@ O Prumo (observatorio.henriquelonga.pt) é uma plataforma que reúne, organiza e
 - Os anos anteriores vão buscar-se ao INE, que mantém as séries (pedido com `Dim1=S7A<ano>`, um ano de cada vez). Não se calculam nem se estimam anos em falta.
 - Quando o indicador muda de série ou de método (por exemplo, NUTS 2013 para NUTS 2024), não se juntam as duas séries no mesmo gráfico sem nota.
 - O título descreve a forma da série (subiu, desceu, oscilou), com números, sem adjetivos.
-- Nos gráficos de linhas, o eixo vertical começa perto do valor mais baixo, calculado sozinho a partir dos traços (`ticks`). Quando não começa em 0, aparece o corte (//) entre a base e o primeiro valor. Para obrigar a começar em 0, usar `zero:1`. Barras e colunas começam sempre em 0.
+- Nos gráficos de linhas, o eixo vertical começa perto do valor mais baixo e os traços ficam mais próximos (quatro a seis valores), tudo calculado sozinho a partir de `ymax` e `ticks`. Quando não começa em 0, aparece o corte (//) num troço curto do eixo, entre a base e o primeiro valor. Para obrigar a começar em 0, usar `zero:1`. Barras e colunas começam sempre em 0.
 - O `historico.json` guarda uma cópia completa dos dados de cada gráfico sempre que mudam (`snap`), para o ano anterior não se perder quando sai um ano novo.
 
 ## Antes de publicar
