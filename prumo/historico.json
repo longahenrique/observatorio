@@ -729,33 +729,6 @@
    "k": "",
    "tipo": "texto",
    "t": "Texto novo ou revisto na página Habitação",
-   "u": "O crédito à habitação por residente era de 6 966 euros em 2025, cerca de três quartos da média nacional (9 417) (Banco de Portugal, através do INE).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "Nos 12 meses até junho de 2026 foram assinados 501 novos contratos de arrendamento no concelho: 201 na Quinta do Conde, 195 no Castelo e 105 em Santiago (INE).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "Em 2025 foram licenciados 143 edifícios no concelho, todos de construção nova. Foram concluídos 50 edifícios, com 69 fogos novos, dos quais 45 T3 (INE: licenciados, edifícios concluídos e fogos).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
    "u": "Havia 51 acessos à internet de banda larga fixa por cada 100 habitantes em 2025, acima do país (42) e da Península (44) (INE).",
    "pag": "Habitação",
    "pid": "habitacao"
@@ -2474,6 +2447,30 @@
    "t": "O Grupo Desportivo de Sesimbra e o Grupo Desportivo de Alfarim receberam 54,7 % dos apoios da câmara ao desporto em 2025",
    "u": "Subvenções comunicadas pela câmara municipal em 2025 a associações desportivas do concelho, em milhares de euros",
    "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "envser",
+   "tipo": "revisto",
+   "t": "O índice de envelhecimento do concelho subiu todos os anos desde 2022",
+   "u": "Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025",
+   "pag": "População"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ganhoser",
+   "tipo": "revisto",
+   "t": "O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país",
+   "u": "Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024",
+   "pag": "Rendimento e trabalho"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "natser",
+   "tipo": "revisto",
+   "t": "A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos",
+   "u": "Nados-vivos por mil residentes, de 2021 a 2025",
+   "pag": "População"
   }
  ],
  "assin": {
@@ -2690,16 +2687,16 @@
   "banho": "[\"Cinco das seis águas balneares são excelentes\", \"Águas balneares por classe de qualidade, número de águas balneares, 2025\", null]",
   "receita": "[\"Os impostos são a maior fonte de receita da câmara\", \"Receita prevista no orçamento de 2027, em milhões de euros\", \"Dos 40,1 milhões de impostos, 19,3 vêm do IMT, 17,3 do IMI, 2,5 do IUC e 1 da derrama.\"]",
   "despesa": "[\"Pessoal e aquisição de bens e serviços representam três quartos da despesa\", \"Despesa prevista no orçamento de 2027, em milhões de euros\", \"Em 2026, o investimento previsto era de 35,2 milhões. Em dezembro de 2026, a câmara tinha 1 387 postos de trabalho ocupados.\"]",
-  "envser": "[\"O índice de envelhecimento do concelho subiu todos os anos desde 2022\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025\", \"A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
+  "envser": "[\"O índice de envelhecimento do concelho subiu todos os anos desde 2022\", \"Pessoas com 65 ou mais anos por cada 100 crianças até aos 14 anos, de 2021 a 2025\", \"\"]",
   "rendser": "[\"O rendimento mediano declarado no concelho subiu todos os anos desde 2018 e passou o da Península de Setúbal em 2022\", \"Mediana do rendimento anual por contribuinte, depois do IRS, em euros, de 2018 a 2024\", \"Valores nominais, sem descontar a inflação.\"]",
-  "ganhoser": "[\"O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país\", \"Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024\", \"Valores nominais, sem descontar a inflação. A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
+  "ganhoser": "[\"O ganho médio no concelho subiu todos os anos desde 2021 e continua abaixo da Península de Setúbal e do país\", \"Ganho médio mensal por conta de outrem, em euros, de 2021 a 2024\", \"Valores nominais, sem descontar a inflação.\"]",
   "cultser": "[\"A despesa da câmara em cultura por habitante subiu todos os anos desde 2021 e passou a do país em 2024\", \"Despesa das câmaras municipais em cultura por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. A cultura inclui património, bibliotecas, espetáculos e festas.\"]",
   "despser": "[\"A despesa da câmara em desporto por habitante subiu até 2023 e desceu nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Despesa das câmaras municipais em desporto por habitante, em euros, de 2021 a 2025\", \"Valores nominais, sem descontar a inflação. O desporto inclui equipamentos e atividades.\"]",
   "cultdom": "[\"Património e bibliotecas somam dois terços da despesa da câmara em cultura\", \"Despesa da câmara em cultura por domínio, em milhares de euros, 2025\", \"Inclui despesas correntes e de investimento. O património inclui 817 mil euros para o museu. Não houve despesa em arquitetura nem em artesanato.\"]",
   "presser": "[\"A pré-escolarização no concelho subiu 12 pontos desde 2021/2022 e passou a da Península de Setúbal, ficando abaixo do país\", \"Taxa bruta de pré-escolarização, em percentagem, de 2020/2021 a 2024/2025\", \"Crianças inscritas no pré-escolar em relação às crianças dos 3 aos 5 anos residentes.\"]",
   "escser": "[\"A taxa bruta de escolarização no secundário desceu até 2022/2023 e ficou perto de 83 % nos dois anos seguintes, abaixo da Península de Setúbal e do país\", \"Taxa bruta de escolarização no ensino secundário, em percentagem, de 2020/2021 a 2024/2025\", \"Alunos matriculados no secundário nas escolas do concelho em relação aos residentes dos 15 aos 17 anos. Os jovens do concelho que estudam noutros concelhos não entram na conta, e os de fora que estudam no concelho entram.\"]",
   "transser": "[\"A taxa de transição e conclusão no secundário ficou entre 86 % e 89 % desde 2020/2021, abaixo do país\", \"Alunos do secundário que transitaram ou concluíram, em percentagem, de 2020/2021 a 2024/2025\", null]",
-  "natser": "[\"A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos\", \"Nados-vivos por mil residentes, de 2021 a 2025\", \"A Península de Setúbal só passou a ser uma região estatística à parte com a nova divisão do país para fins estatísticos, de 2024, e o INE publica esta série com essa divisão a partir de 2021.\"]",
+  "natser": "[\"A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos\", \"Nados-vivos por mil residentes, de 2021 a 2025\", \"\"]",
   "dep": "[\"Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país\", \"Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025\", \"Somados, são 52,6 no concelho e 55,5 no país.\"]",
   "farm": "[\"Há metade dos farmacêuticos por mil habitantes do que no país\", \"Farmacêuticos por mil habitantes, 2025\", \"O concelho tem 8 farmácias.\"]",
   "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola, por isso é diferente dos Censos 2021, que contam pessoas. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa. O inquérito à mobilidade feito em 2024 para o plano metropolitano de mobilidade só publica resultados para o conjunto da AML.\"]",
