@@ -728,42 +728,6 @@
    "em": "2026-12-31",
    "k": "",
    "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "As casas novas concluídas em 2025 tinham em média 5 divisões, com 16,8 m² cada, contra 19,5 m² no país (INE: divisões e área).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Habitação",
-   "u": "No 3.º trimestre de 2026, a ANACOM estimava que as redes de fibra ótica cobriam todas as casas e estabelecimentos do concelho, contra 96,2 % no país. Havia 29 867 acessos de internet de alta velocidade, 90 % em fibra (ANACOM, dados abertos).",
-   "pag": "Habitação",
-   "pid": "habitacao"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "A nova unidade de saúde de Sesimbra custou 3,6 milhões de euros, dos quais 1,9 milhões pagos pela câmara. O resto veio do Ministério da Saúde e de fundos europeus (Assembleia Municipal).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
-   "t": "Texto novo ou revisto na página Saúde",
-   "u": "Em 2025 trabalhavam no concelho 367 enfermeiras e enfermeiros (Ordem dos Enfermeiros, através do INE).",
-   "pag": "Saúde",
-   "pid": "saude"
-  },
-  {
-   "em": "2026-12-31",
-   "k": "",
-   "tipo": "texto",
    "t": "Texto novo ou revisto na página Saúde",
    "u": "Em 2025 havia 53 médicos dentistas a residir no concelho (Ordem dos Médicos Dentistas, através do INE).",
    "pag": "Saúde",
@@ -2471,6 +2435,41 @@
    "u": "Em 2024, o consumo de eletricidade foi de 4 283,3 kWh por consumidor, contra 7 498,1 kWh no país. O valor inclui casas, empresas e serviços públicos (INE).",
    "pag": "Ambiente",
    "pid": "ambiente"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "mfamc",
+   "tipo": "revisto",
+   "t": "Na Quinta do Conde, 16,1 % dos utentes não têm médico de família, contra 3,4 % no Castelo e 4,8 % em Santiago",
+   "u": "Utentes inscritos nos centros de saúde sem médico de família, por freguesia do centro de saúde de inscrição, em percentagem, novembro de 2026",
+   "pag": "Saúde"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2024, as quatro maiores empresas do concelho geraram 11,5 % do valor acrescentado bruto de todas as empresas com atividade em Sesimbra e tinham 3,19 % do pessoal ao serviço (INE: valor acrescentado e pessoal).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "O comércio a retalho tinha 585 estabelecimentos no concelho em 2024, com 1 852 pessoas ao serviço e 273,9 milhões de euros de volume de negócios. É 26,4 % do volume de negócios de todos os estabelecimentos do concelho, contra 13,1 % no país (INE: estabelecimentos, pessoal e volume de negócios).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Rendimento e trabalho",
+   "u": "Em 2025 foram constituídas 209 pessoas coletivas com sede no concelho, entre empresas, associações e outras entidades, e dissolvidas 63. De janeiro a novembro de 2026 foram 218 e 68 (DGPJ, através do INE: constituições e dissoluções).",
+   "pag": "Rendimento e trabalho",
+   "pid": "rendimento"
   }
  ],
  "assin": {
@@ -2717,7 +2716,7 @@
   "vz_perdasr": "[\"Sesimbra ocupa uma posição intermédia na Península em perdas reais de água na rede\", \"Perdas reais de água na rede de distribuição, litros por ramal e por dia, 2024\", \"A ERSAR classifica o valor de Sesimbra como insatisfatório. A água que entra na rede e não é faturada, que junta as perdas e os consumos que não se cobram, foi de 37,3 %. A água distribuída cumpriu todos os controlos de qualidade: o indicador «água segura» foi de 100 %.\"]",
   "vz_biorres": "[\"Sesimbra e Alcochete são os concelhos da Península com menos casas com recolha de biorresíduos por perto\", \"Alojamentos com contentor de biorresíduos alimentares a menos de 100 ou 200 metros, recolha porta a porta ou compostor, em percentagem, 2024\", \"A distância é de 100 metros nas freguesias urbanas e de 200 nas restantes. Em Sesimbra, as tarifas de resíduos pagaram 46 % dos gastos do serviço, e a ERSAR classifica esta cobertura como insatisfatória.\"]",
   "vz_esgotos": "[\"Sesimbra é o concelho da Península com menos casas ligadas à rede de esgotos\", \"Alojamentos com rede pública de esgotos disponível e contrato de serviço, em percentagem, 2024\", \"Em Sesimbra, 11,3 % das casas não estão ligadas à rede pública de esgotos, e a ERSAR classifica o valor como insatisfatório. Contando também as soluções individuais, como fossas, o serviço chega a 96 % das casas. Alcochete não reportou valor.\"]",
-  "mfamc": "[\"Na Quinta do Conde, 16,1 % dos utentes não têm médico de família, contra 3,4 % no Castelo e 4,8 % em Santiago\", \"Utentes inscritos nos centros de saúde sem médico de família, por freguesia do centro de saúde de inscrição, em percentagem, novembro de 2026\", \"São 6 056 utentes sem médico de família no concelho, 5 054 deles na Quinta do Conde. Conta a freguesia do centro de saúde onde o utente está inscrito, e não a freguesia onde mora. A ULS da Arrábida, que também serve Setúbal e Palmela, publica outra série, com a evolução no gráfico seguinte.\"]",
+  "mfamc": "[\"Na Quinta do Conde, 16,1 % dos utentes não têm médico de família, contra 3,4 % no Castelo e 4,8 % em Santiago\", \"Utentes inscritos nos centros de saúde sem médico de família, por freguesia do centro de saúde de inscrição, em percentagem, novembro de 2026\", \"São 6 056 utentes sem médico de família no concelho, 5 054 deles na Quinta do Conde. Conta a freguesia do centro de saúde onde o utente está inscrito, e não a freguesia onde mora.\"]",
   "vz_mfam": "[\"Sesimbra é o 2.º concelho da Península com menos utentes sem médico de família\", \"Utentes inscritos nos centros de saúde sem médico de família, por concelho do centro de saúde de inscrição, em percentagem, novembro de 2026\", null]",
   "vz_divida": "[\"Sesimbra, Alcochete e Palmela têm o 3.º valor mais baixo da Península em rácio da dívida da câmara\", \"Rácio da dívida total das câmaras da Península de Setúbal, em percentagem, fim de 2025\", \"É o rácio que o Conselho das Finanças Públicas usa para acompanhar o limite legal da dívida das câmaras.\"]",
   "vz_ciclo": "[\"Sesimbra é o concelho da Península com menos quilómetros de ciclovias registados\", \"Ciclovias e vias cicláveis registadas no OpenStreetMap, em quilómetros, dezembro de 2026\", \"Não é uma fonte oficial e pode estar incompleto. O valor de Sesimbra é aproximado.\"]",
@@ -2831,7 +2830,10 @@
    "Em 2025 havia 743 beneficiários da prestação social para a inclusão, destinada a pessoas com deficiência, e 4 695 beneficiários do abono de família (Segurança Social, através do INE: prestação e abono).",
    "Os pais gozaram 36 dias de licença parental inicial por cada 100 dias gozados pelas mães, como no país (Segurança Social, através do INE, 2025).",
    "Há 270 pensionistas da Segurança Social por mil pessoas em idade ativa, contra 310 no país (Segurança Social, através do INE, 2024).",
-   "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025). Os balcões de bancos e caixas de crédito eram 2,4 por 10 mil habitantes, contra 1,7 na Península de Setúbal e 2,9 no país (INE, 2025)."
+   "Há 8,2 caixas Multibanco por 10 mil habitantes, contra 10,8 no país (SIBS, através do INE, 2025). Os balcões de bancos e caixas de crédito eram 2,4 por 10 mil habitantes, contra 1,7 na Península de Setúbal e 2,9 no país (INE, 2025).",
+   "Em 2024, as quatro maiores empresas do concelho geraram 11,5 % do valor acrescentado bruto de todas as empresas com atividade em Sesimbra e tinham 3,19 % do pessoal ao serviço (INE: valor acrescentado e pessoal).",
+   "O comércio a retalho tinha 585 estabelecimentos no concelho em 2024, com 1 852 pessoas ao serviço e 273,9 milhões de euros de volume de negócios. É 26,4 % do volume de negócios de todos os estabelecimentos do concelho, contra 13,1 % no país (INE: estabelecimentos, pessoal e volume de negócios).",
+   "Em 2025 foram constituídas 209 pessoas coletivas com sede no concelho, entre empresas, associações e outras entidades, e dissolvidas 63. De janeiro a novembro de 2026 foram 218 e 68 (DGPJ, através do INE: constituições e dissoluções)."
   ],
   "seguranca": [
    "Os crimes registados no concelho em 2025 foram 7,4 % dos da Península de Setúbal (INE).",
