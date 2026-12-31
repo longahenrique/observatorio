@@ -529,6 +529,34 @@
     "p": "2026",
     "v": 35.69
    }
+  ],
+  "bus": [
+   {
+    "em": "2026-12-31",
+    "p": "janeiro de 2027",
+    "v": 849
+   }
+  ],
+  "duplacert": [
+   {
+    "em": "2026-12-31",
+    "p": null,
+    "v": 27.3
+   }
+  ],
+  "museus": [
+   {
+    "em": "2026-12-31",
+    "p": "2025",
+    "v": 3.1
+   }
+  ],
+  "bombeiros": [
+   {
+    "em": "2026-12-31",
+    "p": "2023",
+    "v": 14.3
+   }
   ]
  },
  "eventos": [
@@ -1582,6 +1610,72 @@
    "t": "Sesimbra é o 3.º concelho da Península com a fatura da água mais alta",
    "u": "Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026",
    "pag": "Comparar na Península"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "idosos",
+   "tipo": "novo",
+   "t": "Há menos lugares em lares, centros de dia e apoio domiciliário por cada 100 idosos do que no país",
+   "u": "Lugares por cada 100 pessoas com 65 ou mais anos, 2025",
+   "pag": "População"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "bus",
+   "tipo": "novo",
+   "t": "Ao fim de semana passam no concelho pouco mais de um terço dos autocarros de um dia útil",
+   "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027",
+   "pag": "Mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "duplacert",
+   "tipo": "novo",
+   "t": "Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país",
+   "u": "Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025",
+   "pag": "Educação"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "museus",
+   "tipo": "novo",
+   "t": "Há quase o dobro das visitas a museus por residente do que no país",
+   "u": "Visitas a museus por residente, 2025",
+   "pag": "Cultura e desporto"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "bombeiros",
+   "tipo": "novo",
+   "t": "Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país",
+   "u": "Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023",
+   "pag": "Segurança"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "imob",
+   "tipo": "revisto",
+   "t": "Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa",
+   "u": "Deslocações por dia dos residentes, por modo principal, em percentagem, 2017",
+   "pag": "Mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "A Carris Metropolitana tem 50 linhas que passam no concelho e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Mobilidade",
+   "u": "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho, o valor mais baixo da Península de Setúbal. Almada tem 41 km, Montijo 22,5 km, Setúbal 22,2 km e Palmela 20,5 km. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026).",
+   "pag": "Mobilidade",
+   "pid": "mobilidade"
   }
  ],
  "assin": {
@@ -1684,7 +1778,12 @@
   "natura": "[[[\"Sesimbra\", 50.6], [\"Península de Setúbal\", 23.2], [\"Portugal\", 21.6]], null, null]",
   "hosp": "[[[\"Urgência, Sesimbra\", 17.9], [\"Urgência, Península\", 12.4], [\"Urgência, país\", 12.7], [\"Maternidade, Sesimbra\", 17.9], [\"Maternidade, Península\", 12.5], [\"Maternidade, país\", 14.4]], null, null]",
   "agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Média do continente\", 34.65], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5]], null, null]",
-  "vz_agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5], [\"Média do continente\", 34.65]], null, null]"
+  "vz_agua": "[[[\"Barreiro\", 46.15], [\"Moita\", 36.63], [\"Sesimbra\", 35.69], [\"Seixal\", 34.04], [\"Almada\", 32.75], [\"Setúbal\", 31.47], [\"Alcochete\", 27.85], [\"Palmela\", 26.5], [\"Média do continente\", 34.65]], null, null]",
+  "idosos": "[[[\"Lares, Sesimbra\", 7.5], [\"Lares, país\", 8.4], [\"Centros de dia, Sesimbra\", 3], [\"Centros de dia, país\", 4.8], [\"Apoio domiciliário, Sesimbra\", 1.8], [\"Apoio domiciliário, país\", 4.7]], null, null]",
+  "bus": "[[[\"Dia útil\", 849], [\"Sábado\", 308], [\"Domingo\", 291]], null, null]",
+  "duplacert": "[[[\"Sesimbra\", 27.3], [\"Península de Setúbal\", 35.3], [\"Portugal\", 39.4]], null, null]",
+  "museus": "[[[\"Sesimbra\", 3.1], [\"Península de Setúbal\", 0.4], [\"Portugal\", 1.6]], null, null]",
+  "bombeiros": "[[[\"Sesimbra\", 14.3], [\"Península de Setúbal\", 7.2], [\"Portugal\", 6.7]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1782,11 +1881,16 @@
   "natser": "[\"A natalidade no concelho ficou entre 7,4 e 9 por mil desde 2021, acima do país em quatro dos cinco anos\", \"Nados-vivos por mil residentes, de 2021 a 2025\", \"Com a divisão territorial de 2024, o INE publica esta série a partir de 2021.\"]",
   "dep": "[\"Há mais jovens e menos idosos por cada 100 pessoas em idade ativa do que no país\", \"Pessoas com menos de 15 anos e com 65 ou mais anos por cada 100 pessoas dos 15 aos 64 anos, 2025\", \"Somados, são 52,6 no concelho e 55,5 no país.\"]",
   "farm": "[\"Há metade dos farmacêuticos por mil habitantes do que no país\", \"Farmacêuticos por mil habitantes, 2025\", \"O concelho tem 8 farmácias.\"]",
-  "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa.\"]",
+  "imob": "[\"Sete em cada dez deslocações diárias dos residentes no concelho são de automóvel, contra seis na Área Metropolitana de Lisboa\", \"Deslocações por dia dos residentes, por modo principal, em percentagem, 2017\", \"Conta todas as deslocações, não só as de ida para o trabalho ou a escola, por isso é diferente dos Censos 2021, que contam pessoas. A bicicleta foi 0,4 % das deslocações em Sesimbra. AML é a Área Metropolitana de Lisboa. O inquérito à mobilidade feito em 2024 para o plano metropolitano de mobilidade só publica resultados para o conjunto da AML.\"]",
   "natura": "[\"Metade do território do concelho está na Rede Natura 2000, mais do dobro da Península de Setúbal e do país\", \"Superfície na Rede Natura 2000, em percentagem do território, 2025\", \"São 9 913 hectares no concelho.\"]",
   "hosp": "[\"Metade dos residentes vive a mais de 18 minutos de carro de um hospital com urgência, contra 13 minutos no país\", \"Tempo de viagem de automóvel até ao hospital mais próximo com urgência e com maternidade, mediana em minutos, 2022\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. Um quarto dos residentes do concelho demora mais de 29,5 minutos até uma urgência.\"]",
   "agua": "[\"A fatura da água em Sesimbra fica acima da média do continente e é a terceira mais alta da Península de Setúbal\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
-  "vz_agua": "[\"Sesimbra é o 3.º concelho da Península com a fatura da água mais alta\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]"
+  "vz_agua": "[\"Sesimbra é o 3.º concelho da Península com a fatura da água mais alta\", \"Encargo mensal com água, saneamento e resíduos para um consumo de 10 m³, com IVA e taxas, em euros, 2026\", \"Em Sesimbra, o saneamento custa 18,24 €, o valor mais alto da Península de Setúbal. A água custa 10,70 € e os resíduos 6,75 €. O Montijo não tem valor completo para 2026.\"]",
+  "idosos": "[\"Há menos lugares em lares, centros de dia e apoio domiciliário por cada 100 idosos do que no país\", \"Lugares por cada 100 pessoas com 65 ou mais anos, 2025\", \"Os lares são as estruturas residenciais para pessoas idosas. Em 2024, os lares do concelho estavam 89,7 % ocupados, contra 92,9 % no país. Em 2025 a Carta Social não recolheu a ocupação.\"]",
+  "bus": "[\"Ao fim de semana passam no concelho pouco mais de um terço dos autocarros de um dia útil\", \"Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027\", \"Contas feitas a partir dos horários publicados. Num dia útil, 613 viagens param na Quinta do Conde e 440 em Castelo e Santiago. Uma viagem que pare nas duas zonas conta nas duas. A primeira viagem do dia passa às 5h05 e a última por volta das 2h45 da manhã seguinte.\"]",
+  "duplacert": "[\"Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país\", \"Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025\", \"Os cursos de dupla certificação dão o diploma do secundário e uma qualificação profissional. Desde 2020/2021, o valor do concelho ficou entre 24,7 % e 27,3 %.\"]",
+  "museus": "[\"Há quase o dobro das visitas a museus por residente do que no país\", \"Visitas a museus por residente, 2025\", \"O concelho tem um museu, que recebeu 184 752 visitantes em 2025.\"]",
+  "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]"
  },
  "outros": {
   "populacao": [
@@ -1841,7 +1945,6 @@
    "Mais de 300 trabalhadores não docentes passaram para o município com a transferência de competências na educação (Relatório do Orçamento 2027).",
    "O plano de investimentos prevê obras em sete escolas, no valor de 49 milhões de euros até 2031, e 1 milhão, sem financiamento definido, para a nova Escola Básica de Sampaio. Os projetos e os contratos já publicados estão na página dos Investimentos (PPI 2027–2031).",
    "No secundário, 86,9 % dos alunos transitaram ou concluíram em 2024/2025, contra 91,2 % no país. Desde 2020/2021, o valor do concelho ficou entre 85,9 % e 88,4 % (DGEEC, através do INE).",
-   "Em 2024/2025, 27,3 % dos alunos do secundário estavam em cursos de dupla certificação, que dão o diploma do secundário e uma qualificação profissional. Na Península de Setúbal eram 35,3 % e no país 39,4 % (DGEEC, através do INE).",
    "Nas escolas do concelho havia 1,3 alunos por computador em 2024/2025, como na Península de Setúbal (DGEEC, através do INE).",
    "Em 2024/2025, os 35 estabelecimentos de ensino do concelho tinham 733 docentes e 447 trabalhadores não docentes (DGEEC, através do INE: docentes e não docentes).",
    "Em 2022/2023, as creches do concelho estavam 86 % ocupadas e as salas de pré-escolar da rede privada 98 % (Carta Educativa 2025–2035).",
@@ -1857,11 +1960,12 @@
    "Desde abril de 2025 há autocarros noturnos entre o Fogueteiro, a Quinta do Conde e Sesimbra (Carris Metropolitana).",
    "Em 2025 registaram-se 12,5 veículos novos por mil residentes, contra 20,6 no país (INE).",
    "O concelho tinha 35 pontos de carregamento de carros elétricos em dezembro de 2025 (INE).",
-   "A Carris Metropolitana tem 50 linhas que passam no concelho, 22 delas só dentro do concelho, e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
+   "A Carris Metropolitana tem 50 linhas que passam no concelho e 529 paragens (Carris Metropolitana, dados abertos, dezembro de 2026).",
    "Em 2017, 49,9 % das deslocações feitas dentro da Quinta do Conde eram a pé (INE, Inquérito à Mobilidade, citado no Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
    "A única pista ciclável da Quinta do Conde tem cerca de 330 metros, parte de um eixo de cerca de um quilómetro entre Sesimbra, Setúbal e Palmela. Os cerca de 2,5 quilómetros de ciclovias anunciados em 2010 já não estão marcados (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
    "Os oito parques de estacionamento gratuitos da Quinta do Conde têm 415 lugares. Não há estacionamento pago na freguesia (Plano de Mobilidade Urbana Sustentável da Quinta do Conde).",
-   "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE)."
+   "Em 2024 consumiram-se 0,374 toneladas equivalentes de petróleo de combustível automóvel por residente, contra 0,529 no país (DGEG, através do INE).",
+   "No OpenStreetMap, um mapa colaborativo feito por voluntários, estão registados cerca de 3 km de ciclovias e vias cicláveis no concelho, o valor mais baixo da Península de Setúbal. Almada tem 41 km, Montijo 22,5 km, Setúbal 22,2 km e Palmela 20,5 km. Não é uma fonte oficial e pode estar incompleto (OpenStreetMap, consultado a 31/12/2026)."
   ],
   "rendimento": [
    "Em Santiago, o rendimento mediano por contribuinte é o mais baixo das três freguesias e o preço das casas é o mais alto (INE, 2024, e INE, 2026).",
@@ -1893,8 +1997,7 @@
    "O concelho tinha um corpo de bombeiros, com 79 bombeiros, em 2025 (INE: corpos e bombeiros).",
    "Em 2025, 42 dos acidentes com vítimas foram em estradas nacionais e 97 nas restantes vias. Não houve acidentes com vítimas em autoestrada (ANSR, através do INE).",
    "Em 2025 registaram-se 94 crimes de condução sem habilitação legal, 1,6 por mil habitantes, contra 1,3 no país. Os roubos por esticão e na via pública foram 23, ou 0,4 por mil habitantes, contra 0,6 no país (DGPJ, através do INE: número e taxa).",
-   "Em 2022, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal).",
-   "Metade dos residentes está a mais de 14,3 minutos de carro do quartel de bombeiros mais próximo, contra 6,7 no país (INE, Carta de equipamentos, 2023)."
+   "Em 2022, o Governo homologou um protocolo com a câmara para construir um novo posto territorial da GNR na Quinta do Conde, sem prazo nem valor definidos nessa altura (Governo). Em julho de 2025, a câmara dizia estar disponível para colaborar na obra (boletim municipal)."
   ],
   "mar": [
    "Em 2024 a lota de Sesimbra foi a primeira do continente em quantidade e a segunda em valor, com 33,2 milhões de euros.",
@@ -1946,7 +2049,6 @@
   "cultura": [
    "Em 2025, a cultura e o desporto pesaram 8,4 % da despesa da câmara, contra 5,4 % em 2021. No país foram 9,5 % (INE).",
    "Da despesa em cultura de 2025, 2,1 milhões de euros foram investimento e 3,6 milhões despesa corrente (INE).",
-   "O museu do concelho recebeu 184 752 visitantes em 2025, 3,1 por residente, contra 1,6 no país e 0,4 na Península de Setúbal (INE: visitantes e por residente).",
    "Em 2025 houve 174 sessões de espetáculos ao vivo, com 45 031 espetadores, 0,8 por residente, contra 1,7 no país. O bilhete custou em média 7,1 euros, contra 25,9 no país (INE: sessões, espetadores e bilhetes).",
    "O concelho tem 2 recintos de espetáculos, com 457 lugares sentados (INE, 2025).",
    "As 3 galerias e espaços de exposições temporárias do concelho acolheram 104 exposições em 2025 (INE).",
@@ -6667,6 +6769,250 @@
      [
       "Média do continente",
       34.65
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "idosos": [
+   {
+    "em": "2026-12-31",
+    "a": "2025",
+    "u": "Lugares por cada 100 pessoas com 65 ou mais anos, 2025",
+    "d": [
+     [
+      "Lares, Sesimbra",
+      7.5
+     ],
+     [
+      "Lares, país",
+      8.4
+     ],
+     [
+      "Centros de dia, Sesimbra",
+      3
+     ],
+     [
+      "Centros de dia, país",
+      4.8
+     ],
+     [
+      "Apoio domiciliário, Sesimbra",
+      1.8
+     ],
+     [
+      "Apoio domiciliário, país",
+      4.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "2025",
+    "u": "Lugares por cada 100 pessoas com 65 ou mais anos, 2025",
+    "d": [
+     [
+      "Lares, Sesimbra",
+      7.5
+     ],
+     [
+      "Lares, país",
+      8.4
+     ],
+     [
+      "Centros de dia, Sesimbra",
+      3
+     ],
+     [
+      "Centros de dia, país",
+      4.8
+     ],
+     [
+      "Apoio domiciliário, Sesimbra",
+      1.8
+     ],
+     [
+      "Apoio domiciliário, país",
+      4.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "bus": [
+   {
+    "em": "2026-12-31",
+    "a": "horários de 13, 2 e 3 de janeiro de 2027",
+    "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027",
+    "d": [
+     [
+      "Dia útil",
+      849
+     ],
+     [
+      "Sábado",
+      308
+     ],
+     [
+      "Domingo",
+      291
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "horários de 13, 2 e 3 de janeiro de 2027",
+    "u": "Viagens de autocarro com pelo menos uma paragem no concelho, por dia, janeiro de 2027",
+    "d": [
+     [
+      "Dia útil",
+      849
+     ],
+     [
+      "Sábado",
+      308
+     ],
+     [
+      "Domingo",
+      291
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "duplacert": [
+   {
+    "em": "2026-12-31",
+    "a": "29/06/2026",
+    "u": "Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025",
+    "d": [
+     [
+      "Sesimbra",
+      27.3
+     ],
+     [
+      "Península de Setúbal",
+      35.3
+     ],
+     [
+      "Portugal",
+      39.4
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "29/06/2026",
+    "u": "Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025",
+    "d": [
+     [
+      "Sesimbra",
+      27.3
+     ],
+     [
+      "Península de Setúbal",
+      35.3
+     ],
+     [
+      "Portugal",
+      39.4
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "museus": [
+   {
+    "em": "2026-12-31",
+    "a": "30/09/2026",
+    "u": "Visitas a museus por residente, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      3.1
+     ],
+     [
+      "Península de Setúbal",
+      0.4
+     ],
+     [
+      "Portugal",
+      1.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "30/09/2026",
+    "u": "Visitas a museus por residente, 2025",
+    "d": [
+     [
+      "Sesimbra",
+      3.1
+     ],
+     [
+      "Península de Setúbal",
+      0.4
+     ],
+     [
+      "Portugal",
+      1.6
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "bombeiros": [
+   {
+    "em": "2026-12-31",
+    "a": "20/06/2025",
+    "u": "Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023",
+    "d": [
+     [
+      "Sesimbra",
+      14.3
+     ],
+     [
+      "Península de Setúbal",
+      7.2
+     ],
+     [
+      "Portugal",
+      6.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "20/06/2025",
+    "u": "Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023",
+    "d": [
+     [
+      "Sesimbra",
+      14.3
+     ],
+     [
+      "Península de Setúbal",
+      7.2
+     ],
+     [
+      "Portugal",
+      6.7
      ]
     ],
     "ser": null,
