@@ -562,6 +562,13 @@
     "p": "2023",
     "v": 14.3
    }
+  ],
+  "ffd": [
+   {
+    "em": "2026-12-31",
+    "p": "2026",
+    "v": 6.18
+   }
   ]
  },
  "eventos": [
@@ -1721,6 +1728,31 @@
    "t": "Na Quinta do Conde, a deslocação diária demora em média 29,6 minutos, contra 19,9 no país",
    "u": "Duração média da deslocação para o trabalho ou a escola, em minutos, 2021",
    "pag": "Mobilidade"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "divser",
+   "tipo": "novo",
+   "t": "A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões",
+   "u": "Dívida total do município no fim de cada ano, em milhões de euros",
+   "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "ffd",
+   "tipo": "novo",
+   "t": "O Estado transfere 7,4 milhões de euros em 2026 para as competências descentralizadas, 83 % para a educação",
+   "u": "Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026",
+   "pag": "Contas do município"
+  },
+  {
+   "em": "2026-12-31",
+   "k": "",
+   "tipo": "texto",
+   "t": "Texto novo ou revisto na página Contas do município",
+   "u": "No fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano, segundo os números provisórios do relatório do orçamento para 2027.",
+   "pag": "Contas do município",
+   "pid": "contas"
   }
  ],
  "assin": {
@@ -1828,7 +1860,9 @@
   "bus": "[[[\"Dia útil\", 784], [\"Sábado\", 271], [\"Domingo\", 247]], null, null]",
   "duplacert": "[[[\"Sesimbra\", 27.3], [\"Península de Setúbal\", 35.3], [\"Portugal\", 39.4]], null, null]",
   "museus": "[[[\"Sesimbra\", 3.1], [\"Península de Setúbal\", 0.4], [\"Portugal\", 1.6]], null, null]",
-  "bombeiros": "[[[\"Sesimbra\", 14.3], [\"Península de Setúbal\", 7.2], [\"Portugal\", 6.7]], null, null]"
+  "bombeiros": "[[[\"Sesimbra\", 14.3], [\"Península de Setúbal\", 7.2], [\"Portugal\", 6.7]], null, null]",
+  "divser": "[[[\"2014\", 30.85], [\"2015\", 28.84], [\"2016\", 25.36], [\"2017\", 23.38], [\"2018\", 18.01], [\"2019\", 17.59], [\"2020\", 17.11], [\"2021\", 15.53], [\"2022\", 13.45], [\"2023\", 12.96], [\"2024\", 14.44], [\"2025\", 17.38]], null, null]",
+  "ffd": "[[[\"Educação\", 6.18], [\"Saúde\", 0.73], [\"Ação social\", 0.54]], null, null]"
  },
  "assin_t": {
   "pop": "[\"População residente por freguesia\", \"Pessoas, Censos 2021\", null]",
@@ -1935,7 +1969,9 @@
   "bus": "[\"Ao fim de semana passam no concelho cerca de um terço dos autocarros de um dia útil\", \"Viagens de autocarro com pelo menos uma paragem no concelho, por dia, dezembro de 2026\", \"Contas feitas a partir dos horários publicados. Num dia útil, 548 viagens param na Quinta do Conde e 440 em Castelo e Santiago. Uma viagem que pare nas duas zonas conta nas duas. A primeira viagem do dia passa às 5h05 e a última por volta das 2h45 da manhã seguinte.\"]",
   "duplacert": "[\"Há menos alunos do secundário em cursos profissionais e de dupla certificação do que na Península de Setúbal e no país\", \"Alunos do secundário em cursos de dupla certificação, em percentagem, 2024/2025\", \"Os cursos de dupla certificação dão o diploma do secundário e uma qualificação profissional. Desde 2020/2021, o valor do concelho ficou entre 24,7 % e 27,3 %.\"]",
   "museus": "[\"Há quase o dobro das visitas a museus por residente do que no país\", \"Visitas a museus por residente, 2025\", \"O concelho tem um museu, que recebeu 184 752 visitantes em 2025.\"]",
-  "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]"
+  "bombeiros": "[\"Metade dos residentes vive a mais de 14 minutos de carro de um quartel de bombeiros, o dobro do país\", \"Tempo de viagem de automóvel até ao quartel de bombeiros mais próximo, mediana em minutos, 2023\", \"A mediana divide a população ao meio: metade demora mais do que este tempo. O concelho tem um corpo de bombeiros.\"]",
+  "divser": "[\"A dívida total da câmara desceu de 30,9 milhões de euros em 2014 para 13,0 em 2023 e subiu nos dois anos seguintes, para 17,4 milhões\", \"Dívida total do município no fim de cada ano, em milhões de euros\", \"Inclui as dívidas dos serviços municipalizados, das associações de municípios e das empresas e entidades participadas que contam para o limite legal. Em 2025, o limite era de 95,6 milhões de euros.\"]",
+  "ffd": "[\"O Estado transfere 7,4 milhões de euros em 2026 para as competências descentralizadas, 83 % para a educação\", \"Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026\", \"São as verbas que o Estado passa para a câmara pagar as competências que lhe transferiu. Na educação, 72 % vão para o pessoal não docente das escolas. Em 2024 foram 7,0 milhões de euros e em 2025, 7,2 milhões.\"]"
  },
  "outros": {
   "populacao": [
@@ -2075,6 +2111,7 @@
    "Cada consumidor doméstico gastou em média 2 624 kWh de eletricidade em 2024, contra 2 531 kWh no país (DGEG, através do INE)."
   ],
   "contas": [
+   "No fim de novembro de 2026, a câmara tinha cobrado 83,3 % da receita prevista para o ano, segundo os números provisórios do relatório do orçamento para 2027.",
    "Para 2027, o IMI é de 0,4 % nos prédios urbanos e de 0,8 % nos rústicos. A taxa desce 5 % para habitação própria permanente e há um desconto de 30, 70 ou 140 euros para famílias com um, dois, três ou mais dependentes. A participação no IRS fica no máximo de 5 %, sem devolução aos residentes, e a derrama em 1,5 %. Empresas que instalem a sede no concelho ficam isentas de derrama durante três anos (Relatório do Orçamento 2027).",
    "Até ao fim de novembro de 2026, a câmara tinha cobrado 83 % da receita prevista para o ano (números provisórios). Em setembro, pagava aos fornecedores, em média, em 41 dias. Não tem pagamentos em atraso há mais de 90 dias desde 2016 (Relatório do Orçamento 2027).",
    "Os maiores fornecedores da câmara em 2026 foram a EDP Comercial (6,2 milhões de euros, eletricidade), a Gertal (5,6 milhões, refeições escolares), a Construções Pragosa (2,0 milhões, Estrada das Pedreiras), a Edugep (1,9 milhões, atividades nas escolas) e a Tempo Analógico (1,4 milhões, Loja do Cidadão) (Portal BASE).",
@@ -7079,6 +7116,166 @@
      [
       "Portugal",
       6.7
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "divser": [
+   {
+    "em": "2026-12-31",
+    "a": "21/10/2026",
+    "u": "Dívida total do município no fim de cada ano, em milhões de euros",
+    "d": [
+     [
+      "2014",
+      30.85
+     ],
+     [
+      "2015",
+      28.84
+     ],
+     [
+      "2016",
+      25.36
+     ],
+     [
+      "2017",
+      23.38
+     ],
+     [
+      "2018",
+      18.01
+     ],
+     [
+      "2019",
+      17.59
+     ],
+     [
+      "2020",
+      17.11
+     ],
+     [
+      "2021",
+      15.53
+     ],
+     [
+      "2022",
+      13.45
+     ],
+     [
+      "2023",
+      12.96
+     ],
+     [
+      "2024",
+      14.44
+     ],
+     [
+      "2025",
+      17.38
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "21/10/2026",
+    "u": "Dívida total do município no fim de cada ano, em milhões de euros",
+    "d": [
+     [
+      "2014",
+      30.85
+     ],
+     [
+      "2015",
+      28.84
+     ],
+     [
+      "2016",
+      25.36
+     ],
+     [
+      "2017",
+      23.38
+     ],
+     [
+      "2018",
+      18.01
+     ],
+     [
+      "2019",
+      17.59
+     ],
+     [
+      "2020",
+      17.11
+     ],
+     [
+      "2021",
+      15.53
+     ],
+     [
+      "2022",
+      13.45
+     ],
+     [
+      "2023",
+      12.96
+     ],
+     [
+      "2024",
+      14.44
+     ],
+     [
+      "2025",
+      17.38
+     ]
+    ],
+    "ser": null,
+    "x": null
+   }
+  ],
+  "ffd": [
+   {
+    "em": "2026-12-31",
+    "a": "01/01/2026",
+    "u": "Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026",
+    "d": [
+     [
+      "Educação",
+      6.18
+     ],
+     [
+      "Saúde",
+      0.73
+     ],
+     [
+      "Ação social",
+      0.54
+     ]
+    ],
+    "ser": null,
+    "x": null
+   },
+   {
+    "em": "2026-12-31",
+    "a": "01/01/2026",
+    "u": "Verbas do Fundo de Financiamento da Descentralização previstas para a câmara, em milhões de euros, 2026",
+    "d": [
+     [
+      "Educação",
+      6.18
+     ],
+     [
+      "Saúde",
+      0.73
+     ],
+     [
+      "Ação social",
+      0.54
      ]
     ],
     "ser": null,
